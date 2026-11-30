@@ -2,8 +2,8 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1656**
-- Videos with specific unresolved facts or routing conflicts: **85**
+- Ready for automatic daily recommendations, subject to publication checks: **1655**
+- Videos with specific unresolved facts or routing conflicts: **86**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
@@ -12,7 +12,7 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 |---|---:|---:|---:|
 | BEGINNER_STRENGTH | 405 | 353 | 14 |
 | STRENGTH_TRAINING | 696 | 636 | 30 |
-| PILATES | 204 | 198 | 3 |
+| PILATES | 204 | 197 | 4 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
@@ -236,6 +236,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **CATEGORY_CONFLICT**: This describes HIIT/cardio. Confirm the actual category; it cannot serve as gentle mobility, yoga, Pilates or recovery.
 
+### 612. 10 Minute Good Morning Core Workout | Pilates Core Workout
+
+[Open this exact video](https://www.youtube.com/watch?v=uQYycYW2Wkg) · PILATES · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-11-29, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 634. HAMSTRING STRETCHES to Loose Your Tight Hamstrings | Stretches for The Inflexible | Resistance Band
 
 [Open this exact video](https://www.youtube.com/watch?v=8aiGnpe1HbI) · RUNNER_FLEXIBILITY · Already approved
@@ -321,11 +327,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=8URMcK7_PjY) · YOGA · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-03, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 920. Restorative Yoga | Gratitude
-
-[Open this exact video](https://www.youtube.com/watch?v=iwK23fk8B1I) · YOGA · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-11-23, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 The CSV and JSON contain every exception; this page previews the first 50.

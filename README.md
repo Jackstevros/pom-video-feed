@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 84, published 2026-11-27, valid until 2026-12-04. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (235)
 
@@ -1656,7 +1656,7 @@ Revision 84, published 2026-11-27, valid until 2026-12-04. These are the only vi
 | [15-minute Day 7 15 Min Gentle Somatic Yoga | Daily Yoga Practice for All Levels](https://www.youtube.com/watch?v=yUtBGJqe45Q) | Yoga With Tim | 15 | 2026-01-06 | 2028-01-06 |
 | [20-minute 20 Min Daily Yoga Flow | Every Day Full Body Yoga All Levels](https://www.youtube.com/watch?v=ZxM0BTZ8RkU) | Yoga With Tim | 25 | 2026-06-15 | 2028-06-15 |
 
-## Pilates (168)
+## Pilates (167)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1816,7 +1816,6 @@ Revision 84, published 2026-11-27, valid until 2026-12-04. These are the only vi
 | [30-minute Pilates for a Strong Core and Back | 30 Min At Home Pilates](https://www.youtube.com/watch?v=R4uEw1zGLx0) | The Girl With The Pilates Mat | 34 | 2026-03-09 | 2028-03-09 |
 | [20-minute Pilates for Gardeners | 20 Minute Gentle Pilates for Back Pain](https://www.youtube.com/watch?v=RgtPWtyxjEo) | The Girl With The Pilates Mat | 24 | 2026-10-26 | 2028-10-26 |
 | [15-minute Standing Pilates for Balance, Strength & Coordination | 15 Minute Full Body Practice](https://www.youtube.com/watch?v=SvmyjpSlPyk) | The Girl With The Pilates Mat | 50 | 2026-06-29 | 2028-06-29 |
-| [10-minute 10 Minute Good Morning Core Workout | Pilates Core Workout](https://www.youtube.com/watch?v=uQYycYW2Wkg) | The Girl With The Pilates Mat | 15 | 2024-11-29 | 2026-11-29 |
 | [15-minute 15 Minute Deep Core & Abdominal Workout | Intermediate Pilates for Real Strength](https://www.youtube.com/watch?v=UtG1OY7R-lQ) | The Girl With The Pilates Mat | 50 | 2026-07-03 | 2028-07-03 |
 | [20-minute Strong Core, Calm Mind | Gentle Mat Pilates for Women | 20 Min Neck Friendly Pilates](https://www.youtube.com/watch?v=uX9p32rTRtA) | The Girl With The Pilates Mat | 48 | 2026-03-20 | 2028-03-20 |
 | [40-minute 40 MIN FULL BODY PILATES WORKOUT | Intermediate Pilates Class](https://www.youtube.com/watch?v=V12jScvVaHM) | The Girl With The Pilates Mat | 44 | 2026-06-19 | 2028-06-19 |

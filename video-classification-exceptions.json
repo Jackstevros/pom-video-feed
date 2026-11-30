@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:53:59.120Z",
+  "generatedAt": "2026-11-30T22:57:04.801Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1656,
-  "exceptionCount": 85,
+  "readyCount": 1655,
+  "exceptionCount": 86,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
@@ -20,8 +20,8 @@
     },
     "PILATES": {
       "approved": 204,
-      "ready": 198,
-      "exceptions": 3
+      "ready": 197,
+      "exceptions": 4
     },
     "COOK_ALONG_RECIPE": {
       "approved": 20,
@@ -1022,6 +1022,32 @@
         {
           "code": "CATEGORY_CONFLICT",
           "question": "This describes HIIT/cardio. Confirm the actual category; it cannot serve as gentle mobility, yoga, Pilates or recovery."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 612,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "uQYycYW2Wkg",
+      "url": "https://www.youtube.com/watch?v=uQYycYW2Wkg",
+      "title": "10 Minute Good Morning Core Workout | Pilates Core Workout",
+      "category": "PILATES",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 15,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-11-29, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [],
