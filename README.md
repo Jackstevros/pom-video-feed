@@ -1,11 +1,24 @@
 # POM approved videos
 
-Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 86, published 2026-12-01, valid until 2026-12-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
-## Runner flexibility (235)
+## Runner flexibility (280)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
+| [10-minute 10 Minute Core & Mobility Workout | Build Functional Core Strength (No Equipment)](https://www.youtube.com/watch?v=-k83QAt9oYE) | amy dot | 13 | 2026-10-23 | 2028-10-23 |
+| [10-minute Fix Your Stiff Feet & Ankles: 10 Min Chair Exercises (Follow Along)](https://www.youtube.com/watch?v=C6XsxmnU5hw) | amy dot | 11 | 2026-09-21 | 2028-09-21 |
+| [10-minute 10 Min Morning Bed Stretch to Wake Up Your Body & Ease Into Your Day](https://www.youtube.com/watch?v=CHccd4XwVJI) | amy dot | 13 | 2026-09-18 | 2028-09-18 |
+| [How Well Do Your Hips Actually Move? Standing Mobility Workout (Follow Along)](https://www.youtube.com/watch?v=Df75otnbhYM) | amy dot | 12 | 2026-10-30 | 2028-10-30 |
+| [10-minute 10 Minute Standing Shoulder Mobility Routine | Just Follow Along!](https://www.youtube.com/watch?v=HeFY8T-l28U) | amy dot | 12 | 2026-09-25 | 2028-09-25 |
+| [15-minute 15 Min Standing Workout for Hip Mobility & Leg Strength (Follow Along)](https://www.youtube.com/watch?v=JTIACwS3N_4) | amy dot | 17 | 2026-10-06 | 2028-10-06 |
+| [Do You Carry Tension in Your Neck? Try This Gentle Neck Stretch in Bed](https://www.youtube.com/watch?v=kolx3LByISk) | amy dot | 8 | 2026-11-17 | 2028-11-17 |
+| [Tight Hips AND Knee Pain? Try This No-Kneeling Hip Mobility Routine](https://www.youtube.com/watch?v=LOoQCuC9qK8) | amy dot | 20 | 2026-11-13 | 2028-11-13 |
+| [10-minute 10 Min Standing Stretch for Beginners | Easy Full Body Routine](https://www.youtube.com/watch?v=O2C9-E930xo) | amy dot | 13 | 2026-09-01 | 2028-09-01 |
+| [5-minute 5 Minute Stretch in Bed: An Everyday, Full Body, Feel Good Routine](https://www.youtube.com/watch?v=pcxl7M0joD8) | amy dot | 8 | 2026-11-03 | 2028-11-03 |
+| [Can Your Feet Do This? Follow Along Routine to Improve Foot Mobility](https://www.youtube.com/watch?v=u0_2_2aS_WY) | amy dot | 13 | 2026-10-09 | 2028-10-09 |
+| [15-minute 15 Min Seated Lower Body Stretch & Mobility Routine (Follow Along)](https://www.youtube.com/watch?v=WVl-HmCgxsA) | amy dot | 15 | 2026-09-11 | 2028-09-11 |
+| [15-minute 15 Minute Full Body Morning Mobility (All Standing, Follow Along)](https://www.youtube.com/watch?v=WVUhVkHUG0I) | amy dot | 17 | 2026-10-20 | 2028-10-20 |
 | [15-minute 15 MINUTE FULL BODY MOBILITY ROUTINE (NO EQUIPMENT) DAY 6](https://www.youtube.com/watch?v=BMELYo3oelI) | BullyJuice | 15 | 2026-10-06 | 2028-10-06 |
 | [15-minute 15 MINUTE RUNNING HIIT CARDIO WORKOUT (NO EQUIPMENT) DAY 12](https://www.youtube.com/watch?v=RqaHr76BMdU) | BullyJuice | 16 | 2026-10-10 | 2028-10-10 |
 | [5-minute ✅️ 5 MIN STANDING COOL DOWN | Gentle Post Workout Recovery | Lower Body Stretch ✅️](https://www.youtube.com/watch?v=l6FfN8tH1z4) | BurpeeGirl | 6 | 2026-07-17 | 2028-07-17 |
@@ -32,6 +45,8 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [Perfect Stretch for Busy Desk Workers Under Blooming Cherry Blossoms](https://www.youtube.com/watch?v=U9kV8t29oew) | Daniela Suarez | 8 | 2024-12-08 | 2026-12-08 |
 | [FULL BODY STRETCHING ROUTINE TO GET DEEPER FLEXIBILITY | Blocks & Band](https://www.youtube.com/watch?v=UWn0c17akLA) | Daniela Suarez | 17 | 2026-01-05 | 2028-01-05 |
 | [DAILY RELAXING STRETCHING ROUTINE for stress relief in Greece](https://www.youtube.com/watch?v=YN7oeSzAWL4) | Daniela Suarez | 11 | 2025-09-15 | 2027-09-15 |
+| [10-minute 10 MIN LEG STRETCHES AFTER WORKOUT OR RUN | Relaxing Lower Body Stretch for Flexibility & Recovery](https://www.youtube.com/watch?v=MO6uHFmBtxk) | Daniela Suarez | 10 | 2026-11-03 | 2028-11-03 |
+| [8-minute 8 Min Full Body Warm-Up & Dynamic Stretching Routine | Prepare for Optimal Performance](https://www.youtube.com/watch?v=5dfMAt8hecY) | DANIELPT FITNESS | 10 | 2025-05-13 | 2027-05-13 |
 | [10-minute 10 Minute Intense Mobility Flow | Advanced | No Talking](https://www.youtube.com/watch?v=2NFw7P33Bws) | EDR Fitness | 11 | 2026-07-02 | 2028-07-02 |
 | [15-minute 15 Minute Hand and Wrist Mobility Workout | Joint Care Series | With Coaching](https://www.youtube.com/watch?v=3UMjbsalrw0) | EDR Fitness | 16 | 2026-04-02 | 2028-04-02 |
 | [15-minute 15 Minute Neck Mobility Workout | Joint Care Series | With Coaching](https://www.youtube.com/watch?v=4Hx8tWR-Feg) | EDR Fitness | 17 | 2026-03-26 | 2028-03-26 |
@@ -55,11 +70,14 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [8-minute 8 Minute Hip Mobility Routine | No Talking](https://www.youtube.com/watch?v=WYxFm-9r_W8) | EDR Fitness | 10 | 2026-09-24 | 2028-09-24 |
 | [8-minute 8 Minute Hamstring Stretch | Daily Routine | No Talking](https://www.youtube.com/watch?v=xTE6QocYt8E) | EDR Fitness | 10 | 2026-10-22 | 2028-10-22 |
 | [10-minute Unwind & Lengthen: 10 Minute Flexibility Flow | Intermediate+](https://www.youtube.com/watch?v=xxUeIX1WvN8) | EDR Fitness | 12 | 2026-10-08 | 2028-10-08 |
+| [10-minute 10 Minute Morning Mobility | All Standing | With Coaching](https://www.youtube.com/watch?v=5Mnc5QzLf6o) | EDR Fitness | 11 | 2026-11-05 | 2028-11-05 |
+| [10-minute 10 Minute Morning Mobility | All Standing | No Talking](https://www.youtube.com/watch?v=qsNfwqrULVo) | EDR Fitness | 11 | 2026-11-05 | 2028-11-05 |
 | [10-minute Do This 10 Min Standing Workout Every Morning ☀️ Wake Up & Feel Amazing, No Jumping, Stretch & Train](https://www.youtube.com/watch?v=aXICH2ugvMY) | Eleni Fit | 11 | 2026-07-20 | 2028-07-20 |
 | [15-minute 15 Min Stretches for BACK PAIN | Deep Tension Relief Yoga Style | QUICK HELP](https://www.youtube.com/watch?v=bKVvGqSF89c) | Eleni Fit | 16 | 2025-09-29 | 2027-09-29 |
 | [15-minute 15 Min DAILY FULL BODY STRETCHING ROUTINE | Improve Flexibility, Mobility & Reduce Stress](https://www.youtube.com/watch?v=GsQJ-KsBKsU) | Eleni Fit | 16 | 2026-06-22 | 2028-06-22 |
 | [20-minute 20 Min Full Body Stretch for STRESS & ANXIETY Relief | QUICK HELP | Yoga Style | Meditation Vibes](https://www.youtube.com/watch?v=wS_4dFfJ9Fc) | Eleni Fit | 20 | 2026-08-17 | 2028-08-17 |
 | [15-minute 15 Min BEDTIME YOGA | Full Body Stretch | Tension Relief, Relaxation, Flexibility, Beginner Friendly](https://www.youtube.com/watch?v=XGqGFUxGUvc) | Eleni Fit | 16 | 2026-03-30 | 2028-03-30 |
+| [10-minute Feldenkrais for lower BACK Pain & Tight Hip Joints | 10 Minutes Somatics](https://www.youtube.com/watch?v=wQaiBG-gdw8) | Feldenkrais with Jakob | 11 | 2026-05-01 | 2028-05-01 |
 | [15-minute 15 min STRETCH AND FLOW ROUTINE | Back and Hips Focused | Rest Day Stretch](https://www.youtube.com/watch?v=kw5wNLOs5lo) | fitbymik | 17 | 2026-01-30 | 2028-01-30 |
 | [Slower-paced full-body mobility](https://www.youtube.com/watch?v=9MAW69d-s3Y) | FitnessBlender | 15 | 2026-01-18 | 2028-01-18 |
 | [Hip mobility and stability flow](https://www.youtube.com/watch?v=tjI0rZlGkCo) | FitnessBlender | 16 | 2026-02-11 | 2028-02-11 |
@@ -68,6 +86,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [Express floor-based full-body mobility](https://www.youtube.com/watch?v=3mWkNTLjIG4) | FitnessBlender | 11 | 2026-09-02 | 2028-09-02 |
 | [Full-body maintenance mobility](https://www.youtube.com/watch?v=sUwnM7ARoMU) | FitnessBlender | 14 | 2026-02-04 | 2028-02-04 |
 | [Knee Pain When Running? | Learn From My Mistakes](https://www.youtube.com/watch?v=SvsVmJLwAFE) | Global Triathlon Network | 13 | 2026-08-28 | 2028-08-28 |
+| [Become A Better Runner With Plyometrics](https://www.youtube.com/watch?v=ukL0TYBdNj8) | Global Triathlon Network | 19 | 2026-11-12 | 2028-11-12 |
 | [Wrist Mobility & Strength (No Equipment)](https://www.youtube.com/watch?v=20w70zUTZik) | GMB Fitness (Praxis) | 13 | 2025-05-03 | 2027-05-03 |
 | [4 Simple Mobility Fixes for Stiffness, Weakness & Joint Pain](https://www.youtube.com/watch?v=a-FdTQnjvdo) | GMB Fitness (Praxis) | 7 | 2024-12-07 | 2026-12-07 |
 | [Still Lifting, but Your Hips Feel Wrecked? Watch This.](https://www.youtube.com/watch?v=CmcCfkgaysk) | GMB Fitness (Praxis) | 6 | 2025-05-10 | 2027-05-10 |
@@ -145,6 +164,9 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [15-minute 15 Min. Primal Mobility for Better Movement (Fun!)](https://www.youtube.com/watch?v=YnGzqgz4rQI) | mobility by julia reppel | 18 | 2026-04-02 | 2028-04-02 |
 | [15-minute DAY14: 15 Min. Slow Mobility Flow to Reset Your Body | OEM+](https://www.youtube.com/watch?v=YuUp_ODWrVk) | mobility by julia reppel | 18 | 2026-01-17 | 2028-01-17 |
 | [15-minute 15 Min. Deep Mobility for Upper & Mid Back](https://www.youtube.com/watch?v=zFHTgsYCm7c) | mobility by julia reppel | 18 | 2026-08-24 | 2028-08-24 |
+| [5-minute Give Me 5 Minutes - I’ll Unlock Your Hip Rotation (Follow Along)](https://www.youtube.com/watch?v=HaJ9g4_2x6k) | mobility by julia reppel | 6 | 2026-11-19 | 2028-11-19 |
+| [10-minute 10 Min. Post Leg Day Stretch (Follow Along, No Talking)](https://www.youtube.com/watch?v=x21ZTC07FOw) | mobility by julia reppel | 13 | 2026-11-12 | 2028-11-12 |
+| [5-minute 5 Min. Morning Mobility for Your Spine (Upper, Mid & Lower Back)](https://www.youtube.com/watch?v=ZDG6DSd55yo) | mobility by julia reppel | 8 | 2026-11-05 | 2028-11-05 |
 | [8-minute 8 Minute Dynamic Warm Up & Mobility (Joint preparation Routine)](https://www.youtube.com/watch?v=2hEOItvQQ5A) | MrandMrsMuscle | 9 | 2026-01-19 | 2028-01-19 |
 | [Calm Post-Workout Stretch | Full Body Cool Down for Faster Muscle Recovery & Flexibility](https://www.youtube.com/watch?v=SpVYmwzA1I8) | MrandMrsMuscle | 7 | 2026-07-27 | 2028-07-27 |
 | [5-minute 5 Min Full Body Cool Down Stretches - Do After Every Workout](https://www.youtube.com/watch?v=g7SapsXwc-Y) | Nobadaddiction | 9 | 2026-03-26 | 2028-03-26 |
@@ -172,6 +194,19 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [12-minute Post Workout Stretch After Weights 12 Minute Recovery Flow | Full Body Stretch Routine](https://www.youtube.com/watch?v=Rutj1y2xAE4) | The Girl With The Pilates Mat | 13 | 2026-09-25 | 2028-09-25 |
 | [10-minute 10 Minute Pilates for Women Over 40 – Core Strength, Posture & Flexibility | Low Impact Workout](https://www.youtube.com/watch?v=y9aR9ZyHSRc) | The Girl With The Pilates Mat | 15 | 2026-07-13 | 2028-07-13 |
 | [15-minute 15 Minute Standing Pilates for Strong Legs, Hip & Core. Improve Strength and Balance](https://www.youtube.com/watch?v=yZBPvREuJTA) | The Girl With The Pilates Mat | 20 | 2026-07-27 | 2028-07-27 |
+| [15-minute Standing Pilates and Stretch Full Body Workout 15 Min](https://www.youtube.com/watch?v=dOetJFFRSuU) | The Girl With The Pilates Mat | 17 | 2026-11-16 | 2028-11-16 |
+| [15-minute Bedtime Pilates for Better Sleep 15 Min | Relax Your Body, Stretch and Sleep with Ease](https://www.youtube.com/watch?v=yX5vcJaclzM) | The Girl With The Pilates Mat | 19 | 2026-10-30 | 2028-10-30 |
+| [Shokz OpenFit 2+ Review — Perfect for Running? (One Big Problem…)](https://www.youtube.com/watch?v=bvzVhAS5fKE) | The Running Dutchman | 10 | 2025-12-08 | 2027-12-08 |
+| [Altra Olympus after 550 kilometers - Trail Running Shoe Review](https://www.youtube.com/watch?v=EylJIp7rDPg) | The Running Dutchman | 12 | 2025-08-15 | 2027-08-15 |
+| [My Runner's Closet](https://www.youtube.com/watch?v=go6wWCicatk) | The Running Dutchman | 9 | 2025-08-24 | 2027-08-24 |
+| [IRX: The latest Innovations in Running](https://www.youtube.com/watch?v=JlXMzaOOT6Y) | The Running Dutchman | 11 | 2025-11-10 | 2027-11-10 |
+| [FlipBelt Review After 6 Months Running | The Most Underrated Running Gear?](https://www.youtube.com/watch?v=KtnA40Quw2s) | The Running Dutchman | 7 | 2026-01-28 | 2028-01-28 |
+| [5 core exercises to make you a faster runner](https://www.youtube.com/watch?v=l5EHaa-qBxg) | The Running Dutchman | 9 | 2025-10-29 | 2027-10-29 |
+| [The 80/20 Running Rule: Why Slower Runs Make You Faster](https://www.youtube.com/watch?v=lAWvMj7qejk) | The Running Dutchman | 10 | 2025-11-22 | 2027-11-22 |
+| [Iliopsoas Release Yoga | Deep Hip Flexor Stretch for Runners & Cyclists](https://www.youtube.com/watch?v=noUaZK835-0) | The Running Dutchman | 14 | 2026-05-04 | 2028-05-04 |
+| [Groet uit Schoorl Run | Running with a Trash Bin (Paul Waye)](https://www.youtube.com/watch?v=razeS78ngIg) | The Running Dutchman | 6 | 2026-02-17 | 2028-02-17 |
+| [Recover Faster After Running | Thai Massage for Tight Legs, Back & Shoulders](https://www.youtube.com/watch?v=ulLAAT9nSro) | The Running Dutchman | 16 | 2025-12-30 | 2027-12-30 |
+| [Mount-to-Coast R1 Review After 393 km | Is It an Ultra Running Shoe?](https://www.youtube.com/watch?v=vERx8OCdCRE) | The Running Dutchman | 9 | 2025-12-16 | 2027-12-16 |
 | [5-minute 5 Minute Full Body Cool Down & Stretch (Post Workout)](https://www.youtube.com/watch?v=NUIMZ4IcBy8) | TIFF x DAN | 6 | 2025-12-26 | 2027-12-26 |
 | [Runners flexibility follow-along, longer version](https://www.youtube.com/watch?v=-E-rsL1KOwE) | Tom Merrick | 18 | 2025-04-13 | 2027-04-13 |
 | [Hip stretch follow-along](https://www.youtube.com/watch?v=_dt1-khBoSs) | Tom Merrick | 11 | 2026-08-23 | 2028-08-23 |
@@ -199,11 +234,19 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [Stop Waking Up Tired And Tight! [Do This Morning Stretching Routine]](https://www.youtube.com/watch?v=Ty5kWc67G7c) | Tone and Tighten | 8 | 2026-03-12 | 2028-03-12 |
 | [Pain Between Your Shoulder Blades? [STOP Stretching - Do This Instead!]](https://www.youtube.com/watch?v=x3dcCJWBbLc) | Tone and Tighten | 10 | 2026-06-11 | 2028-06-11 |
 | [10-minute 10 Minute Total Body Mobility For Flexibility And Relaxation](https://www.youtube.com/watch?v=zGIe_keQM_8) | Tone and Tighten | 11 | 2025-12-23 | 2027-12-23 |
+| [Fix Outer Hip Pain! 6 Hip Bursitis Exercises At Home](https://www.youtube.com/watch?v=iwzBKV4nn2k) | Tone and Tighten | 9 | 2026-11-19 | 2028-11-19 |
 | [10-minute 10 min Morning Yoga Stretch | Full Body Flexibility](https://www.youtube.com/watch?v=XwkmNrcybDM) | Travis Eliot | 12 | 2026-10-24 | 2028-10-24 |
 | [Achilles Tendonitis Stretching Exercises: When To Resist the Urge (And Advice) To Do These](https://www.youtube.com/watch?v=FXVWrgNaE1U) | Treat My Achilles | 10 | 2026-06-02 | 2028-06-02 |
 | [Exercises for Insertional Achilles Tendonitis Demo - Why Avoid Stretches?](https://www.youtube.com/watch?v=PoCJXC3fjps) | Treat My Achilles | 18 | 2025-04-14 | 2027-04-14 |
 | [Strengthen These Running Muscles To Prevent Achilles Injuries](https://www.youtube.com/watch?v=Ufm3JdgsvTg) | Treat My Achilles | 10 | 2026-07-20 | 2028-07-20 |
 | [Stretches for Sever's Disease - Dos & Don'ts](https://www.youtube.com/watch?v=xXeS0H61C6I) | Treat My Achilles | 14 | 2025-12-15 | 2027-12-15 |
+| [Deep Leg Stretch for Flexibility ✨ Long & Lean Muscles (No Equipment)](https://www.youtube.com/watch?v=0TulIjbjq7E) | Yoga Flow with Maria  | 9 | 2026-02-20 | 2028-02-20 |
+| [Effective Leg Stretch for People Who AREN'T Flexible](https://www.youtube.com/watch?v=HHXByOgY9cE) | Yoga Flow with Maria  | 10 | 2026-02-24 | 2028-02-24 |
+| [Total Body Sculpt Yoga 🧘‍♀️ Lean Muscles & Flexibility Workout](https://www.youtube.com/watch?v=nQAwLtC-9VQ) | Yoga Flow with Maria  | 10 | 2026-02-19 | 2028-02-19 |
+| [Evening Yoga Flow | Relaxing Stretches for Better Sleep](https://www.youtube.com/watch?v=sgP2vk2Du6c) | Yoga Flow with Maria  | 17 | 2026-01-18 | 2028-01-18 |
+| [16-minute STRETCH Your Legs Like Never Before! 🩰 16 Mins to Deep Flexibility](https://www.youtube.com/watch?v=u82ngAAcZ-0) | Yoga Flow with Maria  | 17 | 2026-01-22 | 2028-01-22 |
+| [Get a LEAN & TONED Body like a Ballerina! ✨ Pilates & Stretch No Equipment](https://www.youtube.com/watch?v=UWk6LoeJcTg) | Yoga Flow with Maria  | 16 | 2026-02-02 | 2028-02-02 |
+| [Full Body Stretching for Longevity 🧘‍♀️ Feel Younger and More Flexible](https://www.youtube.com/watch?v=wVWcckdX4qk) | Yoga Flow with Maria  | 9 | 2026-02-25 | 2028-02-25 |
 | [Hip mobility yoga](https://www.youtube.com/watch?v=GffXQl3zvUI) | Yoga With Adriene | 14 | 2025-07-22 | 2027-07-22 |
 | [Gentle yoga for tight hips](https://www.youtube.com/watch?v=nrqH_qyBMLk) | Yoga With Adriene | 12 | 2026-05-05 | 2028-05-05 |
 | [Yoga for feet: strengthen and stretch](https://www.youtube.com/watch?v=oqqcuzv0wJ4) | Yoga With Adriene | 7 | 2026-09-22 | 2028-09-22 |
@@ -223,6 +266,8 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [10-minute 10 min Morning Yoga Energy Boost - TWIST & STRETCH](https://www.youtube.com/watch?v=fUM0r-_zYKo) | Yoga with Kassandra | 13 | 2026-06-29 | 2028-06-29 |
 | [15-minute 15 Minute Neck & Shoulder Stretch - Gentle Therapeutic Yoga](https://www.youtube.com/watch?v=gneXT7f3V5M) | Yoga with Kassandra | 17 | 2026-08-10 | 2028-08-10 |
 | [10-minute 10 min Post-Run Yoga Stretch - Yoga for Runners - Recovery & Relaxation Stretches](https://www.youtube.com/watch?v=N4MdvuBuO6I) | Yoga with Kassandra | 11 | 2025-08-11 | 2027-08-11 |
+| [10-minute 10 min Morning Yoga Flow - Full Body Flexibility Flow](https://www.youtube.com/watch?v=-RjQrXNdvPI) | Yoga with Kassandra | 12 | 2026-11-02 | 2028-11-02 |
+| [15-minute 15 min Evening Yoga - Wind Down & Stretch Before Bed](https://www.youtube.com/watch?v=uHfexadxdXI) | Yoga with Kassandra | 16 | 2026-11-23 | 2028-11-23 |
 | [20-minute 20 Min Full Body Yoga Stretch for Flexibility & Relaxation](https://www.youtube.com/watch?v=0jl_jNc1gfc) | Yoga With Tim | 19 | 2025-12-07 | 2027-12-07 |
 | [10-minute 10 Min Full Body Mobility | Energize and Warm Up Routine](https://www.youtube.com/watch?v=BVqhTiHtTNY) | Yoga With Tim | 12 | 2025-10-05 | 2027-10-05 |
 | [10-minute 10 Min Yoga for Hip Mobility | Deep Release](https://www.youtube.com/watch?v=cVLNI9GyYQo) | Yoga With Tim | 11 | 2026-06-29 | 2028-06-29 |
@@ -242,7 +287,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [10-minute 10 Min Yoga Full Body Stretch for Stiff Bodies | Daily Reset (All Levels)](https://www.youtube.com/watch?v=zCp-x7TCHFY) | Yoga With Tim | 13 | 2026-04-12 | 2028-04-12 |
 | [10-minute 10 Min Morning Yoga Mobility Routine (Do This Every Day)](https://www.youtube.com/watch?v=ZIS6TE93rAg) | Yoga With Tim | 10 | 2026-06-22 | 2028-06-22 |
 
-## Planned long mobility sessions (59)
+## Planned long mobility sessions (60)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -305,6 +350,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute DAY12: 20 Min.  Mobility x Core w/ @MarieSteffen | OEM+](https://www.youtube.com/watch?v=MHJt5tql6UI) | mobility by julia reppel | 23 | 2026-01-14 | 2028-01-14 |
 | [20-minute 20 Min. Progressive Upper Body Mobility | Easy to Hard w/ Modifications](https://www.youtube.com/watch?v=ObIb_1JozF8) | mobility by julia reppel | 24 | 2026-02-09 | 2028-02-09 |
 | [Deep 20-Minute Lower Body Mobility (Follow Along, No Talking)](https://www.youtube.com/watch?v=SZitsvjwP0U) | mobility by julia reppel | 21 | 2026-06-18 | 2028-06-18 |
+| [30-minute 30 Min. Deep Squat Mobility Workout (Intermediate)](https://www.youtube.com/watch?v=t6mqHs_cUiY) | mobility by julia reppel | 34 | 2026-11-16 | 2028-11-16 |
 
 ## Weighted mobility (kettlebells) (1)
 
@@ -312,12 +358,15 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 |---|---|---|---|---|
 | [20-minute intermediate kettlebell mobility + strength](https://www.youtube.com/watch?v=7wNrGs3EO70) | mobility by julia reppel | 24 | 2026-04-13 | 2028-04-13 |
 
-## Guided recovery (46)
+## Guided recovery (56)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
+| [Grounding Breathing Meditation](https://www.youtube.com/watch?v=6MutdAOfPkQ) | Ally Boothroyd | Sarovara Yoga | 15 | 2024-10-09 | 2027-10-09 |
+| [15-minute 15 Minute Yoga Nidra for Deep Rest | Gentle OM Meditation Music](https://www.youtube.com/watch?v=mpONRXyHtuI) | Ally Boothroyd | Sarovara Yoga | 19 | 2026-08-11 | 2029-08-11 |
 | [Relaxing bedtime stretch in bed](https://www.youtube.com/watch?v=oQXtZS58uzI) | amy dot | 15 | 2026-10-16 | 2029-10-16 |
 | [8-minute Give Me 8 Minutes and I Make You Feel Loose, Calm, and Better in Your Body](https://www.youtube.com/watch?v=VB-9GH5mhkM) | Breathe and Flow | 10 | 2026-07-27 | 2029-07-27 |
+| [Yoga Therapy: Focus and Mindfulness](https://www.youtube.com/watch?v=TadD91LdT6w) | Cleveland Clinic | 4 | 2026-11-23 | 2029-11-23 |
 | [REDUCE STRESS & CONTROL YOUR EMOTIONS WITH THIS BREATHING TECHNIQUE](https://www.youtube.com/watch?v=ZVO-sJw6Uzg) | Daniela Suarez | 17 | 2025-01-27 | 2028-01-27 |
 | [Somatic breathing to fall asleep](https://www.youtube.com/watch?v=w7nmRwhOT7k) | Feldenkrais with Jakob | 19 | 2026-09-06 | 2029-09-06 |
 | [Five-minute mindful break](https://www.youtube.com/watch?v=JNoxSnkC_EM) | Headspace | 5 | 2025-05-05 | 2028-05-05 |
@@ -346,15 +395,22 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [10-minute The First Step to Getting Unstuck: 10 Minute Body Scan Meditation to Overcome Fear & Doubt](https://www.youtube.com/watch?v=XHpkDj50yO4) | Headspace | 11 | 2026-06-17 | 2029-06-17 |
 | [Relax and Recover After Your Workout: 10-Minute Guided Recovery Meditation](https://www.youtube.com/watch?v=z5W4R9e_l84) | Headspace | 11 | 2026-03-19 | 2029-03-19 |
 | [10-Minute Guided Meditation to Boost Motivation with Andy](https://www.youtube.com/watch?v=zdGohYQ8scs) | Headspace | 11 | 2026-06-15 | 2029-06-15 |
+| [End Your Day With Gratitude | Relax with a 4-Minute Wind Down Meditation](https://www.youtube.com/watch?v=LWjE6N8XVCQ) | Headspace | 5 | 2026-11-23 | 2029-11-23 |
 | [10-minute breathing exercises for relaxation](https://www.youtube.com/watch?v=o9VMMzc5Ouo) | Jessica Valant | 12 | 2026-03-30 | 2029-03-30 |
 | [10-minute relaxation exercises](https://www.youtube.com/watch?v=XgavixklVw0) | Jessica Valant | 12 | 2025-10-27 | 2028-10-27 |
 | [Body scan meditation to prepare for sleep (UCLA)](https://www.youtube.com/watch?v=NZu4ASV_hsQ) | Mindful | 15 | 2025-08-08 | 2028-08-08 |
+| [A 12-Minute Body Scan Meditation for Letting Go of Stress and Falling Asleep](https://www.youtube.com/watch?v=_-PsG2XZy98) | Mindful | 17 | 2026-08-14 | 2029-08-14 |
+| [12-minute A 12 Minute Meditation to Make Movement Mindful](https://www.youtube.com/watch?v=2lqkXtlAFa4) | Mindful | 15 | 2026-06-12 | 2029-06-12 |
+| [12-minute Cara Bradley: A 12 Minute Meditation to Make Movement Mindful](https://www.youtube.com/watch?v=BC_ChDH60-g) | Mindful | 15 | 2026-06-12 | 2029-06-12 |
+| [Thaddaeus Washington: A Music-Based Meditation for Rest & Relaxation](https://www.youtube.com/watch?v=U0eW_wiShRc) | Mindful | 14 | 2026-10-16 | 2029-10-16 |
+| [Kelly Boys: A 12-Minute Body Scan Meditation for Letting Go of Stress and Falling Asleep](https://www.youtube.com/watch?v=YwOQl-TReuY) | Mindful | 17 | 2026-08-14 | 2029-08-14 |
 | [Gentle wind-down before sleep](https://www.youtube.com/watch?v=gXGB5iAVaUA) | mobility by julia reppel | 13 | 2026-08-13 | 2029-08-13 |
 | [12-minute 12 MIN ABS + BOOTY 2in1 - slow, calm, no hectic, no sweat - Medium to Intense](https://www.youtube.com/watch?v=pldMKviRN14) | Pamela Reif | 14 | 2025-02-07 | 2028-02-07 |
 | [6-minute 6 MIN MORNING MAGIC - do this every day for: Lymph Activation, reduce Puffiness, Breathing & Health](https://www.youtube.com/watch?v=vjTjfds99-4) | Pamela Reif | 7 | 2026-02-19 | 2029-02-19 |
 | [10-Minute Mindfulness Yoga Flow | De-Stress & Energize](https://www.youtube.com/watch?v=UqhxqFBNNb8) | PS Fit | 12 | 2026-05-04 | 2029-05-04 |
 | [Shoulder Pain When Sleeping on Your Side (Rotator Cuff Pain)](https://www.youtube.com/watch?v=LeWJmvz-nxU) | Rehab Science | 9 | 2025-10-28 | 2028-10-28 |
 | [10-minute NSDR yoga nidra for deep rest](https://www.youtube.com/watch?v=_fb7fMqE3qQ) | Sarovara Yoga (Ally Boothroyd) | 12 | 2026-09-09 | 2029-09-09 |
+| [Mindful Yoga Flow to Reset Your Nervous System 🪐 Home Practice](https://www.youtube.com/watch?v=qLGjM9lT9LQ) | Yoga Flow with Maria  | 4 | 2026-09-02 | 2029-09-02 |
 | [Grounding body scan meditation](https://www.youtube.com/watch?v=3X-_qx9Txto) | Yoga With Adriene | 14 | 2025-12-09 | 2028-12-09 |
 | [Gentle bedtime yoga flow](https://www.youtube.com/watch?v=3OsBElyha7Y) | Yoga With Adriene | 11 | 2026-06-23 | 2029-06-23 |
 | [Legs up the wall relaxation](https://www.youtube.com/watch?v=q8N8jkmJP6o) | Yoga With Adriene | 8 | 2026-07-21 | 2029-07-21 |
@@ -1508,10 +1564,53 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (143)
+## Yoga (206)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
+| [25-minute 25 Minute Yoga Nidra for the Heart](https://www.youtube.com/watch?v=3ulKTVR4mfo) | Ally Boothroyd | Sarovara Yoga | 30 | 2025-08-09 | 2027-08-09 |
+| [35-minute NEW | 35 Minute Yoga Nidra for Deep Rest | Ocean Waves](https://www.youtube.com/watch?v=4h3teGKlQ58) | Ally Boothroyd | Sarovara Yoga | 42 | 2026-05-01 | 2028-05-01 |
+| [Yoga Nidra for the Root Chakra](https://www.youtube.com/watch?v=4o9NOa6Nqhw) | Ally Boothroyd | Sarovara Yoga | 36 | 2025-08-06 | 2027-08-06 |
+| [24-minute NEW 24 Minute Yoga Nidra for Deep Rest | Move at the Speed of Nature](https://www.youtube.com/watch?v=ahL1RFy4ZeY) | Ally Boothroyd | Sarovara Yoga | 27 | 2026-06-03 | 2028-06-03 |
+| [20-minute 20 Minute Heart Chakra Yoga Nidra | Deep Rest, Love & Compassion](https://www.youtube.com/watch?v=baoAxeusCpw) | Ally Boothroyd | Sarovara Yoga | 23 | 2026-10-06 | 2028-10-06 |
+| [30-minute 30 Minute Yoga Nidra for Peace](https://www.youtube.com/watch?v=BGY2-Q0Uha0) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-02-23 | 2027-02-23 |
+| [48-minute 48 Minute Yoga Nidra with Rainforest Sounds | Deep Rest & Nervous System Reset](https://www.youtube.com/watch?v=bR7gXYUTSCk) | Ally Boothroyd | Sarovara Yoga | 57 | 2026-04-16 | 2028-04-16 |
+| [30-minute 30 Minute Yoga Nidra for Gratitude | Deep Rest & Relaxation](https://www.youtube.com/watch?v=dhrGJ_qOj74) | Ally Boothroyd | Sarovara Yoga | 33 | 2026-11-17 | 2028-11-17 |
+| [25-minute 25 Minute Yoga Nidra for Deep Rest](https://www.youtube.com/watch?v=fe6JB38xNgs) | Ally Boothroyd | Sarovara Yoga | 28 | 2025-10-15 | 2027-10-15 |
+| [Winter Solstice Yoga Nidra](https://www.youtube.com/watch?v=FMORELwkwCg) | Ally Boothroyd | Sarovara Yoga | 35 | 2024-12-18 | 2026-12-18 |
+| [30-minute 30 Minute Sacral Chakra Yoga Nidra | Flow, Feel & Deep Rest](https://www.youtube.com/watch?v=GznPGYzuOUI) | Ally Boothroyd | Sarovara Yoga | 33 | 2026-07-03 | 2028-07-03 |
+| [30-minute 30 Minute Full Moon Yoga Nidra | Deep Rest & Stillness](https://www.youtube.com/watch?v=HG0ZjY_1RX8) | Ally Boothroyd | Sarovara Yoga | 35 | 2026-11-23 | 2028-11-23 |
+| [20-minute NSDR Yoga Nidra 20 Minutes](https://www.youtube.com/watch?v=hgbDhMUXHms) | Ally Boothroyd | Sarovara Yoga | 23 | 2024-12-05 | 2026-12-05 |
+| [30-minute 30 Minute Yoga Nidra Guided Meditation](https://www.youtube.com/watch?v=ht5PppA_-a0) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-08-25 | 2027-08-25 |
+| [Yoga Nidra Gentle Music](https://www.youtube.com/watch?v=iDLVGrB83eg) | Ally Boothroyd | Sarovara Yoga | 38 | 2025-03-26 | 2027-03-26 |
+| [25-minute Yoga Nidra 25 Minutes Deep Rest](https://www.youtube.com/watch?v=jAyuh5fP5mw) | Ally Boothroyd | Sarovara Yoga | 28 | 2025-04-29 | 2027-04-29 |
+| [Yoga for the Third Chakra](https://www.youtube.com/watch?v=JQ1K2-aDpnU) | Ally Boothroyd | Sarovara Yoga | 49 | 2025-08-12 | 2027-08-12 |
+| [20-minute Yoga Nidra 20 Minutes | Morning Practice](https://www.youtube.com/watch?v=JqIY-UZT-nQ) | Ally Boothroyd | Sarovara Yoga | 21 | 2025-04-23 | 2027-04-23 |
+| [30-minute 30 Minute Yoga Nidra | Peaceful Sacred Forest](https://www.youtube.com/watch?v=K0kdtx3WLBM) | Ally Boothroyd | Sarovara Yoga | 36 | 2025-03-12 | 2027-03-12 |
+| [45-minute 45 Minute Yoga Nidra with Ally Boothroyd](https://www.youtube.com/watch?v=KUVZDuYfKMg) | Ally Boothroyd | Sarovara Yoga | 47 | 2025-05-26 | 2027-05-26 |
+| [Unboxing of Sweet Flowering Wellness Products & More](https://www.youtube.com/watch?v=LVTsqpUSu2M) | Ally Boothroyd | Sarovara Yoga | 11 | 2024-12-15 | 2026-12-15 |
+| [Restorative Yoga for the Full Moon (Ocean Sounds + Positive Affirmations)](https://www.youtube.com/watch?v=MNKusWuRGz4) | Ally Boothroyd | Sarovara Yoga | 34 | 2025-11-30 | 2027-11-30 |
+| [45-minute NEW 45 Minute Yoga Nidra for Deep Rest | Move at the Speed of Nature](https://www.youtube.com/watch?v=mumKtpL8YMQ) | Ally Boothroyd | Sarovara Yoga | 51 | 2026-06-23 | 2028-06-23 |
+| [Waxing Gibbous Moon Restorative Yoga | Day 1 Sacred Rest Immersion](https://www.youtube.com/watch?v=Nl6S17h9KoA) | Ally Boothroyd | Sarovara Yoga | 40 | 2026-05-26 | 2028-05-26 |
+| [23-minute 23 Minute Solar Plexus Yoga Nidra | Confidence, Inner Power & Deep Rest](https://www.youtube.com/watch?v=NnSiQncvZOw) | Ally Boothroyd | Sarovara Yoga | 25 | 2026-09-21 | 2028-09-21 |
+| [25-minute 25 Minute Yoga Nidra for Deep Rest](https://www.youtube.com/watch?v=OwNAi2S-jZI) | Ally Boothroyd | Sarovara Yoga | 27 | 2025-01-14 | 2027-01-14 |
+| [A Reset for Your Nervous System | Rainforest Yoga Nidra](https://www.youtube.com/watch?v=qecwOG6gZSg) | Ally Boothroyd | Sarovara Yoga | 35 | 2026-03-07 | 2028-03-07 |
+| [30-minute 30 Minute Yoga Nidra for Deep Relaxation](https://www.youtube.com/watch?v=R9CwZ8agj5Y) | Ally Boothroyd | Sarovara Yoga | 36 | 2025-07-01 | 2027-07-01 |
+| [30-minute 30 Minute Yoga Nidra Guided Meditation | Voice Only | No Music | Silent Background](https://www.youtube.com/watch?v=rj4Q6Eb6DoM) | Ally Boothroyd | Sarovara Yoga | 33 | 2025-08-30 | 2027-08-30 |
+| [20-minute 20 Minute Yoga Nidra for Abundance & Wealth](https://www.youtube.com/watch?v=sbxqQgsTmLU) | Ally Boothroyd | Sarovara Yoga | 25 | 2025-07-21 | 2027-07-21 |
+| [30-minute Deserving of Deep Rest | 30 Minute Yoga Nidra with Ally Boothroyd](https://www.youtube.com/watch?v=SVmyHt0viNY) | Ally Boothroyd | Sarovara Yoga | 39 | 2026-02-19 | 2028-02-19 |
+| [30-minute Yoga for the Root Chakra | Slow & Grounding Hatha Yoga 30 Minutes](https://www.youtube.com/watch?v=T-6jM6pTXX4) | Ally Boothroyd | Sarovara Yoga | 36 | 2026-08-16 | 2028-08-16 |
+| [Yoga Nidra for the New Year 2025](https://www.youtube.com/watch?v=tPxTbLjyl_s) | Ally Boothroyd | Sarovara Yoga | 41 | 2024-12-30 | 2026-12-30 |
+| [Yoga Nidra Practice](https://www.youtube.com/watch?v=UBH3IUc0i9o) | Ally Boothroyd | Sarovara Yoga | 37 | 2025-05-06 | 2027-05-06 |
+| [30-minute 30 Minute Yoga Nidra for Deep Rest](https://www.youtube.com/watch?v=UdizJ33QTvQ) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-10-29 | 2027-10-29 |
+| [26-minute 26 Minute Guided Yoga Nidra | Relax, Reset & Restore](https://www.youtube.com/watch?v=UHUoT10nvFw) | Ally Boothroyd | Sarovara Yoga | 34 | 2026-03-31 | 2028-03-31 |
+| [20-minute 20 Minute New Moon Yoga Nidra with Ocean Waves | Deep Rest, Renewal & Resting in Being](https://www.youtube.com/watch?v=UqRGQUssOUc) | Ally Boothroyd | Sarovara Yoga | 24 | 2026-05-14 | 2028-05-14 |
+| [30-minute Yoga Nidra 30 Minutes Voice Only](https://www.youtube.com/watch?v=Ut-T7HgFox0) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-10-03 | 2027-10-03 |
+| [Yoga for Root Chakra Activation](https://www.youtube.com/watch?v=v3pkec7hDsg) | Ally Boothroyd | Sarovara Yoga | 43 | 2025-08-10 | 2027-08-10 |
+| [20-minute 20 Minute Yoga Nidra Rapid Deep Rest - Voice Only](https://www.youtube.com/watch?v=x-Rc907hKns) | Ally Boothroyd | Sarovara Yoga | 22 | 2025-11-10 | 2027-11-10 |
+| [Sacral Chakra Yoga Nidra](https://www.youtube.com/watch?v=XtHQXWlK49M) | Ally Boothroyd | Sarovara Yoga | 53 | 2025-10-23 | 2027-10-23 |
+| [25-minute 25 Minute Root Chakra Yoga Nidra | Grounding & Nervous System Reset](https://www.youtube.com/watch?v=y_2e1yN-qqI) | Ally Boothroyd | Sarovara Yoga | 27 | 2026-06-14 | 2028-06-14 |
+| [Yoga Nidra for Deep Relaxation](https://www.youtube.com/watch?v=yj973M6ifB4) | Ally Boothroyd | Sarovara Yoga | 27 | 2025-03-03 | 2027-03-03 |
 | [12-minute Feel Stronger Head to Toe With This 12 Minute Full Body Yoga Workout](https://www.youtube.com/watch?v=NLwmuI-3FD8) | Breathe and Flow | 13 | 2026-08-24 | 2028-08-24 |
 | [30-minute 30 Min Daily Yoga Flow | Every day Full Body Yoga All Levels](https://www.youtube.com/watch?v=0iIEanNe8r8) | Charlie Follows | 32 | 2026-04-26 | 2028-04-26 |
 | [20-minute 20 Min Gentle Yoga Flow | Full Body Yoga Reset](https://www.youtube.com/watch?v=2Qgir3ir6Sw) | Charlie Follows | 22 | 2026-07-05 | 2028-07-05 |
@@ -1540,6 +1639,10 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute 20 Min Yoga For Side Body Strength | Day 4 Strength Series](https://www.youtube.com/watch?v=XBykqbUvRT4) | Charlie Follows | 22 | 2026-05-27 | 2028-05-27 |
 | [20-minute 20 Min Gentle Yoga Routine | Beginner Friendly Full Body Stretch](https://www.youtube.com/watch?v=yXy4gbjopIE) | Charlie Follows | 23 | 2026-08-09 | 2028-08-09 |
 | [20-minute 20 Min Yoga For Full Body Strength | Day 1 Strength Series](https://www.youtube.com/watch?v=ZrZPU00iAJ0) | Charlie Follows | 22 | 2026-05-24 | 2028-05-24 |
+| [40-minute 40 Min Full Body Yoga | Yoga Flow To Stretch & Feel Good](https://www.youtube.com/watch?v=6hA4YA9P_sM) | Charlie Follows | 41 | 2026-11-01 | 2028-11-01 |
+| [20-minute 20 Min Best Daily Yoga Routine | Everyday Full Body Yoga For All Levels](https://www.youtube.com/watch?v=AWj1Y0s2Lq8) | Charlie Follows | 23 | 2026-11-15 | 2028-11-15 |
+| [30-minute 30 Min Best Full Body Yoga Flow | Yoga For All Levels](https://www.youtube.com/watch?v=IemOaCINH6I) | Charlie Follows | 31 | 2026-11-22 | 2028-11-22 |
+| [25-minute 25 Min Morning Mobility Yoga Flow | Full Body Yoga to Wake Up & Stretch](https://www.youtube.com/watch?v=T6r3QtMohl0) | Charlie Follows | 26 | 2026-11-08 | 2028-11-08 |
 | [GET TONED with This FULL BODY YOGA WORKOUT for STRENGTH AND MOBILITY](https://www.youtube.com/watch?v=1DESptJpsYM) | Daniela Suarez | 26 | 2025-06-19 | 2027-06-19 |
 | [THE BEST YOGA WORKOUT FOR FLEXIBILITY, MOBILITY & STRENGTH](https://www.youtube.com/watch?v=iVr2SDej6Vc) | Daniela Suarez | 29 | 2025-10-08 | 2027-10-08 |
 | [FULL BODY TONE with This No Equipment Yoga Calisthenics Workout](https://www.youtube.com/watch?v=L4FGAE46st8) | Daniela Suarez | 23 | 2025-01-28 | 2027-01-28 |
@@ -1551,6 +1654,9 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute 20 min Full Body Yoga Flow & Detox Stretch ft. Eva](https://www.youtube.com/watch?v=esNiXCNRNyY) | emi wong | 24 | 2026-04-18 | 2028-04-18 |
 | [35-minute 35 MIN SOMATIC YOGA EXPERIENCE | SLOW DOWN | RELEASE STRESS & RECONNECT WITH YOURSELF](https://www.youtube.com/watch?v=9SRJW61vQGs) | fitness__kaykay | 42 | 2026-07-26 | 2028-07-26 |
 | [20-minute 20 MIN SOMATIC EXPERIENCE | RELEASE TENSION & FEEL YOUR ENERGY FLOW | RECONNECT](https://www.youtube.com/watch?v=c4hUXZMXTK4) | fitness__kaykay | 27 | 2026-10-29 | 2028-10-29 |
+| [Ed Halliwell: A Meditation for Resting in the Flow of Experience](https://www.youtube.com/watch?v=doqDPqgtqhQ) | Mindful | 19 | 2026-07-24 | 2028-07-24 |
+| [A Meditation for Resting in the Flow of Experience](https://www.youtube.com/watch?v=u8GMwJa0hBk) | Mindful | 19 | 2026-07-24 | 2028-07-24 |
+| [13-minute 13 Min Morning Energizing Flow☀️ Wake Up & Feel Alive | Gentle Morning Workout](https://www.youtube.com/watch?v=aSOpABPMgQc) | MIZI | 14 | 2026-11-18 | 2028-11-18 |
 | [20-minute morning yoga flow](https://www.youtube.com/watch?v=u5QbMDvSK3w) | Move With Nicole | 20 | 2026-05-25 | 2028-05-25 |
 | [40-minute full-body vinyasa flow](https://www.youtube.com/watch?v=7SU59GxGqbo) | Move With Nicole | 42 | 2025-11-20 | 2027-11-20 |
 | [30-minute 30 MIN DAILY YOGA FLOW || Yoga Flow To Stretch & Feel Good](https://www.youtube.com/watch?v=2eC7TlC2NLs) | Move With Nicole | 34 | 2025-01-23 | 2027-01-23 |
@@ -1569,6 +1675,15 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute 20 Min Daily Yoga Flow | Total Body Routine](https://www.youtube.com/watch?v=UAWiUGkMQn4) | Travis Eliot | 23 | 2026-08-01 | 2028-08-01 |
 | [30-minute 30 Min Daily Yoga Flow | Total Body Routine](https://www.youtube.com/watch?v=wwGGfFwhujI) | Travis Eliot | 32 | 2026-09-19 | 2028-09-19 |
 | [15-minute 15 Min Gentle Yoga Routine | Full Body Slow Flow](https://www.youtube.com/watch?v=yS_pDk91LS8) | Travis Eliot | 17 | 2026-08-29 | 2028-08-29 |
+| [20-minute 20 Min Deep Fascia Stretch | Yin Yoga for Hips + Spine](https://www.youtube.com/watch?v=Bi-CES90Rts) | Travis Eliot | 24 | 2026-10-31 | 2028-10-31 |
+| [20-minute 20 min Energizing Power Yoga | All-Levels Flow](https://www.youtube.com/watch?v=Co2l68aA9_g) | Travis Eliot | 22 | 2026-11-14 | 2028-11-14 |
+| [15-minute 15 min Morning Yoga Flow | Full Body for All Levels](https://www.youtube.com/watch?v=RGez16SisIM) | Travis Eliot | 17 | 2026-11-21 | 2028-11-21 |
+| [15-minute 15 Min Daily Yoga Flow | Total Body for All Levels](https://www.youtube.com/watch?v=wX_Rnxlmzeo) | Travis Eliot | 16 | 2026-11-07 | 2028-11-07 |
+| [22-minute Do This for 22 Minutes to TRANSFORM Your Body (Dynamic Flow)](https://www.youtube.com/watch?v=8bweNgRxf5U) | Yoga Flow with Maria  | 23 | 2026-01-20 | 2028-01-20 |
+| [This Gentle Yoga Stretch Will Melt Your Stress Away](https://www.youtube.com/watch?v=pg-dLOnytaI) | Yoga Flow with Maria  | 23 | 2025-12-23 | 2027-12-23 |
+| [14-minute 14 Min Dynamic Yoga Flow: Total Body Tone & Energy (No Equipment)](https://www.youtube.com/watch?v=sstsIQibiAg) | Yoga Flow with Maria  | 15 | 2026-01-24 | 2028-01-24 |
+| [Stretch the Day’s Tension Away: Full Body Evening Yoga Flow](https://www.youtube.com/watch?v=XD2oN2yr7aI) | Yoga Flow with Maria  | 23 | 2026-01-12 | 2028-01-12 |
+| [25-Minute Relaxing Yoga for Stress Relief & Deep Relaxation | Release Tension & Calm the Mind](https://www.youtube.com/watch?v=XlIBmeXS6K0) | Yoga Flow with Maria  | 26 | 2025-12-19 | 2027-12-19 |
 | [Mountain flow, hands-free yoga](https://www.youtube.com/watch?v=arydjHTU0iE) | Yoga With Adriene | 10 | 2026-02-24 | 2028-02-24 |
 | [Gentle yoga for heavy hearts](https://www.youtube.com/watch?v=2akHh5GgzvM) | Yoga With Adriene | 19 | 2026-03-24 | 2028-03-24 |
 | [Yoga for tight hamstrings and lower back](https://www.youtube.com/watch?v=7ZQr_Um3Wlk) | Yoga With Adriene | 11 | 2026-08-11 | 2028-08-11 |
@@ -1620,6 +1735,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [10-minute 10 Minute Morning Yoga - Energy Boost Yoga (Beginner to Intermediate)](https://www.youtube.com/watch?v=w8nPq-MtGOA) | Yoga with Kassandra | 11 | 2025-11-03 | 2027-11-03 |
 | [30-minute Yin Yoga for Fatigue and Depletion - 30 min Unwind](https://www.youtube.com/watch?v=XpVe3GV7IVM) | Yoga with Kassandra | 31 | 2026-03-30 | 2028-03-30 |
 | [20-minute 20 min Full Body Vinyasa - Stretch & Flow](https://www.youtube.com/watch?v=Xtc57FydKSM) | Yoga with Kassandra | 22 | 2026-10-12 | 2028-10-12 |
+| [30-minute 30 min Beginner Yoga Flow - Full Body Stretch for Every Body](https://www.youtube.com/watch?v=jBIo5yCt__E) | Yoga with Kassandra | 28 | 2026-11-09 | 2028-11-09 |
 | [25-minute 25 Min Morning Yoga Flow | Gentle Full Body Stretch for All Levels](https://www.youtube.com/watch?v=_Vrta7j7qHY) | Yoga With Tim | 26 | 2026-08-31 | 2028-08-31 |
 | [30-minute 30 Minute Full Body Yoga Flow for Strength and Flexibility](https://www.youtube.com/watch?v=-HYbAlb26Z0) | Yoga With Tim | 32 | 2025-11-17 | 2027-11-17 |
 | [20-minute 20 Min Gentle Yoga Routine | Beginner Friendly Full Body Stretch](https://www.youtube.com/watch?v=1XWAu1zyNvI) | Yoga With Tim | 25 | 2026-01-16 | 2028-01-16 |
@@ -1655,8 +1771,11 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute 20 Min Morning Yoga Flow | Daily Morning Yoga Routine](https://www.youtube.com/watch?v=XJmou61K5p8) | Yoga With Tim | 25 | 2026-01-08 | 2028-01-08 |
 | [15-minute Day 7 15 Min Gentle Somatic Yoga | Daily Yoga Practice for All Levels](https://www.youtube.com/watch?v=yUtBGJqe45Q) | Yoga With Tim | 15 | 2026-01-06 | 2028-01-06 |
 | [20-minute 20 Min Daily Yoga Flow | Every Day Full Body Yoga All Levels](https://www.youtube.com/watch?v=ZxM0BTZ8RkU) | Yoga With Tim | 25 | 2026-06-15 | 2028-06-15 |
+| [20-minute 20 Min Yoga for Core Strength | Build Stability & Move Better](https://www.youtube.com/watch?v=3HGLnC7KoxA) | Yoga With Tim | 19 | 2026-11-22 | 2028-11-22 |
+| [40-minute 40 Min Full Body Yoga Flow | Build Strength & Improve Flexibility](https://www.youtube.com/watch?v=IoGD8wBke_M) | Yoga With Tim | 41 | 2026-11-15 | 2028-11-15 |
+| [30-minute 30 Min Morning Yoga Flow | Full Body Mobility, Stretch and Strength](https://www.youtube.com/watch?v=kt-392iqxJs) | Yoga With Tim | 28 | 2026-11-01 | 2028-11-01 |
 
-## Pilates (167)
+## Pilates (179)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1691,6 +1810,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute 20 Min STANDING MORNING PILATES | Wake Up + Feel Energised | Stretch + Sweat, Full Body Toning](https://www.youtube.com/watch?v=sWUWf7oWAEM) | Eleni Fit | 25 | 2026-09-14 | 2028-09-14 |
 | [30-minute 30 Min PILATES LEGS + ABS | Round Booty / Toned Thighs + Defined Abs, No Jumping, No Repeat](https://www.youtube.com/watch?v=u7uCo7yw19k) | Eleni Fit | 34 | 2026-03-09 | 2028-03-09 |
 | [30-minute 30 MIN FULL BODY FAT BURNING PILATES HIIT | Tone Lean Muscles | No Repeat, No Jumping](https://www.youtube.com/watch?v=YE3PpKTCkj8) | Eleni Fit | 34 | 2025-09-08 | 2027-09-08 |
+| [10-minute 10 MIN TONED PILATES ARM WORKOUT with Weights | All Standing, Lean Muscles | Quick + Effective](https://www.youtube.com/watch?v=YJXgRih2gYo) | Eleni Fit | 11 | 2026-11-09 | 2028-11-09 |
 | [15-minute 15 min BOOTY AND THIGHS MAT WORKOUT | No Equipment | Pilates Style Routine](https://www.youtube.com/watch?v=J7MHTFfGNMo) | fitbymik | 17 | 2026-01-13 | 2028-01-13 |
 | [No-standing total-body Pilates](https://www.youtube.com/watch?v=TtaQmr5fK6g) | FitnessBlender | 21 | 2026-06-10 | 2028-06-10 |
 | [10-minute Pilates for beginners](https://www.youtube.com/watch?v=ebq5vPWvvOc) | Jessica Valant | 12 | 2025-11-17 | 2027-11-17 |
@@ -1698,6 +1818,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [30-minute Pilates and dumbbells strength](https://www.youtube.com/watch?v=rcA7Z43CLq4) | Jessica Valant | 37 | 2026-02-23 | 2028-02-23 |
 | [10-minute 10min Pilates Full Body Workout - Pilates at Home](https://www.youtube.com/watch?v=tk66IZa1mtY) | Jessica Valant | 13 | 2026-09-14 | 2028-09-14 |
 | [10-minute 10 Minute PILATES CORE WORKOUT - Beginner Friendly!](https://www.youtube.com/watch?v=YQfPxu1GWmw) | Jessica Valant | 13 | 2026-04-21 | 2028-04-21 |
+| [45-minute 45 Min Gentle Pilates Workout - Pilates Workout At Home](https://www.youtube.com/watch?v=6C2ETTxcVS4) | Jessica Valant | 45 | 2026-11-21 | 2028-11-21 |
 | [10-minute DAY 2 | 10MIN EVERYDAY PILATES ABS WORKOUT](https://www.youtube.com/watch?v=_xBE2bRodLw) | Lidia Mera | 12 | 2026-08-05 | 2028-08-05 |
 | [20-minute 20MIN ABS & BOOTY PILATES WORKOUT | no equipment](https://www.youtube.com/watch?v=4r0tvpCgEf4) | Lidia Mera | 23 | 2026-07-26 | 2028-07-26 |
 | [20-minute 20MIN FULL BODY PILATES HOURGLASS WORKOUT | tone & lengthen](https://www.youtube.com/watch?v=auO4911-kKw) | Lidia Mera | 23 | 2026-10-25 | 2028-10-25 |
@@ -1724,12 +1845,17 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [30-minute 30MIN FULL BODY HOURGLASS WORKOUT | at-home pilates](https://www.youtube.com/watch?v=z3bIQgPOLmI) | Lidia Mera | 35 | 2026-05-31 | 2028-05-31 |
 | [20-minute 20MIN FULL BODY PILATES WORKOUT (in pyjamas!) | TONE YOUR BODY & FEEL GOOD | no equipment](https://www.youtube.com/watch?v=z4OejmqHja4) | Lidia Mera | 23 | 2026-10-18 | 2028-10-18 |
 | [20-minute 20MIN full body pilates workout [in pyjamas!] | no equipment](https://www.youtube.com/watch?v=ZkZO_dvEFzE) | Lidia Mera | 23 | 2026-06-29 | 2028-06-29 |
+| [30-minute 30MIN PILATES WORKOUT | hourglass & toned sculpt | no equipment](https://www.youtube.com/watch?v=5unIlca7JfU) | Lidia Mera | 34 | 2026-11-08 | 2028-11-08 |
+| [20-minute 20MIN FULL BODY PILATES WORKOUT | TONED & STRONG BODY | no equipment](https://www.youtube.com/watch?v=CK5rLRGDQLY) | Lidia Mera | 23 | 2026-11-22 | 2028-11-22 |
+| [20-minute 20MIN FULL BODY HOURGLASS PILATES WORKOUT | no equipment](https://www.youtube.com/watch?v=endxgjcIYbo) | Lidia Mera | 23 | 2026-11-15 | 2028-11-15 |
+| [20-minute 20MIN FULL BODY PILATES WORKOUT | tone & lengthen your body | no equipment](https://www.youtube.com/watch?v=FF6v6BAFKLE) | Lidia Mera | 23 | 2026-11-01 | 2028-11-01 |
 | [10-minute 10 Min Daily Pilates Abs Workout at Home | The Best Core Routine for Women with Lilly Sabri](https://www.youtube.com/watch?v=pQIlKUhUcXo) | Lilly Sabri | 12 | 2026-10-21 | 2028-10-21 |
 | [12-minute 12 MINUTE STANDING PILATES WORKOUT | Full Body  | ABS & Core |  No Equipment - Lucy Wyndham-Read](https://www.youtube.com/watch?v=r2iBfZdj1lo) | Lucy Wyndham-Read | 14 | 2026-07-02 | 2028-07-02 |
 | [40-minute 40 Minute Full Body Workout Pilates Strength | All Standing](https://www.youtube.com/watch?v=0VNAbTZxAJQ) | Marie Steffen | 40 | 2025-12-28 | 2027-12-28 |
 | [45-minute Day 10 - 45 Min. Power Pilates Workout to Build Strength & Flexibility | Upper Body & Deep Core](https://www.youtube.com/watch?v=JAJbmilAyWw) | Marie Steffen | 46 | 2025-10-22 | 2027-10-22 |
 | [40-minute 40 Min. Full Body Pilates x Strength Workout | The Longevity Plan Vol. 2 - Day 6](https://www.youtube.com/watch?v=pllFWeCDiX4) | Marie Steffen | 44 | 2026-01-17 | 2028-01-17 |
 | [40-minute Day 7 - 40 Min. Power Pilates Workout to Build Strength & Flexibility | Upper Body & Deep Core](https://www.youtube.com/watch?v=Yo3_658AXMw) | Marie Steffen | 40 | 2025-10-15 | 2027-10-15 |
+| [Introducing The Program: A Pilates & Strength Plan Built for You](https://www.youtube.com/watch?v=5JeU_KXqn-k) | Marie Steffen | 22 | 2026-11-16 | 2028-11-16 |
 | [30-minute 30 MIN Standing Pilates 🔥 Burn Fat Fast & Slim Full Body (No Equipment)](https://www.youtube.com/watch?v=2qMSuv7V0cU) | MIZI | 31 | 2026-04-01 | 2028-04-01 |
 | [20-minute 20 MIN STANDING PILATES 🔥 BURN FAT FAST & SLIM BODY (No Equipment)](https://www.youtube.com/watch?v=J4b4JhHiR80) | MIZI | 24 | 2026-09-02 | 2028-09-02 |
 | [40-minute 40 MIN PILATES WORKOUT - Full Body Tone Up | No Equipment](https://www.youtube.com/watch?v=PhMmfR9qbpM) | MIZI | 41 | 2026-10-21 | 2028-10-21 |
@@ -1752,6 +1878,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [20-minute 20 MIN PILATES WORKOUT || Upper Body & Core (Moderate/Intermediate)](https://www.youtube.com/watch?v=ta_k5QZLkfk) | Move With Nicole | 22 | 2025-08-29 | 2027-08-29 |
 | [30-minute 30 MIN PILATES WORKOUT || Beginner to Moderate Pilates (No Equipment)](https://www.youtube.com/watch?v=wtVyZmHnlxM) | Move With Nicole | 31 | 2025-08-22 | 2027-08-22 |
 | [25-minute 25 MIN PILATES WORKOUT || Intermediate Mat Pilates (No Equipment)](https://www.youtube.com/watch?v=xNCj6JnQq4Q) | Move With Nicole | 27 | 2025-10-15 | 2027-10-15 |
+| [20-minute 20 MIN PILATES CORE & ABS WORKOUT || Intermediate Pilates (No Equipment)](https://www.youtube.com/watch?v=SG8TNtj8UWE) | Move With Nicole | 21 | 2026-11-19 | 2028-11-19 |
 | [12-minute 12 MIN PRETTY ABS + ARMS I floor only, creative exercises, Pilates inspired I No Equipment](https://www.youtube.com/watch?v=9ENNbbYNXxw) | Pamela Reif | 13 | 2025-05-21 | 2027-05-21 |
 | [20-minute 20 MIN PILATES WORKOUT - Slow Full Body Toning I Floor only, Low Impact](https://www.youtube.com/watch?v=UpUEktyiSpE) | Pamela Reif | 21 | 2025-09-17 | 2027-09-17 |
 | [Advanced classical Pilates flow on the mat](https://www.youtube.com/watch?v=xoovsO80fdk) | Pilates by Zola | 30 | 2026-05-21 | 2028-05-21 |
@@ -1824,6 +1951,10 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [15-minute HEATWAVE PILATES | 15 Min Slow Flow Pilates](https://www.youtube.com/watch?v=XaVpGkokSOE) | The Girl With The Pilates Mat | 29 | 2026-07-10 | 2028-07-10 |
 | [25-minute Pilates Flow 25 Min Full Body Alignment, Strength and Posture Workout | Day 5 Live Check In](https://www.youtube.com/watch?v=XTwy_orgbYw) | The Girl With The Pilates Mat | 49 | 2026-05-08 | 2028-05-08 |
 | [Standing Pilates Ring Workout to Tone Arms, Back and Shoulders After 40](https://www.youtube.com/watch?v=ZxLJ8jbnURc) | The Girl With The Pilates Mat | 15 | 2026-06-08 | 2028-06-08 |
+| [15-minute 15 Min Pilates Strength: Build Muscle After 50 (Weights Optional)](https://www.youtube.com/watch?v=cd35_6q3qV4) | The Girl With The Pilates Mat | 18 | 2026-11-23 | 2028-11-23 |
+| [25-minute Mat Pilates: Release Lower Back & Hip Tightness Live | 25 Min](https://www.youtube.com/watch?v=OZV1W71cZK4) | The Girl With The Pilates Mat | 49 | 2026-11-20 | 2028-11-20 |
+| [15-minute 15 Min Total Abs and Core  | No Equipment, No Music Intermediate Pilates Workout](https://www.youtube.com/watch?v=SqDeIFsksn0) | The Girl With The Pilates Mat | 15 | 2026-11-09 | 2028-11-09 |
+| [20-minute Standing Pilates for Seniors  BUILD MUSCLE & STRENGTHEN BONES  (Weights Optional) 20 MIn](https://www.youtube.com/watch?v=VtkQcNN6R5k) | The Girl With The Pilates Mat | 46 | 2026-11-02 | 2028-11-02 |
 | [20-minute full-body mat Pilates with weights](https://www.youtube.com/watch?v=nfmcXtwGYsk) | Yoga with Kassandra | 19 | 2026-02-02 | 2028-02-02 |
 | [15-minute full-body mat Pilates](https://www.youtube.com/watch?v=v5mOBrVzh8E) | Yoga with Kassandra | 18 | 2026-07-06 | 2028-07-06 |
 | [15-minute Pilates sculpt: core and glutes](https://www.youtube.com/watch?v=neL52b6VQoI) | Yoga with Kassandra | 18 | 2025-12-29 | 2027-12-29 |
@@ -1839,7 +1970,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [Jamie Oliver's Crispy Potato Rosti & Smoked Alaskan Sockeye Salmon](https://www.youtube.com/watch?v=LWokaHQPCUc) | Jamie Oliver | 7 | 2026-10-12 | 2032-10-12 |
 | [Comforting Korean Style Chicken Hotpot | Jamie Oliver](https://www.youtube.com/watch?v=nyYVQoooxD4) | Jamie Oliver | 6 | 2026-10-22 | 2032-10-22 |
 
-## Running warm-ups (5)
+## Running warm-ups (6)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1847,6 +1978,7 @@ Revision 85, published 2026-11-30, valid until 2026-12-07. These are the only vi
 | [10-minute 10 Min Glute Activation Workout with Lilly Sabri | No Equipment](https://www.youtube.com/watch?v=hT1RnnTYehI) | Lilly Sabri | 12 | 2026-10-07 | 2028-10-07 |
 | [Standing dynamic pre-run warm-up with drill alternative](https://www.youtube.com/watch?v=0CfnEwagJYA) | mobility by julia reppel | 5 | 2025-05-15 | 2027-05-15 |
 | [5-minute The 5 Minute Running Warm Up You'll Actually Do (All Standing)](https://www.youtube.com/watch?v=sQUjqODk0V0) | mobility by julia reppel | 6 | 2026-07-23 | 2028-07-23 |
+| [6-minute 6 MIN MORNING ROUTINE - every day for: Lymph Activation, Longevity, Health & reduce Puffiness](https://www.youtube.com/watch?v=JDbtOtE5wjo) | Pamela Reif | 8 | 2026-11-18 | 2028-11-18 |
 | [Standing pre-run mobility warm-up with balance support](https://www.youtube.com/watch?v=SfCguQSYiwk) | Yoga With Tim | 6 | 2026-03-01 | 2028-03-01 |
 
 ## Sleep guidance (3)

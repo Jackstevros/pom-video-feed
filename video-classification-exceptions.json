@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T22:57:04.801Z",
+  "generatedAt": "2026-12-01T01:12:18.069Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1655,
-  "exceptionCount": 86,
+  "readyCount": 1787,
+  "exceptionCount": 112,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
@@ -2560,6 +2560,808 @@
       "answerNotes": "",
       "recipeDetailsJson": "",
       "ownerApprovalRef": "owner-bulk-video-approval-2026-11-23"
+    },
+    {
+      "reviewNumber": 3,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "AxCzTmLw7BA",
+      "url": "https://www.youtube.com/watch?v=AxCzTmLw7BA",
+      "title": "15 Minute Yoga Nidra for Deep Rest | Reset Your Nervous System",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 17,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 4,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "IjW87FfK2QI",
+      "url": "https://www.youtube.com/watch?v=IjW87FfK2QI",
+      "title": "NEW 10 Minute Yoga Nidra For Deep Rest | Ocean Waves",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 15,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 5,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "lK8FHZfMNs8",
+      "url": "https://www.youtube.com/watch?v=lK8FHZfMNs8",
+      "title": "Portugal Yoga and Yoga Nidra Retreat with Ally Boothroyd",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 5,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 7,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "OvLDzyBkZV0",
+      "url": "https://www.youtube.com/watch?v=OvLDzyBkZV0",
+      "title": "10 Minute Guided Yoga Nidra",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 14,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 8,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "pbkCSkUC77k",
+      "url": "https://www.youtube.com/watch?v=pbkCSkUC77k",
+      "title": "NEW - 15 Minute Yoga Nidra for Deep Rest | Voice Only, No Music",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 17,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 9,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "U0Exv24Zzhg",
+      "url": "https://www.youtube.com/watch?v=U0Exv24Zzhg",
+      "title": "NEW 8 Minute NSDR Yoga Nidra | Non Sleep Deep Rest",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 10,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 10,
+      "priority": "QUICK_FACT_FIX",
+      "videoId": "up9Uaqj39Xc",
+      "url": "https://www.youtube.com/watch?v=up9Uaqj39Xc",
+      "title": "NEW - 15 Minute Yoga Nidra | Deep Relaxation Through Opposites",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 20,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 11,
+      "priority": "QUICK_FACT_FIX",
+      "videoId": "vqMkmefTEeg",
+      "url": "https://www.youtube.com/watch?v=vqMkmefTEeg",
+      "title": "15 Minute Yoga Nidra Deep Rest",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 20,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 19,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "0KuNI-kxlUw",
+      "url": "https://www.youtube.com/watch?v=0KuNI-kxlUw",
+      "title": "Gentle Yoga for Stress Relief & Relaxation (Beginner Friendly)",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 10,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 20,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "5wfODrMXBBU",
+      "url": "https://www.youtube.com/watch?v=5wfODrMXBBU",
+      "title": "Cozy Yoga at Home | No Talking, Just Music & Relaxing Stretches ☕",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 21,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "AYtzRNXyrXk",
+      "url": "https://www.youtube.com/watch?v=AYtzRNXyrXk",
+      "title": "11 Min Full Body Yoga for Muscle Tone & Inner Peace | Sculpt & Relax",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 12,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 22,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "BdQcFxygKEA",
+      "url": "https://www.youtube.com/watch?v=BdQcFxygKEA",
+      "title": "Reset | Quick Calming Yoga for Instantly Reducing Stress ⏱️",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 5,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 23,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "fuoUL19cqrE",
+      "url": "https://www.youtube.com/watch?v=fuoUL19cqrE",
+      "title": "Calming Yoga at Home | Quick Relaxation & Stress Relief 🌿",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 24,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "gvd02A19u48",
+      "url": "https://www.youtube.com/watch?v=gvd02A19u48",
+      "title": "Evening Yoga Routine for Deep Relaxation 🧘‍♀️✨",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 25,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "IO8f3XBU44o",
+      "url": "https://www.youtube.com/watch?v=IO8f3XBU44o",
+      "title": "Deep Relaxation Yoga ✨ Full Body Tension Release (No Equipment)",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 8,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [
+        {
+          "equipment": "NONE",
+          "source": "OWNER_REVIEWED_TITLE",
+          "quote": "no equipment"
+        }
+      ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 26,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "OL0bCh12TdE",
+      "url": "https://www.youtube.com/watch?v=OL0bCh12TdE",
+      "title": "Deep Back & Leg Release (Slow, Relaxing Stretch) ☁️",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 27,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "oNn6u2SP4tE",
+      "url": "https://www.youtube.com/watch?v=oNn6u2SP4tE",
+      "title": "ASMR Yoga for Sleep & Anxiety 🧘🏻‍♀️ Gentle Stretch & Soft Spoken Whispers",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 28,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "ou6s7uPJldA",
+      "url": "https://www.youtube.com/watch?v=ou6s7uPJldA",
+      "title": "Relaxing Yoga for a Lean & Toned Body 🧘‍♀️ Daily Stress Relief Flow",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 10,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 30,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "UQ3y6WP1now",
+      "url": "https://www.youtube.com/watch?v=UQ3y6WP1now",
+      "title": "The Ultimate Sunday Reset Yoga ✨ Cozy Home Practice for Relaxation",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 31,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "VPSjbHc3BAY",
+      "url": "https://www.youtube.com/watch?v=VPSjbHc3BAY",
+      "title": "Evening Yoga | Gentle Stretch to Unwind & Relax ☁️",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 32,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "Wwb3ZeIz5NM",
+      "url": "https://www.youtube.com/watch?v=Wwb3ZeIz5NM",
+      "title": "Deep Restorative Yoga at Home 🕯️ Soft Stretches for Complete Relaxation",
+      "category": "EXTENDED_MOBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": null,
+      "minutes": 4,
+      "blockers": [
+        {
+          "code": "LEVEL",
+          "question": "What movement-skill level is this session: BEGINNER, INTERMEDIATE or ADVANCED?"
+        },
+        {
+          "code": "DURATION",
+          "question": "The full runtime does not fit this action (20–40 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 49,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "esgYhF8tg7o",
+      "url": "https://www.youtube.com/watch?v=esgYhF8tg7o",
+      "title": "How to Get Up Easily | Sit to Rise Mobility Routine",
+      "category": "RUNNER_FLEXIBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 12,
+      "blockers": [
+        {
+          "code": "FOLLOW_ALONG",
+          "question": "Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 83,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "0YEEGwk5AcM",
+      "url": "https://www.youtube.com/watch?v=0YEEGwk5AcM",
+      "title": "How to Get Flexible Without Stretching for Hours ",
+      "category": "RUNNER_FLEXIBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 6,
+      "blockers": [
+        {
+          "code": "FOLLOW_ALONG",
+          "question": "Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 84,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "aaNkA-o9h08",
+      "url": "https://www.youtube.com/watch?v=aaNkA-o9h08",
+      "title": "10min Full Body Yoga Flow ✨ Stretch & Relax at Home (No Equipment)",
+      "category": "RUNNER_FLEXIBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 11,
+      "blockers": [
+        {
+          "code": "EQUIPMENT_CONFLICT",
+          "question": "The listed equipment conflicts with the creator description, or several items are required. Record all required equipment; do not choose a single item if several are necessary."
+        }
+      ],
+      "equipmentEvidence": [
+        {
+          "equipment": "NONE",
+          "source": "OWNER_REVIEWED_TITLE",
+          "quote": "no equipment"
+        },
+        {
+          "equipment": null,
+          "source": "CREATOR_DESCRIPTION",
+          "quote": "No equipment needed, just your mat and a moment of peace. Let's flow together. 🌸",
+          "conflict": true
+        }
+      ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 86,
+      "priority": "ROUTING_REVIEW",
+      "videoId": "Ndh-rlXBmb8",
+      "url": "https://www.youtube.com/watch?v=Ndh-rlXBmb8",
+      "title": "How to get Flexible Legs FAST! (Stretches for Splits at Home)",
+      "category": "RUNNER_FLEXIBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 10,
+      "blockers": [
+        {
+          "code": "FOLLOW_ALONG",
+          "question": "Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note."
+        }
+      ],
+      "equipmentEvidence": [
+        {
+          "equipment": "NONE",
+          "source": "CREATOR_DESCRIPTION",
+          "quote": "No equipment needed—just you and a comfortable floor space! 🏠In this video: 3 Secret stretches for deeper splits"
+        }
+      ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
+      "reviewNumber": 134,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "waC2GIaDKCc",
+      "url": "https://www.youtube.com/watch?v=waC2GIaDKCc",
+      "title": "30 Minute Yoga Nidra | Reset Your Nervous System",
+      "category": "YOGA",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 32,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-11-28, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
     }
   ],
   "additionalApprovals": [
@@ -2568,6 +3370,12 @@
       "approved": 4,
       "ready": 3,
       "held": 1
+    },
+    {
+      "ref": "owner-bulk-video-approval-2026-11-30",
+      "approved": 158,
+      "ready": 132,
+      "held": 26
     }
   ],
   "strengthFollowup": {
