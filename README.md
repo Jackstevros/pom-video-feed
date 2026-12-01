@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 86, published 2026-12-01, valid until 2026-12-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 87, published 2026-12-01, valid until 2026-12-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (280)
 
@@ -358,12 +358,19 @@ Revision 86, published 2026-12-01, valid until 2026-12-08. These are the only vi
 |---|---|---|---|---|
 | [20-minute intermediate kettlebell mobility + strength](https://www.youtube.com/watch?v=7wNrGs3EO70) | mobility by julia reppel | 24 | 2026-04-13 | 2028-04-13 |
 
-## Guided recovery (56)
+## Guided recovery (63)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
 | [Grounding Breathing Meditation](https://www.youtube.com/watch?v=6MutdAOfPkQ) | Ally Boothroyd | Sarovara Yoga | 15 | 2024-10-09 | 2027-10-09 |
+| [15-minute 15 Minute Yoga Nidra for Deep Rest | Reset Your Nervous System](https://www.youtube.com/watch?v=AxCzTmLw7BA) | Ally Boothroyd | Sarovara Yoga | 17 | 2026-10-16 | 2029-10-16 |
+| [10-minute NEW 10 Minute Yoga Nidra For Deep Rest | Ocean Waves](https://www.youtube.com/watch?v=IjW87FfK2QI) | Ally Boothroyd | Sarovara Yoga | 15 | 2026-05-05 | 2029-05-05 |
 | [15-minute 15 Minute Yoga Nidra for Deep Rest | Gentle OM Meditation Music](https://www.youtube.com/watch?v=mpONRXyHtuI) | Ally Boothroyd | Sarovara Yoga | 19 | 2026-08-11 | 2029-08-11 |
+| [10-minute 10 Minute Guided Yoga Nidra](https://www.youtube.com/watch?v=OvLDzyBkZV0) | Ally Boothroyd | Sarovara Yoga | 14 | 2025-11-27 | 2028-11-27 |
+| [15-minute NEW - 15 Minute Yoga Nidra for Deep Rest | Voice Only, No Music](https://www.youtube.com/watch?v=pbkCSkUC77k) | Ally Boothroyd | Sarovara Yoga | 17 | 2026-10-26 | 2029-10-26 |
+| [8-minute NEW 8 Minute NSDR Yoga Nidra | Non Sleep Deep Rest](https://www.youtube.com/watch?v=U0Exv24Zzhg) | Ally Boothroyd | Sarovara Yoga | 10 | 2026-09-16 | 2029-09-16 |
+| [15-minute NEW - 15 Minute Yoga Nidra | Deep Relaxation Through Opposites](https://www.youtube.com/watch?v=up9Uaqj39Xc) | Ally Boothroyd | Sarovara Yoga | 20 | 2026-07-06 | 2029-07-06 |
+| [15-minute 15 Minute Yoga Nidra Deep Rest](https://www.youtube.com/watch?v=vqMkmefTEeg) | Ally Boothroyd | Sarovara Yoga | 20 | 2024-12-11 | 2027-12-11 |
 | [Relaxing bedtime stretch in bed](https://www.youtube.com/watch?v=oQXtZS58uzI) | amy dot | 15 | 2026-10-16 | 2029-10-16 |
 | [8-minute Give Me 8 Minutes and I Make You Feel Loose, Calm, and Better in Your Body](https://www.youtube.com/watch?v=VB-9GH5mhkM) | Breathe and Flow | 10 | 2026-07-27 | 2029-07-27 |
 | [Yoga Therapy: Focus and Mindfulness](https://www.youtube.com/watch?v=TadD91LdT6w) | Cleveland Clinic | 4 | 2026-11-23 | 2029-11-23 |
