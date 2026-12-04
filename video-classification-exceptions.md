@@ -2,17 +2,17 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1794**
-- Videos with specific unresolved facts or routing conflicts: **105**
+- Ready for automatic daily recommendations, subject to publication checks: **1792**
+- Videos with specific unresolved facts or routing conflicts: **107**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 353 | 14 |
+| BEGINNER_STRENGTH | 405 | 352 | 15 |
 | STRENGTH_TRAINING | 696 | 636 | 30 |
-| PILATES | 204 | 197 | 4 |
+| PILATES | 204 | 196 | 5 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
@@ -35,6 +35,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=pZ1Xzrh_els) · BEGINNER_STRENGTH · Already approved
 
 - **EQUIPMENT_CONFLICT**: The listed equipment conflicts with the creator description, or several items are required. Record all required equipment; do not choose a single item if several are necessary.
+
+### 80. 20 Minute Full Body No Equipment Workout to help you Lose Weight & Build Muscle 🔥
+
+[Open this exact video](https://www.youtube.com/watch?v=7S-9GJ5q-Ic) · BEGINNER_STRENGTH · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-02, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 83. 20 minute Lower Body Dumbbell LEGS & GLUTES Workout | Strength, Muscle & Tone 🔥
 
@@ -218,6 +224,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-04-07, older than 2 years (exercise); technical recheck required, no content reapproval.
 
+### 429. Tone Your Abs and Booty in Just 11 Minutes a Day | Pilates Workout
+
+[Open this exact video](https://www.youtube.com/watch?v=0fo2zj8RLj8) · PILATES · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-02, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 450. 30 MIN FULL BODY FAT BURNING PILATES HIIT + Tone Lean Muscles | With Weights, No Repeat, No Jumping
 
 [Open this exact video](https://www.youtube.com/watch?v=sLT2JQNOZRg) · PILATES · Already approved
@@ -315,17 +327,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=ME9EOKCYL4k) · RUNNER_FLEXIBILITY · Already approved
 
 - **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 851. 12 MIN CREATIVE BOOTY - magic Glute Activation I knee friendly, no fire hydrants, no squats
-
-[Open this exact video](https://www.youtube.com/watch?v=-RF9eqIZBew) · RUNNING_WARMUP · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-11-19, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 893. 15 MIN MORNING YOGA FLOW || Feel Good Yoga Flow
-
-[Open this exact video](https://www.youtube.com/watch?v=8URMcK7_PjY) · YOGA · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-11-03, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 The CSV and JSON contain every exception; this page previews the first 50.

@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 87, published 2026-12-01, valid until 2026-12-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 88, published 2026-12-04, valid until 2026-12-11. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (280)
 
@@ -426,7 +426,7 @@ Revision 87, published 2026-12-01, valid until 2026-12-08. These are the only vi
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (380)
+## Beginner strength (379)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -612,7 +612,6 @@ Revision 87, published 2026-12-01, valid until 2026-12-08. These are the only vi
 | [20-minute 20 minute Abs, Arms, Back & Chest BODYWEIGHT Workout for Upper Body Strength 💪🏽](https://www.youtube.com/watch?v=2JFng2hkJcg) | MrandMrsMuscle | 23 | 2026-04-27 | 2028-04-27 |
 | [20-minute 20 minute Full Body ALL STANDING Dumbbell Workout to Build Muscle & Strength](https://www.youtube.com/watch?v=2v7fKkZAM1k) | MrandMrsMuscle | 23 | 2025-03-17 | 2027-03-17 |
 | [20-minute 20 minute Full Body Chair Workout | Bodyweight & Knee-Friendly](https://www.youtube.com/watch?v=7bNq_mZnC7E) | MrandMrsMuscle | 23 | 2025-06-23 | 2027-06-23 |
-| [20-minute 20 Minute Full Body No Equipment Workout to help you Lose Weight & Build Muscle 🔥](https://www.youtube.com/watch?v=7S-9GJ5q-Ic) | MrandMrsMuscle | 23 | 2024-12-02 | 2026-12-02 |
 | [20-minute 20 minute Full Body Dumbbell Strength Workout | Build Muscle & Tone 🔥](https://www.youtube.com/watch?v=86zP49itZ1o) | MrandMrsMuscle | 24 | 2026-08-24 | 2028-08-24 |
 | [20-minute 20 minute Upper Body & Abs Dumbbell Workout to Build, Strengthen & Tone Muscle](https://www.youtube.com/watch?v=AWG6Vj3OfmE) | MrandMrsMuscle | 23 | 2025-04-22 | 2027-04-22 |
 | [20-minute 20 minute Upper Body & Abs Dumbbell Workout | Muscle, Strength & Toning 💪🏽](https://www.youtube.com/watch?v=CDv9Rt4yHFY) | MrandMrsMuscle | 23 | 2026-02-16 | 2028-02-16 |
@@ -1782,7 +1781,7 @@ Revision 87, published 2026-12-01, valid until 2026-12-08. These are the only vi
 | [40-minute 40 Min Full Body Yoga Flow | Build Strength & Improve Flexibility](https://www.youtube.com/watch?v=IoGD8wBke_M) | Yoga With Tim | 41 | 2026-11-15 | 2028-11-15 |
 | [30-minute 30 Min Morning Yoga Flow | Full Body Mobility, Stretch and Strength](https://www.youtube.com/watch?v=kt-392iqxJs) | Yoga With Tim | 28 | 2026-11-01 | 2028-11-01 |
 
-## Pilates (179)
+## Pilates (178)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1795,7 +1794,6 @@ Revision 87, published 2026-12-01, valid until 2026-12-08. These are the only vi
 | [15-minute Pilates Abs Workout - Tight Core & Waist - 15 min](https://www.youtube.com/watch?v=T4YKn7lubBo) | Chloe Ting | 16 | 2025-06-23 | 2027-06-23 |
 | [20-minute 20 Min Pilates Booty Workout | Sculpting Pilates - No Equipment No Repeat](https://www.youtube.com/watch?v=usPQUk45Y2Q) | Chloe Ting | 22 | 2025-06-25 | 2027-06-25 |
 | [15-minute 15 Min Pilates Core and Abs Workout - Deep Core (At Home Moderate Pilates)](https://www.youtube.com/watch?v=xBwidmJZ_q8) | Chloe Ting | 18 | 2026-06-16 | 2028-06-16 |
-| [11-minute Tone Your Abs and Booty in Just 11 Minutes a Day | Pilates Workout](https://www.youtube.com/watch?v=0fo2zj8RLj8) | Daniela Suarez | 11 | 2024-12-02 | 2026-12-02 |
 | [15-minute 15 MIN FULL BODY PILATES WORKOUT for Toning and Strength | Low Impact](https://www.youtube.com/watch?v=gsAf0bmgkLk) | Daniela Suarez | 15 | 2025-11-26 | 2027-11-26 |
 | [15-minute 15 MIN PILATES ABS | Can You Finish This Intense Core Workout?](https://www.youtube.com/watch?v=Gt5yStT4vt8) | Daniela Suarez | 17 | 2025-11-17 | 2027-11-17 |
 | [SNOW PILATES Workout That Will Make Your Booty & Core BURN!](https://www.youtube.com/watch?v=oEgRzs3zx_w) | Daniela Suarez | 13 | 2025-03-04 | 2027-03-04 |

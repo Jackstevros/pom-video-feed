@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T01:39:42.183Z",
+  "generatedAt": "2026-12-04T07:01:28.134Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1794,
-  "exceptionCount": 105,
+  "readyCount": 1792,
+  "exceptionCount": 107,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
-      "ready": 353,
-      "exceptions": 14
+      "ready": 352,
+      "exceptions": 15
     },
     "STRENGTH_TRAINING": {
       "approved": 696,
@@ -20,8 +20,8 @@
     },
     "PILATES": {
       "approved": 204,
-      "ready": 197,
-      "exceptions": 4
+      "ready": 196,
+      "exceptions": 5
     },
     "COOK_ALONG_RECIPE": {
       "approved": 20,
@@ -122,6 +122,38 @@
           "source": "CREATOR_DESCRIPTION",
           "quote": "Equipment Needed: Dumbbells & Adjustable Bench",
           "conflict": true
+        }
+      ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 80,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "7S-9GJ5q-Ic",
+      "url": "https://www.youtube.com/watch?v=7S-9GJ5q-Ic",
+      "title": "20 Minute Full Body No Equipment Workout to help you Lose Weight & Build Muscle 🔥",
+      "category": "BEGINNER_STRENGTH",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "DUMBBELLS",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 23,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-02, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [
+        {
+          "equipment": "NONE",
+          "source": "OWNER_REVIEWED_TITLE",
+          "quote": "no equipment"
         }
       ],
       "answerEquipment": "",
@@ -944,6 +976,32 @@
         {
           "code": "TECHNICAL_AVAILABILITY",
           "question": "Published 2024-04-07, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 429,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "0fo2zj8RLj8",
+      "url": "https://www.youtube.com/watch?v=0fo2zj8RLj8",
+      "title": "Tone Your Abs and Booty in Just 11 Minutes a Day | Pilates Workout",
+      "category": "PILATES",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 11,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-02, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [],
