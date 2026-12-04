@@ -191,6 +191,102 @@
       "kordUse": "Swimming shows load flags in the Training injury projection, but no percentage.",
       "url": "https://doi.org/10.1136/bjsm.2008.047282",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "kerksick2017",
+      "cite": "Kerksick 2017",
+      "short": "Kerksick et al. 2017 · ISSN position stand · nutrient timing",
+      "title": "International Society of Sports Nutrition position stand: nutrient timing",
+      "byline": "Kerksick et al. · Journal of the International Society of Sports Nutrition · 2017",
+      "studied": "A review of the research on when to eat carbohydrate and protein around training and competition.",
+      "found": "For sessions over about an hour at high intensity, about 30–60 g of carbohydrate an hour, taken every 10–15 minutes, helps. Carb-rich meals are advised for several hours before efforts over 90 minutes, and 3–4 days of very high carbohydrate (about 8–10 g per kg a day) with reduced training maximises glycogen before endurance events.",
+      "kordUse": "Recaps and Before you go suggest carbs from about 40 minutes into long runs and rides, carb-rich meals before sessions over 90 minutes, and carb loading in race week.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "jeukendrup2014",
+      "cite": "Jeukendrup 2014",
+      "short": "Jeukendrup 2014 · Sports Medicine · carbohydrate during exercise",
+      "title": "A step towards personalized sports nutrition: carbohydrate intake during exercise",
+      "byline": "Jeukendrup · Sports Medicine · 2014",
+      "studied": "A review of studies on how much carbohydrate athletes can use during exercise of different lengths.",
+      "found": "A single carbohydrate source can be used at up to about 60 g an hour, the recommendation for efforts of 2–3 hours; small amounts help in efforts of about an hour.",
+      "kordUse": "Fuel tips for long runs and rides use 30–60 g an hour.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4008807",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "sawka2007",
+      "cite": "ACSM 2007",
+      "short": "Sawka et al. 2007 · ACSM position stand · exercise and fluid replacement",
+      "title": "American College of Sports Medicine position stand: Exercise and fluid replacement",
+      "byline": "Sawka et al. · Medicine & Science in Sports & Exercise · 2007",
+      "studied": "The evidence on fluid and electrolyte needs before, during and after exercise.",
+      "found": "Drinking with normal meals and fluids several hours before exercise helps you start hydrated. Sweat rates vary a lot between people, so personal plans are recommended; sweat rate can be estimated by weighing yourself before and after exercise.",
+      "kordUse": "After hot sessions and before hot or long ones, KORD suggests drinking with meals beforehand and checking your sweat rate. It never sets a fixed drinking mile.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17277604/",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "dongli2026",
+      "cite": "Dong 2026",
+      "short": "Dong & Li 2026 · PLOS One · pacing in 78,912 Boston Marathon finishers",
+      "title": "Pacing strategy patterns and performance outcomes in marathon running: a large-scale analysis of split time data",
+      "byline": "Dong & Li · PLOS One · 2026",
+      "studied": "Split times from 78,912 Boston Marathon finishers (2015–2017).",
+      "found": "Even pacing was the most common pattern and was consistently linked to the fastest finish times across ages and performance levels.",
+      "kordUse": "When a run starts fast and fades, the next long run suggests holding the first miles at target. Marathon-pace sessions remind you that even pacing goes with faster finishes.",
+      "url": "https://ideas.repec.org/a/plo/pone00/0352808.html",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "ristanovic2023",
+      "cite": "Ristanović 2023",
+      "short": "Ristanović et al. 2023 · Frontiers in Psychology · Vienna marathon pacing",
+      "title": "The pacing differences in performance levels of marathon and half-marathon runners",
+      "byline": "Ristanović et al. · Frontiers in Psychology · 2023",
+      "studied": "Split times from 208,760 Vienna City Marathon and half-marathon finishers (2006–2018).",
+      "found": "Runners of every level slowed during the race, and better runners paced more evenly than slower runners.",
+      "kordUse": "Supports the even-pacing tip after a fast start and fade.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10771621/",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "stutz2019",
+      "cite": "Stutz 2019",
+      "short": "Stutz et al. 2019 · Sports Medicine · evening exercise and sleep",
+      "title": "Effects of evening exercise on sleep in healthy participants: a systematic review and meta-analysis",
+      "byline": "Stutz et al. · Sports Medicine · 2019",
+      "studied": "23 studies comparing sleep after a single evening exercise session with no exercise, in healthy adults.",
+      "found": "Evening exercise did not harm sleep and slightly increased deep sleep. Vigorous exercise ending within an hour of bedtime may delay sleep and shorten it.",
+      "kordUse": "Before you go suggests swapping or easing a hard session that would end within an hour of your usual bedtime; easy evening sessions are fine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "armstrong2007",
+      "cite": "ACSM 2007 heat",
+      "short": "Armstrong et al. 2007 · ACSM position stand · exertional heat illness",
+      "title": "American College of Sports Medicine position stand: Exertional heat illness during training and competition",
+      "byline": "Armstrong et al. · Medicine & Science in Sports & Exercise · 2007",
+      "studied": "The evidence on heat cramps, heat exhaustion and heatstroke in sport.",
+      "found": "Heat illness is most likely during long or hard exercise in the heat, and prevention, including changing training to suit the conditions, is essential.",
+      "kordUse": "When the forecast for a session is extreme heat, Before you go suggests moving it indoors, to a cooler time, or to another day.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17473783/",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "acsmHotCold",
+      "cite": "ACSM hot & cold",
+      "short": "ACSM · exercising in hot and cold environments",
+      "title": "Exercising in hot and cold environments",
+      "byline": "American College of Sports Medicine · consumer information",
+      "studied": "ACSM guidance on exercising safely in hot and cold weather.",
+      "found": "In heat: exercise at cooler times of day, drink plenty, and go indoors when it is above 80 °F with humidity over 75%. In cold: cover head, face, hands, legs and feet, adjust layers to stay warm without sweating too much, and watch the wind.",
+      "kordUse": "Before you go uses these for hot, humid and cold forecasts.",
+      "url": "https://acsm.org/wp-content/uploads/2025/02/Exercising-in-hot-and-cold-environments.pdf",
+      "checked": "2026-12-03"
     }
   ]
 }

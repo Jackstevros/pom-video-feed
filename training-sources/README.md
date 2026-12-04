@@ -165,3 +165,83 @@ Sein et al. · British Journal of Sports Medicine · 2010
 - **How KORD uses it:** Swimming shows load flags in the Training injury projection, but no percentage.
 - **Source:** [https://doi.org/10.1136/bjsm.2008.047282](https://doi.org/10.1136/bjsm.2008.047282)
 - **Last checked:** 2026-11-27
+
+## International Society of Sports Nutrition position stand: nutrient timing
+
+Kerksick et al. · Journal of the International Society of Sports Nutrition · 2017
+
+- **What they studied:** A review of the research on when to eat carbohydrate and protein around training and competition.
+- **What they found:** For sessions over about an hour at high intensity, about 30–60 g of carbohydrate an hour, taken every 10–15 minutes, helps. Carb-rich meals are advised for several hours before efforts over 90 minutes, and 3–4 days of very high carbohydrate (about 8–10 g per kg a day) with reduced training maximises glycogen before endurance events.
+- **How KORD uses it:** Recaps and Before you go suggest carbs from about 40 minutes into long runs and rides, carb-rich meals before sessions over 90 minutes, and carb loading in race week.
+- **Source:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471](https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471)
+- **Last checked:** 2026-12-03
+
+## A step towards personalized sports nutrition: carbohydrate intake during exercise
+
+Jeukendrup · Sports Medicine · 2014
+
+- **What they studied:** A review of studies on how much carbohydrate athletes can use during exercise of different lengths.
+- **What they found:** A single carbohydrate source can be used at up to about 60 g an hour, the recommendation for efforts of 2–3 hours; small amounts help in efforts of about an hour.
+- **How KORD uses it:** Fuel tips for long runs and rides use 30–60 g an hour.
+- **Source:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC4008807](https://pmc.ncbi.nlm.nih.gov/articles/PMC4008807)
+- **Last checked:** 2026-12-03
+
+## American College of Sports Medicine position stand: Exercise and fluid replacement
+
+Sawka et al. · Medicine & Science in Sports & Exercise · 2007
+
+- **What they studied:** The evidence on fluid and electrolyte needs before, during and after exercise.
+- **What they found:** Drinking with normal meals and fluids several hours before exercise helps you start hydrated. Sweat rates vary a lot between people, so personal plans are recommended; sweat rate can be estimated by weighing yourself before and after exercise.
+- **How KORD uses it:** After hot sessions and before hot or long ones, KORD suggests drinking with meals beforehand and checking your sweat rate. It never sets a fixed drinking mile.
+- **Source:** [https://pubmed.ncbi.nlm.nih.gov/17277604/](https://pubmed.ncbi.nlm.nih.gov/17277604/)
+- **Last checked:** 2026-12-03
+
+## Pacing strategy patterns and performance outcomes in marathon running: a large-scale analysis of split time data
+
+Dong & Li · PLOS One · 2026
+
+- **What they studied:** Split times from 78,912 Boston Marathon finishers (2015–2017).
+- **What they found:** Even pacing was the most common pattern and was consistently linked to the fastest finish times across ages and performance levels.
+- **How KORD uses it:** When a run starts fast and fades, the next long run suggests holding the first miles at target. Marathon-pace sessions remind you that even pacing goes with faster finishes.
+- **Source:** [https://ideas.repec.org/a/plo/pone00/0352808.html](https://ideas.repec.org/a/plo/pone00/0352808.html)
+- **Last checked:** 2026-12-03
+
+## The pacing differences in performance levels of marathon and half-marathon runners
+
+Ristanović et al. · Frontiers in Psychology · 2023
+
+- **What they studied:** Split times from 208,760 Vienna City Marathon and half-marathon finishers (2006–2018).
+- **What they found:** Runners of every level slowed during the race, and better runners paced more evenly than slower runners.
+- **How KORD uses it:** Supports the even-pacing tip after a fast start and fade.
+- **Source:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC10771621/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10771621/)
+- **Last checked:** 2026-12-03
+
+## Effects of evening exercise on sleep in healthy participants: a systematic review and meta-analysis
+
+Stutz et al. · Sports Medicine · 2019
+
+- **What they studied:** 23 studies comparing sleep after a single evening exercise session with no exercise, in healthy adults.
+- **What they found:** Evening exercise did not harm sleep and slightly increased deep sleep. Vigorous exercise ending within an hour of bedtime may delay sleep and shorten it.
+- **How KORD uses it:** Before you go suggests swapping or easing a hard session that would end within an hour of your usual bedtime; easy evening sessions are fine.
+- **Source:** [https://pubmed.ncbi.nlm.nih.gov/30374942/](https://pubmed.ncbi.nlm.nih.gov/30374942/)
+- **Last checked:** 2026-12-03
+
+## American College of Sports Medicine position stand: Exertional heat illness during training and competition
+
+Armstrong et al. · Medicine & Science in Sports & Exercise · 2007
+
+- **What they studied:** The evidence on heat cramps, heat exhaustion and heatstroke in sport.
+- **What they found:** Heat illness is most likely during long or hard exercise in the heat, and prevention, including changing training to suit the conditions, is essential.
+- **How KORD uses it:** When the forecast for a session is extreme heat, Before you go suggests moving it indoors, to a cooler time, or to another day.
+- **Source:** [https://pubmed.ncbi.nlm.nih.gov/17473783/](https://pubmed.ncbi.nlm.nih.gov/17473783/)
+- **Last checked:** 2026-12-03
+
+## Exercising in hot and cold environments
+
+American College of Sports Medicine · consumer information
+
+- **What they studied:** ACSM guidance on exercising safely in hot and cold weather.
+- **What they found:** In heat: exercise at cooler times of day, drink plenty, and go indoors when it is above 80 °F with humidity over 75%. In cold: cover head, face, hands, legs and feet, adjust layers to stay warm without sweating too much, and watch the wind.
+- **How KORD uses it:** Before you go uses these for hot, humid and cold forecasts.
+- **Source:** [https://acsm.org/wp-content/uploads/2025/02/Exercising-in-hot-and-cold-environments.pdf](https://acsm.org/wp-content/uploads/2025/02/Exercising-in-hot-and-cold-environments.pdf)
+- **Last checked:** 2026-12-03
