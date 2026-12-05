@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 88, published 2026-12-04, valid until 2026-12-11. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 89, published 2026-12-05, valid until 2026-12-12. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (280)
 
