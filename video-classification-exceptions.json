@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:43:12.263Z",
+  "generatedAt": "2026-12-07T23:22:43.146Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1792,
-  "exceptionCount": 107,
+  "readyCount": 1790,
+  "exceptionCount": 109,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
@@ -20,8 +20,8 @@
     },
     "PILATES": {
       "approved": 204,
-      "ready": 196,
-      "exceptions": 5
+      "ready": 195,
+      "exceptions": 6
     },
     "COOK_ALONG_RECIPE": {
       "approved": 20,
@@ -426,6 +426,32 @@
         {
           "code": "EQUIPMENT",
           "question": "What equipment is required: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS or BANDS? If multiple items or other equipment are required, record them in notes and keep held."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 355,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "RboB4lVGpq4",
+      "url": "https://www.youtube.com/watch?v=RboB4lVGpq4",
+      "title": "30 Minute Pilates Deep Stretch and Strengthen Routine | Intermediate Power Pilates Workout",
+      "category": "PILATES",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "DUMBBELLS",
+      "level": "INTERMEDIATE",
+      "minutes": 32,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-06, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [],
@@ -3174,6 +3200,33 @@
       "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
     },
     {
+      "reviewNumber": 107,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "hgbDhMUXHms",
+      "url": "https://www.youtube.com/watch?v=hgbDhMUXHms",
+      "title": "NSDR Yoga Nidra 20 Minutes",
+      "category": "YOGA",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 23,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-05, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
       "reviewNumber": 134,
       "priority": "TECHNICAL_CHECK",
       "videoId": "waC2GIaDKCc",
@@ -3211,8 +3264,8 @@
     {
       "ref": "owner-bulk-video-approval-2026-11-30",
       "approved": 158,
-      "ready": 139,
-      "held": 19
+      "ready": 138,
+      "held": 20
     }
   ],
   "strengthFollowup": {

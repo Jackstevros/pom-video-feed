@@ -2,8 +2,8 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1792**
-- Videos with specific unresolved facts or routing conflicts: **107**
+- Ready for automatic daily recommendations, subject to publication checks: **1790**
+- Videos with specific unresolved facts or routing conflicts: **109**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
@@ -12,7 +12,7 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 |---|---:|---:|---:|
 | BEGINNER_STRENGTH | 405 | 352 | 15 |
 | STRENGTH_TRAINING | 696 | 636 | 30 |
-| PILATES | 204 | 196 | 5 |
+| PILATES | 204 | 195 | 6 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
@@ -96,6 +96,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **UNSUPPORTED_EQUIPMENT**: This workout requires a pull-up bar, which is not a selectable equipment option. Hold it from recommendations; do not classify as no equipment.
 - **EQUIPMENT**: What equipment is required: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS or BANDS? If multiple items or other equipment are required, record them in notes and keep held.
+
+### 355. 30 Minute Pilates Deep Stretch and Strengthen Routine | Intermediate Power Pilates Workout
+
+[Open this exact video](https://www.youtube.com/watch?v=RboB4lVGpq4) · PILATES · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-06, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 356. No-Bake Peanut Butter Protein Balls Recipe | Vegan
 
@@ -319,12 +325,6 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 ### 811. High Achilles Tendon Tears vs. Calf Strains - Diagnosis & Recovery Times
 
 [Open this exact video](https://www.youtube.com/watch?v=14MK7Xw5igM) · RUNNER_FLEXIBILITY · Already approved
-
-- **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 813. 3 Calf Raise Alternatives for Toe Pain or Fused Toes - Achilles Rehab
-
-[Open this exact video](https://www.youtube.com/watch?v=ME9EOKCYL4k) · RUNNER_FLEXIBILITY · Already approved
 
 - **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
 

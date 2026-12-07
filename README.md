@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 90, published 2026-12-05, valid until 2026-12-12. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 91, published 2026-12-07, valid until 2026-12-14. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (280)
 
@@ -1570,7 +1570,7 @@ Revision 90, published 2026-12-05, valid until 2026-12-12. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (206)
+## Yoga (205)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1586,7 +1586,6 @@ Revision 90, published 2026-12-05, valid until 2026-12-12. These are the only vi
 | [Winter Solstice Yoga Nidra](https://www.youtube.com/watch?v=FMORELwkwCg) | Ally Boothroyd | Sarovara Yoga | 35 | 2024-12-18 | 2026-12-18 |
 | [30-minute 30 Minute Sacral Chakra Yoga Nidra | Flow, Feel & Deep Rest](https://www.youtube.com/watch?v=GznPGYzuOUI) | Ally Boothroyd | Sarovara Yoga | 33 | 2026-07-03 | 2028-07-03 |
 | [30-minute 30 Minute Full Moon Yoga Nidra | Deep Rest & Stillness](https://www.youtube.com/watch?v=HG0ZjY_1RX8) | Ally Boothroyd | Sarovara Yoga | 35 | 2026-11-23 | 2028-11-23 |
-| [20-minute NSDR Yoga Nidra 20 Minutes](https://www.youtube.com/watch?v=hgbDhMUXHms) | Ally Boothroyd | Sarovara Yoga | 23 | 2024-12-05 | 2026-12-05 |
 | [30-minute 30 Minute Yoga Nidra Guided Meditation](https://www.youtube.com/watch?v=ht5PppA_-a0) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-08-25 | 2027-08-25 |
 | [Yoga Nidra Gentle Music](https://www.youtube.com/watch?v=iDLVGrB83eg) | Ally Boothroyd | Sarovara Yoga | 38 | 2025-03-26 | 2027-03-26 |
 | [25-minute Yoga Nidra 25 Minutes Deep Rest](https://www.youtube.com/watch?v=jAyuh5fP5mw) | Ally Boothroyd | Sarovara Yoga | 28 | 2025-04-29 | 2027-04-29 |
@@ -2007,7 +2006,7 @@ Revision 90, published 2026-12-05, valid until 2026-12-12. These are the only vi
 | [10-minute lower back mobility](https://www.youtube.com/watch?v=5cRbDPWavhI) | Tone and Tighten | 11 | 2026-01-22 | 2028-01-22 |
 | [7-minute morning back stretches](https://www.youtube.com/watch?v=jbwg8Ya5q1o) | Tone and Tighten | 8 | 2025-10-30 | 2027-10-30 |
 
-## Approved but not shown (63)
+## Approved but not shown (62)
 
 - tom-merrick-runners-flexibility-19: Human review older than 14 days: tom-merrick-runners-flexibility-19
 - yoga-with-adriene-runners-7: Human review older than 14 days: yoga-with-adriene-runners-7
@@ -2021,7 +2020,6 @@ Revision 90, published 2026-12-05, valid until 2026-12-12. These are the only vi
 - owner-bulk-672d64476e777258527634: Human review older than 14 days: owner-bulk-672d64476e777258527634
 - owner-bulk-49493645455550705f5f77: Human review older than 14 days: owner-bulk-49493645455550705f5f77
 - owner-bulk-33686455766a4a62784241: Human review older than 14 days: owner-bulk-33686455766a4a62784241
-- owner-bulk-52626f42346c5647707134: Human review older than 14 days: owner-bulk-52626f42346c5647707134
 - owner-bulk-646757323738747776344d: Human review older than 14 days: owner-bulk-646757323738747776344d
 - owner-bulk-4653594152656e5f366577: Human review older than 14 days: owner-bulk-4653594152656e5f366577
 - owner-bulk-547a4a41707162497a3659: Human review older than 14 days: owner-bulk-547a4a41707162497a3659
