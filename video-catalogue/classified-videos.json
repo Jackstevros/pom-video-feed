@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-30T23:28:42.881Z",
+ "generatedAt": "2026-12-07T23:53:57.524Z",
  "source": "resources/owner-bulk-video-approval-2026-10-30.json",
  "youtubeDetailsFetched": true,
  "note": "Public classification list. Not signed; not loaded by the app.",
@@ -4563,7 +4563,7 @@
   {
    "videoId": "gsPbQYLP9_4",
    "url": "https://www.youtube.com/watch?v=gsPbQYLP9_4",
-   "title": "30 Min Full Body Strength Training at Home with Dumbbells",
+   "title": "30 Min Full Body Dumbbell Workout | Strength Training",
    "channel": "TIFF x DAN",
    "channelId": "UCXtE168z7GAxYKAIHFOgm8w",
    "category": "BEGINNER_STRENGTH",
@@ -4690,7 +4690,7 @@
   {
    "videoId": "tTY5QlwqtQc",
    "url": "https://www.youtube.com/watch?v=tTY5QlwqtQc",
-   "title": "30 Min Full Body Strength & Abs – Dumbbell Workout at Home | 4x5 Method",
+   "title": "30 Min Full Body Strength and Abs Dumbbell Workout",
    "channel": "TIFF x DAN",
    "channelId": "UCXtE168z7GAxYKAIHFOgm8w",
    "category": "BEGINNER_STRENGTH",
@@ -4920,12 +4920,111 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-06-29T13:45:18Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Heels Elevated Suitcase Squat",
+     "start": "0:17",
+     "seconds": 60
+    },
+    {
+     "name": "Bent Over Row",
+     "start": "1:17",
+     "seconds": 60
+    },
+    {
+     "name": "Alternating Reverse Lunge",
+     "start": "2:17",
+     "seconds": 60
+    },
+    {
+     "name": "Arnold Press",
+     "start": "3:17",
+     "seconds": 60
+    },
+    {
+     "name": "Romanian Deadlift",
+     "start": "4:17",
+     "seconds": 60
+    },
+    {
+     "name": "Chest Press",
+     "start": "5:17",
+     "seconds": 60
+    },
+    {
+     "name": "Split Squat R",
+     "start": "6:17",
+     "seconds": 60
+    },
+    {
+     "name": "Single Arm Row R",
+     "start": "7:17",
+     "seconds": 60
+    },
+    {
+     "name": "Split Squat L",
+     "start": "8:17",
+     "seconds": 60
+    },
+    {
+     "name": "Single Arm Row L",
+     "start": "9:17",
+     "seconds": 60
+    },
+    {
+     "name": "1½ Rep Goblet Squat",
+     "start": "10:17",
+     "seconds": 60
+    },
+    {
+     "name": "Deadlift to Upright Row",
+     "start": "11:17",
+     "seconds": 60
+    },
+    {
+     "name": "Half Kneeling Shoulder Press R",
+     "start": "12:17",
+     "seconds": 60
+    },
+    {
+     "name": "Half Kneeling Shoulder Press L",
+     "start": "13:17",
+     "seconds": 60
+    },
+    {
+     "name": "Glute Bridge",
+     "start": "14:17",
+     "seconds": 60
+    },
+    {
+     "name": "Dumbbell Push Ups",
+     "start": "15:17",
+     "seconds": 60
+    },
+    {
+     "name": "Renegade Row",
+     "start": "16:17",
+     "seconds": 60
+    },
+    {
+     "name": "Abs",
+     "start": "17:17",
+     "seconds": 145
+    },
+    {
+     "name": "Finisher",
+     "start": "19:42",
+     "seconds": 143
+    },
+    {
+     "name": "Cool Down",
+     "start": "22:05",
+     "seconds": 199
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "zELgAFW_Y4g",
@@ -44486,7 +44585,7 @@
   {
    "videoId": "M8FJOEKV-LM",
    "url": "https://www.youtube.com/watch?v=M8FJOEKV-LM",
-   "title": "40 MIN Full Body DUMBBELL HIIT Workout 🔥 No Repeats, All Sweat",
+   "title": "40 Min Full Body Dumbbell HIIT Workout | No Repeats",
    "channel": "TIFF x DAN",
    "channelId": "UCXtE168z7GAxYKAIHFOgm8w",
    "category": "STRENGTH_TRAINING",
@@ -57245,12 +57344,56 @@
     "NONE"
    ],
    "publishedAt": "2026-08-10T05:30:06Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Quick Warm Up",
+     "start": "0:17",
+     "seconds": 47
+    },
+    {
+     "name": "2-Minute Arm Toning Exercises at Home",
+     "start": "1:04",
+     "seconds": 141
+    },
+    {
+     "name": "2-Minute Chest & Back Toning Exercises at Home",
+     "start": "3:25",
+     "seconds": 142
+    },
+    {
+     "name": "2-Minute Standing Abs, Waist and Core Exercises at Home",
+     "start": "5:47",
+     "seconds": 142
+    },
+    {
+     "name": "2-Minute Standing Glutes at Exercises at Home",
+     "start": "8:09",
+     "seconds": 131
+    },
+    {
+     "name": "2-Minute Leg Toning Exercises at Home",
+     "start": "10:20",
+     "seconds": 152
+    },
+    {
+     "name": "Water Break",
+     "start": "12:52",
+     "seconds": 4
+    },
+    {
+     "name": "Cool Down Stretch",
+     "start": "12:56",
+     "seconds": 160
+    },
+    {
+     "name": "High 5",
+     "start": "15:36",
+     "seconds": 18
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "mmi0YZUutXM",
@@ -57273,12 +57416,36 @@
     "NONE"
    ],
    "publishedAt": "2026-06-11T14:00:06Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Part 1 - BodyWeight Arm Toning",
+     "start": "0:16",
+     "seconds": 168
+    },
+    {
+     "name": "Part 2 - BodyWeight Ab Toning",
+     "start": "3:04",
+     "seconds": 198
+    },
+    {
+     "name": "Part 3 - BodyWeight Leg and Glute Toning",
+     "start": "6:22",
+     "seconds": 185
+    },
+    {
+     "name": "Part 4 - Cool Down Stretch",
+     "start": "9:27",
+     "seconds": 123
+    },
+    {
+     "name": "High 5 and Yes I Can",
+     "start": "11:30",
+     "seconds": 18
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "mN5y3GSXCuI",
@@ -57301,12 +57468,66 @@
     "NONE"
    ],
    "publishedAt": "2026-10-26T06:30:08Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Quick Lower Body Warm-Up",
+     "start": "0:22",
+     "seconds": 69
+    },
+    {
+     "name": "Exercise 1: Glute Lift",
+     "start": "1:31",
+     "seconds": 55
+    },
+    {
+     "name": "Exercise 2:  Thigh  Toning Lift",
+     "start": "2:26",
+     "seconds": 58
+    },
+    {
+     "name": "Exercise 3: Standing Leg Toner",
+     "start": "3:24",
+     "seconds": 61
+    },
+    {
+     "name": "Exercise 4: Leg Toning Pulses",
+     "start": "4:25",
+     "seconds": 57
+    },
+    {
+     "name": "Exercise 5: Rainbow Leg Lift",
+     "start": "5:22",
+     "seconds": 63
+    },
+    {
+     "name": "Exercise 6: Standing Leg and Hip Swing",
+     "start": "6:25",
+     "seconds": 59
+    },
+    {
+     "name": "Exercise 7: Hamstring Curl Lift and Pulse",
+     "start": "7:24",
+     "seconds": 61
+    },
+    {
+     "name": "Exercise 8: Thigh Toning Lift to Calf Raises",
+     "start": "8:25",
+     "seconds": 60
+    },
+    {
+     "name": "Exercise 9: Step Back Lunge",
+     "start": "9:25",
+     "seconds": 60
+    },
+    {
+     "name": "Exercise 10: Side Thigh Toning Lunge",
+     "start": "10:25",
+     "seconds": 191
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "NlwJf0lvv48",
@@ -57460,12 +57681,31 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-10-19T05:30:10Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Quick Warm-Up",
+     "start": "0:16",
+     "seconds": 47
+    },
+    {
+     "name": "The 8 Minute  Workout",
+     "start": "1:03",
+     "seconds": 496
+    },
+    {
+     "name": "Cool Down Stretch",
+     "start": "9:19",
+     "seconds": 113
+    },
+    {
+     "name": "High 5",
+     "start": "11:12",
+     "seconds": 12
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "YtzyQwLBGXc",
@@ -63623,7 +63863,7 @@
   {
    "videoId": "2SAvDhZNI9Y",
    "url": "https://www.youtube.com/watch?v=2SAvDhZNI9Y",
-   "title": "35 MIN UPPER BODY WORKOUT - Arms, Chest, Shoulders & Abs",
+   "title": "35 Min Upper Body Dumbbell Workout + Abs at Home",
    "channel": "TIFF x DAN",
    "channelId": "UCXtE168z7GAxYKAIHFOgm8w",
    "category": "STRENGTH_TRAINING",
@@ -63641,12 +63881,51 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-08-03T13:30:37Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:17",
+     "seconds": 210
+    },
+    {
+     "name": "Single Arm Push Strength",
+     "start": "3:47",
+     "seconds": 370
+    },
+    {
+     "name": "Core Control",
+     "start": "9:57",
+     "seconds": 340
+    },
+    {
+     "name": "Push Strength",
+     "start": "15:37",
+     "seconds": 370
+    },
+    {
+     "name": "Core Circuit",
+     "start": "21:47",
+     "seconds": 340
+    },
+    {
+     "name": "Bodyweight Push",
+     "start": "27:27",
+     "seconds": 285
+    },
+    {
+     "name": "Shoulder Finisher",
+     "start": "32:12",
+     "seconds": 142
+    },
+    {
+     "name": "Cool Down",
+     "start": "34:34",
+     "seconds": 194
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "4kfCR-lWIwc",
@@ -63725,12 +64004,31 @@
     "NONE"
    ],
    "publishedAt": "2026-02-18T14:00:00Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Circuit 1: Crunch",
+     "start": "0:17",
+     "seconds": 200
+    },
+    {
+     "name": "Circuit 2: Rotation",
+     "start": "3:37",
+     "seconds": 200
+    },
+    {
+     "name": "Circuit 3: Lower Abs",
+     "start": "6:57",
+     "seconds": 200
+    },
+    {
+     "name": "Circuit 4: Full Core",
+     "start": "10:17",
+     "seconds": 205
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "DgjEYvH3Rlc",
@@ -64242,12 +64540,36 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-05-04T13:00:00Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:17",
+     "seconds": 210
+    },
+    {
+     "name": "Shoulders & Abs",
+     "start": "3:47",
+     "seconds": 720
+    },
+    {
+     "name": "Chest & Abs",
+     "start": "15:47",
+     "seconds": 720
+    },
+    {
+     "name": "Triceps & Abs",
+     "start": "27:47",
+     "seconds": 712
+    },
+    {
+     "name": "Cool Down",
+     "start": "39:39",
+     "seconds": 195
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "lXyecHbGYiA",
@@ -64526,12 +64848,41 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-03-15T22:33:47Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:17",
+     "seconds": 210
+    },
+    {
+     "name": "Pull Strength",
+     "start": "3:47",
+     "seconds": 739
+    },
+    {
+     "name": "Biceps",
+     "start": "16:06",
+     "seconds": 740
+    },
+    {
+     "name": "Pull Conditioning",
+     "start": "28:26",
+     "seconds": 285
+    },
+    {
+     "name": "Biceps Finisher",
+     "start": "33:11",
+     "seconds": 173
+    },
+    {
+     "name": "Cool Down",
+     "start": "36:04",
+     "seconds": 194
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "Qwy_YdZNAM4",
@@ -64554,12 +64905,36 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-07-13T14:21:21Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:17",
+     "seconds": 210
+    },
+    {
+     "name": "Full Body",
+     "start": "3:47",
+     "seconds": 1090
+    },
+    {
+     "name": "Chest & Arms",
+     "start": "21:57",
+     "seconds": 730
+    },
+    {
+     "name": "Finisher",
+     "start": "34:07",
+     "seconds": 112
+    },
+    {
+     "name": "Cool Down",
+     "start": "35:59",
+     "seconds": 193
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "RbQhsV4aYBo",
@@ -64748,12 +65123,46 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-03-09T12:45:22Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:17",
+     "seconds": 210
+    },
+    {
+     "name": "Push Strength",
+     "start": "3:47",
+     "seconds": 740
+    },
+    {
+     "name": "Ab Burn",
+     "start": "16:07",
+     "seconds": 380
+    },
+    {
+     "name": "Push Conditioning",
+     "start": "22:27",
+     "seconds": 285
+    },
+    {
+     "name": "Core Strength",
+     "start": "27:12",
+     "seconds": 310
+    },
+    {
+     "name": "Shoulder Burn",
+     "start": "32:22",
+     "seconds": 142
+    },
+    {
+     "name": "Cool Down",
+     "start": "34:44",
+     "seconds": 196
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "Wd-rVpgD09M",
@@ -65642,12 +66051,41 @@
     "DUMBBELLS"
    ],
    "publishedAt": "2026-03-16T12:00:00Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:17",
+     "seconds": 210
+    },
+    {
+     "name": "Lower Strength",
+     "start": "3:47",
+     "seconds": 980
+    },
+    {
+     "name": "Ab Shred",
+     "start": "20:07",
+     "seconds": 500
+    },
+    {
+     "name": "Lower Conditioning",
+     "start": "28:27",
+     "seconds": 420
+    },
+    {
+     "name": "Calf Finisher",
+     "start": "35:27",
+     "seconds": 142
+    },
+    {
+     "name": "Cool Down",
+     "start": "37:49",
+     "seconds": 197
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "_hyPlo5GRi8",
