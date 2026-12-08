@@ -348,6 +348,40 @@ The chance of an overuse injury over the next 28 days on the Training plan scree
 - More strength-training volume was linked to fewer sports injuries, so more strength training does not raise the projection. — [Lauersen et al. 2018 · BJSM · strength training to prevent injuries](https://doi.org/10.1136/bjsports-2018-099078)
 - Hours and distance swum per week correlated with supraspinatus tendinopathy in elite swimmers. No per-hour injury rate, so swimming shows load flags only. — [Sein et al. 2010 · BJSM · swim volume and shoulder tendinopathy](https://doi.org/10.1136/bjsm.2008.047282)
 
+## Calorie Target evidence (V14, clinical approval pending)
+
+Reference catalogue only; the proposed calculation is not clinically validated.
+
+- [Hall et al. (2011), quantification of the effect of energy imbalance on bodyweight](https://pubmed.ncbi.nlm.nih.gov/21872751/) · RESEARCH · 2026-12-07 — Weight response is dynamic; estimated planned deficit does not predict fixed weekly loss.
+- [NIH/NIDDK, research behind the Body Weight Planner](https://www.niddk.nih.gov/research-funding/at-nih/labs-branches/laboratory-biological-modeling/integrative-physiology-section/research/body-weight-planner) · REFERENCE · 2026-12-07 — Dynamic body-weight model context only; no goal weight or weight trend is calculated by KORD.
+- [AHA/ACC/TOS (2013), adult weight management guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC5819889/) · GUIDELINE · 2026-12-07 — Context for moderate restriction in eligible adults; KORD options and exclusion thresholds are not approved by this citation.
+- [NIH/NIDDK, Body Weight Planner eligibility and limitations](https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner) · REFERENCE · 2026-12-07 — Adult-only planning context; clinical suitability and restrictions require separate review.
+- [Mifflin et al. (1990), resting energy expenditure equation](https://pubmed.ncbi.nlm.nih.gov/2305711/) · RESEARCH · 2026-12-07 — An equation estimates resting expenditure from weight, height, age and sex coefficient; it is not measured metabolism.
+- [Frankenfield et al. (2005), predictive equations systematic review](https://pubmed.ncbi.nlm.nih.gov/15883556/) · RESEARCH · 2026-12-07 — Predictive equations have individual error; no individual accuracy guarantee.
+- [Energy expenditure in humans (2024), Annual Review of Nutrition](https://doi.org/10.1146/annurev-nutr-062122-031443) · RESEARCH · 2026-12-07 — Expenditure has distinct components and varies across individuals and time.
+- [Fuller et al. (2020), commercial wearable validity systematic review](https://pubmed.ncbi.nlm.nih.gov/32897239/) · RESEARCH · 2026-12-07 — Wearable energy estimates have limitations; do not treat them as ground truth.
+- [Apple Watch accuracy, living systematic review and meta-analysis](https://doi.org/10.1038/s41746-025-02238-1) · RESEARCH · 2026-12-07 — Device measurement validity depends on the measurement and context.
+- [Mountjoy et al. (2023), IOC REDs consensus](https://pubmed.ncbi.nlm.nih.gov/37752011/) · GUIDELINE · 2026-12-07 — Avoid conflicting restriction when adequate fuelling is important; specific KORD triggers require clinical approval.
+- [Thomas, Erdman and Burke (2016), Nutrition and Athletic Performance](https://doi.org/10.1016/j.jand.2015.12.006) · GUIDELINE · 2026-12-07 — Training and competition fuelling matter; this is not a personalized intake prescription.
+- [Herrmann et al. (2024), Adult Compendium update](https://pubmed.ncbi.nlm.nih.gov/38242596/) · RESEARCH · 2026-12-07 — Activity-specific standardized MET reference; individual energy and applicable population require review.
+- [2024 Adult Compendium categories](https://pacompendium.com/adult-compendium/) · REFERENCE · 2026-12-07 — Candidate activity codes for reviewed models; no default intensity or code inferred.
+- [Compendium of Physical Activities project](https://pacompendium.com/) · REFERENCE · 2026-12-07 — Population-specific references, including older adults; applicability must be established.
+- [Kerksick et al. (2017), ISSN position stand on nutrient timing](https://doi.org/10.1186/s12970-017-0189-4) · GUIDELINE · 2026-12-07 — Training nutrition context; no universal calorie or timing prescription.
+- [Garmin Connect+ Nutrition documentation](https://support.garmin.com/en-MY/?faq=yve3hAUsxU1IEzbzo91Gt6) · TECHNICAL · 2026-12-07 — Vendor comparison only; not clinical validation of KORD or a reason to add workout totals.
+- [MacroFactor expenditure interpretation documentation](https://help.macrofactorapp.com/en/articles/26-how-should-i-interpret-changes-to-my-energy-expenditure) · TECHNICAL · 2026-12-07 — Vendor context for interpreting expenditure estimates; KORD does not calibrate to weight change in V1.
+- [Apple HealthKit data types](https://developer.apple.com/documentation/healthkit/data-types) · TECHNICAL · 2026-12-07 — Quantity type semantics require verification; availability alone is not permission or complete coverage.
+- [Apple HealthKit protecting user privacy](https://developer.apple.com/documentation/healthkit/protecting-user-privacy) · TECHNICAL · 2026-12-07 — Scoped HealthKit read and privacy contract; no inference of authorization from an empty response.
+- [Apple HKStatistics source merging](https://developer.apple.com/documentation/healthkit/hkstatistics) · TECHNICAL · 2026-12-07 — Technical context for source-separated energy; not validation of KORD interval precedence.
+- [Apple HealthKit authorizing access to health data](https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data) · TECHNICAL · 2026-12-07 — Permission requests are scoped and user initiated; actual reads remain gated.
+- [Apple App Privacy Details](https://developer.apple.com/app-store/app-privacy-details/) · TECHNICAL · 2026-12-07 — On-device processing and collection distinction; actual privacy labels require owner audit.
+- [Apple App Review Guidelines, Health and Health Research](https://developer.apple.com/app-store/review/guidelines/) · TECHNICAL · 2026-12-07 — Applicable health privacy and review obligations; not approval of the current app.
+- [Expo runtime versions](https://docs.expo.dev/eas-update/runtime-versions/) · TECHNICAL · 2026-12-07 — Native capability and installed runtime must be verified before new permission paths.
+- [Kingstinct HealthKit pinned quantity identifiers (16.2.0)](https://github.com/kingstinct/react-native-healthkit/blob/44e4de5e3cb6/packages/react-native-healthkit/src/generated/healthkit.generated.ts#L36-L104) · TECHNICAL · 2026-12-07 — Pinned API type contract; no new write permission.
+- [Garmin Connect to Apple Health transfer](https://support.garmin.com/en-NZ/?faq=lK5FPB9iPF5PXFkIpFlFPA&productID=125677) · TECHNICAL · 2026-12-07 — Vendor documentation for export behavior; actual sample provenance and coverage require device review.
+- [Oura Apple Health integration](https://support.ouraring.com/hc/en-us/articles/360025438734-Apple-Health-Integration) · TECHNICAL · 2026-12-07 — Vendor documentation for activity data; total expenditure is not automatically active energy.
+- [WHOOP Apple Health integration](https://support.whoop.com/s/article/Apple-Health-Integration?language=en_US) · TECHNICAL · 2026-12-07 — Vendor integration description; verify active energy semantics, identity and coverage.
+- [Google Health Apple Health integration](https://support.google.com/googlehealth/answer/17037331?hl=en-KY) · TECHNICAL · 2026-12-07 — Vendor export documentation; unsupported or unknown samples are not accepted active calories.
+
 ## All sources
 
 | Source | Type | Last reviewed |

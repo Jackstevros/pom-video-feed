@@ -1061,5 +1061,268 @@
       "url": "https://doi.org/10.1136/bjsm.2008.047282",
       "claim": "Hours and distance swum per week correlated with supraspinatus tendinopathy in elite swimmers. No per-hour injury rate, so swimming shows load flags only."
     }
+  ],
+  "energyBudgetSources": [
+    {
+      "id": "DYNAMIC_BALANCE",
+      "citation": "Hall et al. (2011), quantification of the effect of energy imbalance on bodyweight",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21872751/",
+      "kind": "RESEARCH",
+      "claim": "Weight response is dynamic; estimated planned deficit does not predict fixed weekly loss.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "DYNAMIC_PLANNER",
+      "citation": "NIH/NIDDK, research behind the Body Weight Planner",
+      "url": "https://www.niddk.nih.gov/research-funding/at-nih/labs-branches/laboratory-biological-modeling/integrative-physiology-section/research/body-weight-planner",
+      "kind": "REFERENCE",
+      "claim": "Dynamic body-weight model context only; no goal weight or weight trend is calculated by KORD.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "ADULT_WEIGHT_GUIDELINE",
+      "citation": "AHA/ACC/TOS (2013), adult weight management guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5819889/",
+      "kind": "GUIDELINE",
+      "claim": "Context for moderate restriction in eligible adults; KORD options and exclusion thresholds are not approved by this citation.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "ADULT_PLANNER_LIMITS",
+      "citation": "NIH/NIDDK, Body Weight Planner eligibility and limitations",
+      "url": "https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner",
+      "kind": "REFERENCE",
+      "claim": "Adult-only planning context; clinical suitability and restrictions require separate review.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "RESTING_MIFFLIN",
+      "citation": "Mifflin et al. (1990), resting energy expenditure equation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2305711/",
+      "kind": "RESEARCH",
+      "claim": "An equation estimates resting expenditure from weight, height, age and sex coefficient; it is not measured metabolism.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "RESTING_REVIEW",
+      "citation": "Frankenfield et al. (2005), predictive equations systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15883556/",
+      "kind": "RESEARCH",
+      "claim": "Predictive equations have individual error; no individual accuracy guarantee.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "ENERGY_LIFE_COURSE",
+      "citation": "Energy expenditure in humans (2024), Annual Review of Nutrition",
+      "url": "https://doi.org/10.1146/annurev-nutr-062122-031443",
+      "kind": "RESEARCH",
+      "claim": "Expenditure has distinct components and varies across individuals and time.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "WEARABLE_REVIEW",
+      "citation": "Fuller et al. (2020), commercial wearable validity systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32897239/",
+      "kind": "RESEARCH",
+      "claim": "Wearable energy estimates have limitations; do not treat them as ground truth.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "APPLE_WATCH_REVIEW",
+      "citation": "Apple Watch accuracy, living systematic review and meta-analysis",
+      "url": "https://doi.org/10.1038/s41746-025-02238-1",
+      "kind": "RESEARCH",
+      "claim": "Device measurement validity depends on the measurement and context.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "RED_S",
+      "citation": "Mountjoy et al. (2023), IOC REDs consensus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
+      "kind": "GUIDELINE",
+      "claim": "Avoid conflicting restriction when adequate fuelling is important; specific KORD triggers require clinical approval.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "SPORT_NUTRITION",
+      "citation": "Thomas, Erdman and Burke (2016), Nutrition and Athletic Performance",
+      "url": "https://doi.org/10.1016/j.jand.2015.12.006",
+      "kind": "GUIDELINE",
+      "claim": "Training and competition fuelling matter; this is not a personalized intake prescription.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "MET_ADULT_UPDATE",
+      "citation": "Herrmann et al. (2024), Adult Compendium update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38242596/",
+      "kind": "RESEARCH",
+      "claim": "Activity-specific standardized MET reference; individual energy and applicable population require review.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "MET_ADULT_CODES",
+      "citation": "2024 Adult Compendium categories",
+      "url": "https://pacompendium.com/adult-compendium/",
+      "kind": "REFERENCE",
+      "claim": "Candidate activity codes for reviewed models; no default intensity or code inferred.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "MET_POPULATION",
+      "citation": "Compendium of Physical Activities project",
+      "url": "https://pacompendium.com/",
+      "kind": "REFERENCE",
+      "claim": "Population-specific references, including older adults; applicability must be established.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "NUTRIENT_TIMING",
+      "citation": "Kerksick et al. (2017), ISSN position stand on nutrient timing",
+      "url": "https://doi.org/10.1186/s12970-017-0189-4",
+      "kind": "GUIDELINE",
+      "claim": "Training nutrition context; no universal calorie or timing prescription.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "GARMIN_NUTRITION_CONTEXT",
+      "citation": "Garmin Connect+ Nutrition documentation",
+      "url": "https://support.garmin.com/en-MY/?faq=yve3hAUsxU1IEzbzo91Gt6",
+      "kind": "TECHNICAL",
+      "claim": "Vendor comparison only; not clinical validation of KORD or a reason to add workout totals.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "MACROFACTOR_CONTEXT",
+      "citation": "MacroFactor expenditure interpretation documentation",
+      "url": "https://help.macrofactorapp.com/en/articles/26-how-should-i-interpret-changes-to-my-energy-expenditure",
+      "kind": "TECHNICAL",
+      "claim": "Vendor context for interpreting expenditure estimates; KORD does not calibrate to weight change in V1.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "HK_TYPES",
+      "citation": "Apple HealthKit data types",
+      "url": "https://developer.apple.com/documentation/healthkit/data-types",
+      "kind": "TECHNICAL",
+      "claim": "Quantity type semantics require verification; availability alone is not permission or complete coverage.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "HK_PRIVACY",
+      "citation": "Apple HealthKit protecting user privacy",
+      "url": "https://developer.apple.com/documentation/healthkit/protecting-user-privacy",
+      "kind": "TECHNICAL",
+      "claim": "Scoped HealthKit read and privacy contract; no inference of authorization from an empty response.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "HK_STATISTICS",
+      "citation": "Apple HKStatistics source merging",
+      "url": "https://developer.apple.com/documentation/healthkit/hkstatistics",
+      "kind": "TECHNICAL",
+      "claim": "Technical context for source-separated energy; not validation of KORD interval precedence.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "HK_AUTHORIZATION",
+      "citation": "Apple HealthKit authorizing access to health data",
+      "url": "https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data",
+      "kind": "TECHNICAL",
+      "claim": "Permission requests are scoped and user initiated; actual reads remain gated.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "APP_PRIVACY",
+      "citation": "Apple App Privacy Details",
+      "url": "https://developer.apple.com/app-store/app-privacy-details/",
+      "kind": "TECHNICAL",
+      "claim": "On-device processing and collection distinction; actual privacy labels require owner audit.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "APP_REVIEW",
+      "citation": "Apple App Review Guidelines, Health and Health Research",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "kind": "TECHNICAL",
+      "claim": "Applicable health privacy and review obligations; not approval of the current app.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "EXPO_RUNTIME",
+      "citation": "Expo runtime versions",
+      "url": "https://docs.expo.dev/eas-update/runtime-versions/",
+      "kind": "TECHNICAL",
+      "claim": "Native capability and installed runtime must be verified before new permission paths.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "HK_PINNED_TYPES",
+      "citation": "Kingstinct HealthKit pinned quantity identifiers (16.2.0)",
+      "url": "https://github.com/kingstinct/react-native-healthkit/blob/44e4de5e3cb6/packages/react-native-healthkit/src/generated/healthkit.generated.ts#L36-L104",
+      "kind": "TECHNICAL",
+      "claim": "Pinned API type contract; no new write permission.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "GARMIN_HEALTH_EXPORT",
+      "citation": "Garmin Connect to Apple Health transfer",
+      "url": "https://support.garmin.com/en-NZ/?faq=lK5FPB9iPF5PXFkIpFlFPA&productID=125677",
+      "kind": "TECHNICAL",
+      "claim": "Vendor documentation for export behavior; actual sample provenance and coverage require device review.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "OURA_HEALTH_EXPORT",
+      "citation": "Oura Apple Health integration",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025438734-Apple-Health-Integration",
+      "kind": "TECHNICAL",
+      "claim": "Vendor documentation for activity data; total expenditure is not automatically active energy.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "WHOOP_HEALTH_EXPORT",
+      "citation": "WHOOP Apple Health integration",
+      "url": "https://support.whoop.com/s/article/Apple-Health-Integration?language=en_US",
+      "kind": "TECHNICAL",
+      "claim": "Vendor integration description; verify active energy semantics, identity and coverage.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    },
+    {
+      "id": "GOOGLE_HEALTH_EXPORT",
+      "citation": "Google Health Apple Health integration",
+      "url": "https://support.google.com/googlehealth/answer/17037331?hl=en-KY",
+      "kind": "TECHNICAL",
+      "claim": "Vendor export documentation; unsupported or unknown samples are not accepted active calories.",
+      "lastReviewed": "2026-12-07",
+      "version": "V14"
+    }
   ]
 }
