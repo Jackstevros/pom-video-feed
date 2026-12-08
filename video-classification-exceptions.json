@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T23:22:43.146Z",
+  "generatedAt": "2026-12-08T21:14:46.041Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1790,
-  "exceptionCount": 109,
+  "readyCount": 1788,
+  "exceptionCount": 111,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
@@ -40,8 +40,8 @@
     },
     "RUNNER_FLEXIBILITY": {
       "approved": 226,
-      "ready": 212,
-      "exceptions": 17
+      "ready": 211,
+      "exceptions": 18
     },
     "RUNNING_WARMUP": {
       "approved": 4,
@@ -50,8 +50,8 @@
     },
     "YOGA": {
       "approved": 138,
-      "ready": 137,
-      "exceptions": 2
+      "ready": 136,
+      "exceptions": 3
     },
     "INJURY_CARE": {
       "approved": 0,
@@ -1195,6 +1195,32 @@
       "recipeDetailsJson": ""
     },
     {
+      "reviewNumber": 681,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "a-FdTQnjvdo",
+      "url": "https://www.youtube.com/watch?v=a-FdTQnjvdo",
+      "title": "4 Simple Mobility Fixes for Stiffness, Weakness & Joint Pain",
+      "category": "RUNNER_FLEXIBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 7,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-07, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
       "reviewNumber": 749,
       "priority": "TECHNICAL_CHECK",
       "videoId": "XQzqWAhiCJc",
@@ -1530,6 +1556,32 @@
         {
           "code": "TECHNICAL_AVAILABILITY",
           "question": "Published 2024-11-23, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 924,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "pNpEWvIGFIA",
+      "url": "https://www.youtube.com/watch?v=pNpEWvIGFIA",
+      "title": "Yoga For Seasonal Affective Disorder",
+      "category": "YOGA",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 26,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-07, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [],

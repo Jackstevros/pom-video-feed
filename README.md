@@ -1,8 +1,8 @@
 # POM approved videos
 
-Revision 91, published 2026-12-07, valid until 2026-12-14. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 92, published 2026-12-08, valid until 2026-12-15. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
-## Runner flexibility (280)
+## Runner flexibility (279)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -88,7 +88,6 @@ Revision 91, published 2026-12-07, valid until 2026-12-14. These are the only vi
 | [Knee Pain When Running? | Learn From My Mistakes](https://www.youtube.com/watch?v=SvsVmJLwAFE) | Global Triathlon Network | 13 | 2026-08-28 | 2028-08-28 |
 | [Become A Better Runner With Plyometrics](https://www.youtube.com/watch?v=ukL0TYBdNj8) | Global Triathlon Network | 19 | 2026-11-12 | 2028-11-12 |
 | [Wrist Mobility & Strength (No Equipment)](https://www.youtube.com/watch?v=20w70zUTZik) | GMB Fitness (Praxis) | 13 | 2025-05-03 | 2027-05-03 |
-| [4 Simple Mobility Fixes for Stiffness, Weakness & Joint Pain](https://www.youtube.com/watch?v=a-FdTQnjvdo) | GMB Fitness (Praxis) | 7 | 2024-12-07 | 2026-12-07 |
 | [Still Lifting, but Your Hips Feel Wrecked? Watch This.](https://www.youtube.com/watch?v=CmcCfkgaysk) | GMB Fitness (Praxis) | 6 | 2025-05-10 | 2027-05-10 |
 | [Stop Stretching Your Wrists. (Do This Instead)](https://www.youtube.com/watch?v=fYLjeqCn25A) | GMB Fitness (Praxis) | 7 | 2026-08-09 | 2028-08-09 |
 | [This Sitting Position Reveals How Your Hips Really Work](https://www.youtube.com/watch?v=FzB8zo-_SbY) | GMB Fitness (Praxis) | 12 | 2025-08-31 | 2027-08-31 |
@@ -1570,7 +1569,7 @@ Revision 91, published 2026-12-07, valid until 2026-12-14. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (205)
+## Yoga (204)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1707,7 +1706,6 @@ Revision 91, published 2026-12-07, valid until 2026-12-14. These are the only vi
 | [20-minute Early Morning Yoga and Meditation - 20 Minute Yoga Practice](https://www.youtube.com/watch?v=mMSsHji8LDA) | Yoga With Adriene | 21 | 2025-11-11 | 2027-11-11 |
 | [Yoga for Neck Hump | Upper Spine Posture](https://www.youtube.com/watch?v=n1E8aTKJmVg) | Yoga With Adriene | 28 | 2026-03-10 | 2028-03-10 |
 | [30-minute Flow Into Stillness | 30 Minute Yoga Practice](https://www.youtube.com/watch?v=PeWuJY7J2Gs) | Yoga With Adriene | 31 | 2025-05-20 | 2027-05-20 |
-| [Yoga For Seasonal Affective Disorder](https://www.youtube.com/watch?v=pNpEWvIGFIA) | Yoga With Adriene | 26 | 2024-12-07 | 2026-12-07 |
 | [Are You Stressed Out?  Reduce Cortisol Naturally With This Yoga Practice](https://www.youtube.com/watch?v=rm6KDapJbZE) | Yoga With Adriene | 28 | 2025-12-23 | 2027-12-23 |
 | [Yoga For When You Are Overstimulated](https://www.youtube.com/watch?v=rPcBPTrPsgU) | Yoga With Adriene | 17 | 2026-04-21 | 2028-04-21 |
 | [Anytime Unwind | Full Yoga Practice](https://www.youtube.com/watch?v=s7ryIG-GQr8) | Yoga With Adriene | 24 | 2025-06-24 | 2027-06-24 |
