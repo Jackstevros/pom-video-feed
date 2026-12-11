@@ -1062,6 +1062,192 @@
       "claim": "Hours and distance swum per week correlated with supraspinatus tendinopathy in elite swimmers. No per-hour injury rate, so swimming shows load flags only."
     }
   ],
+  "healthScoreSources": [
+    {
+      "id": "health-score-1",
+      "citation": "AHA Life’s Essential 8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35766027/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-2",
+      "citation": "FRIEND 2022 reference standards",
+      "url": "https://doi.org/10.1016/j.mayocp.2021.08.020",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-3",
+      "citation": "Cardiorespiratory fitness umbrella review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38599681/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-4",
+      "citation": "WHO physical activity guidelines",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-5",
+      "citation": "Steps and mortality, Paluch et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-6",
+      "citation": "Daily steps and health outcomes, Ding et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40713949/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-7",
+      "citation": "AHA sleep duration guidance",
+      "url": "https://www.heart.org/en/news/2022/06/29/sleep-joins-revamped-list-of-heart-health-essentials",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-8",
+      "citation": "Sleep regularity and mortality",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-9",
+      "citation": "Resting heart rate reference",
+      "url": "https://stacks.cdc.gov/view/cdc/12363",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-10",
+      "citation": "Apple Watch cardiorespiratory fitness",
+      "url": "https://support.apple.com/en-us/108790",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-11",
+      "citation": "Clinical wearable evidence",
+      "url": "https://doi.org/10.1016/j.jacc.2023.04.054",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-12",
+      "citation": "Apple Watch vital signs",
+      "url": "https://support.apple.com/en-ie/120142",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-13",
+      "citation": "Apple Watch wrist temperature",
+      "url": "https://support.apple.com/en-us/102674",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-14",
+      "citation": "Wearable measurement evidence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8636367/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-15",
+      "citation": "NIDDK Body Weight Planner",
+      "url": "https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-16",
+      "citation": "Energy balance evidence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30194221/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-17",
+      "citation": "Nutrition measurement evidence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-18",
+      "citation": "IOC REDs consensus",
+      "url": "https://bjsm.bmj.com/content/57/17/1136",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-19",
+      "citation": "AHA PREVENT calculator",
+      "url": "https://professional.heart.org/en/guidelines-and-statements/prevent-calculator",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-20",
+      "citation": "Recovery evidence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10503546/",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-21",
+      "citation": "Training and recovery evidence",
+      "url": "https://bjsm.bmj.com/content/57/17/1073",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-22",
+      "citation": "FRIEND 2015 legacy reference",
+      "url": "https://doi.org/10.1016/j.mayocp.2015.07.026",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    },
+    {
+      "id": "health-score-23",
+      "citation": "Cycle phase and HRV",
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "kind": "reference",
+      "lastReviewed": null,
+      "claim": "Reference for the owner prototype; not validation of the composite score."
+    }
+  ],
   "energyBudgetSources": [
     {
       "id": "DYNAMIC_BALANCE",

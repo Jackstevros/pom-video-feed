@@ -382,6 +382,34 @@ Reference catalogue only; the proposed calculation is not clinically validated.
 - [WHOOP Apple Health integration](https://support.whoop.com/s/article/Apple-Health-Integration?language=en_US) · TECHNICAL · 2026-12-07 — Vendor integration description; verify active energy semantics, identity and coverage.
 - [Google Health Apple Health integration](https://support.google.com/googlehealth/answer/17037331?hl=en-KY) · TECHNICAL · 2026-12-07 — Vendor export documentation; unsupported or unknown samples are not accepted active calories.
 
+## Health Score evidence
+
+Owner prototype; composite clinical validation pending.
+
+- [AHA Life’s Essential 8](https://pubmed.ncbi.nlm.nih.gov/35766027/) · Review pending
+- [FRIEND 2022 reference standards](https://doi.org/10.1016/j.mayocp.2021.08.020) · Review pending
+- [Cardiorespiratory fitness umbrella review](https://pubmed.ncbi.nlm.nih.gov/38599681/) · Review pending
+- [WHO physical activity guidelines](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · Review pending
+- [Steps and mortality, Paluch et al.](https://pubmed.ncbi.nlm.nih.gov/35247352/) · Review pending
+- [Daily steps and health outcomes, Ding et al.](https://pubmed.ncbi.nlm.nih.gov/40713949/) · Review pending
+- [AHA sleep duration guidance](https://www.heart.org/en/news/2022/06/29/sleep-joins-revamped-list-of-heart-health-essentials) · Review pending
+- [Sleep regularity and mortality](https://doi.org/10.1093/sleep/zsad253) · Review pending
+- [Resting heart rate reference](https://stacks.cdc.gov/view/cdc/12363) · Review pending
+- [Apple Watch cardiorespiratory fitness](https://support.apple.com/en-us/108790) · Review pending
+- [Clinical wearable evidence](https://doi.org/10.1016/j.jacc.2023.04.054) · Review pending
+- [Apple Watch vital signs](https://support.apple.com/en-ie/120142) · Review pending
+- [Apple Watch wrist temperature](https://support.apple.com/en-us/102674) · Review pending
+- [Wearable measurement evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636367/) · Review pending
+- [NIDDK Body Weight Planner](https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner) · Review pending
+- [Energy balance evidence](https://pubmed.ncbi.nlm.nih.gov/30194221/) · Review pending
+- [Nutrition measurement evidence](https://pubmed.ncbi.nlm.nih.gov/37752011/) · Review pending
+- [IOC REDs consensus](https://bjsm.bmj.com/content/57/17/1136) · Review pending
+- [AHA PREVENT calculator](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) · Review pending
+- [Recovery evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC10503546/) · Review pending
+- [Training and recovery evidence](https://bjsm.bmj.com/content/57/17/1073) · Review pending
+- [FRIEND 2015 legacy reference](https://doi.org/10.1016/j.mayocp.2015.07.026) · Review pending
+- [Cycle phase and HRV](https://doi.org/10.3390/jcm8111946) · Review pending
+
 ## All sources
 
 | Source | Type | Last reviewed |
