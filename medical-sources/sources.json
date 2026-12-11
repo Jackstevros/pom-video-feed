@@ -1145,7 +1145,7 @@
     },
     {
       "id": "health-score-11",
-      "citation": "Clinical wearable evidence",
+      "citation": "Consumer wearables in cardiology, JACC",
       "url": "https://doi.org/10.1016/j.jacc.2023.04.054",
       "kind": "reference",
       "lastReviewed": null,
@@ -1169,7 +1169,7 @@
     },
     {
       "id": "health-score-14",
-      "citation": "Wearable measurement evidence",
+      "citation": "Consumer sleep technology, AASM",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8636367/",
       "kind": "reference",
       "lastReviewed": null,
@@ -1185,7 +1185,7 @@
     },
     {
       "id": "health-score-16",
-      "citation": "Energy balance evidence",
+      "citation": "Activity monitor energy expenditure",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30194221/",
       "kind": "reference",
       "lastReviewed": null,
@@ -1193,7 +1193,7 @@
     },
     {
       "id": "health-score-17",
-      "citation": "Nutrition measurement evidence",
+      "citation": "IOC REDs consensus statement",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
       "kind": "reference",
       "lastReviewed": null,
@@ -1201,7 +1201,7 @@
     },
     {
       "id": "health-score-18",
-      "citation": "IOC REDs consensus",
+      "citation": "REDs energy availability methods",
       "url": "https://bjsm.bmj.com/content/57/17/1136",
       "kind": "reference",
       "lastReviewed": null,
@@ -1217,7 +1217,7 @@
     },
     {
       "id": "health-score-20",
-      "citation": "Recovery evidence",
+      "citation": "Life’s Essential 8 scoring",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10503546/",
       "kind": "reference",
       "lastReviewed": null,
@@ -1225,7 +1225,7 @@
     },
     {
       "id": "health-score-21",
-      "citation": "Training and recovery evidence",
+      "citation": "IOC REDs consensus, full text",
       "url": "https://bjsm.bmj.com/content/57/17/1073",
       "kind": "reference",
       "lastReviewed": null,

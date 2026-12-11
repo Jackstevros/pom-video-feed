@@ -396,17 +396,17 @@ Owner prototype; composite clinical validation pending.
 - [Sleep regularity and mortality](https://doi.org/10.1093/sleep/zsad253) · Review pending
 - [Resting heart rate reference](https://stacks.cdc.gov/view/cdc/12363) · Review pending
 - [Apple Watch cardiorespiratory fitness](https://support.apple.com/en-us/108790) · Review pending
-- [Clinical wearable evidence](https://doi.org/10.1016/j.jacc.2023.04.054) · Review pending
+- [Consumer wearables in cardiology, JACC](https://doi.org/10.1016/j.jacc.2023.04.054) · Review pending
 - [Apple Watch vital signs](https://support.apple.com/en-ie/120142) · Review pending
 - [Apple Watch wrist temperature](https://support.apple.com/en-us/102674) · Review pending
-- [Wearable measurement evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636367/) · Review pending
+- [Consumer sleep technology, AASM](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636367/) · Review pending
 - [NIDDK Body Weight Planner](https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner) · Review pending
-- [Energy balance evidence](https://pubmed.ncbi.nlm.nih.gov/30194221/) · Review pending
-- [Nutrition measurement evidence](https://pubmed.ncbi.nlm.nih.gov/37752011/) · Review pending
-- [IOC REDs consensus](https://bjsm.bmj.com/content/57/17/1136) · Review pending
+- [Activity monitor energy expenditure](https://pubmed.ncbi.nlm.nih.gov/30194221/) · Review pending
+- [IOC REDs consensus statement](https://pubmed.ncbi.nlm.nih.gov/37752011/) · Review pending
+- [REDs energy availability methods](https://bjsm.bmj.com/content/57/17/1136) · Review pending
 - [AHA PREVENT calculator](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) · Review pending
-- [Recovery evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC10503546/) · Review pending
-- [Training and recovery evidence](https://bjsm.bmj.com/content/57/17/1073) · Review pending
+- [Life’s Essential 8 scoring](https://pmc.ncbi.nlm.nih.gov/articles/PMC10503546/) · Review pending
+- [IOC REDs consensus, full text](https://bjsm.bmj.com/content/57/17/1073) · Review pending
 - [FRIEND 2015 legacy reference](https://doi.org/10.1016/j.mayocp.2015.07.026) · Review pending
 - [Cycle phase and HRV](https://doi.org/10.3390/jcm8111946) · Review pending
 
