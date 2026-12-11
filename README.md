@@ -1,8 +1,8 @@
 # POM approved videos
 
-Revision 92, published 2026-12-08, valid until 2026-12-15. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 93, published 2026-12-11, valid until 2026-12-18. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
-## Runner flexibility (279)
+## Runner flexibility (278)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -42,7 +42,6 @@ Revision 92, published 2026-12-08, valid until 2026-12-15. These are the only vi
 | [8-minute 8 MIN STRETCH to Feel Calm and Relaxed (Immersive Nature Meditation Practice)](https://www.youtube.com/watch?v=j0BpK48iO98) | Daniela Suarez | 9 | 2025-10-22 | 2027-10-22 |
 | [15-minute 15 MIN FLEXIBILITY STRETCH TO FEEL GOOD | After Workouts, Before Bed, Waking Up (Beginner Friendly)](https://www.youtube.com/watch?v=KglSDZKAKQw) | Daniela Suarez | 17 | 2025-11-04 | 2027-11-04 |
 | [10-minute 14 SPLIT STRETCHING EXERCISES to Get Your Splits (Middle & Front) | 10 MIN ROUTINE](https://www.youtube.com/watch?v=LWmjrFXEy5Q) | Daniela Suarez | 13 | 2026-04-10 | 2028-04-10 |
-| [Perfect Stretch for Busy Desk Workers Under Blooming Cherry Blossoms](https://www.youtube.com/watch?v=U9kV8t29oew) | Daniela Suarez | 8 | 2024-12-08 | 2026-12-08 |
 | [FULL BODY STRETCHING ROUTINE TO GET DEEPER FLEXIBILITY | Blocks & Band](https://www.youtube.com/watch?v=UWn0c17akLA) | Daniela Suarez | 17 | 2026-01-05 | 2028-01-05 |
 | [DAILY RELAXING STRETCHING ROUTINE for stress relief in Greece](https://www.youtube.com/watch?v=YN7oeSzAWL4) | Daniela Suarez | 11 | 2025-09-15 | 2027-09-15 |
 | [10-minute 10 MIN LEG STRETCHES AFTER WORKOUT OR RUN | Relaxing Lower Body Stretch for Flexibility & Recovery](https://www.youtube.com/watch?v=MO6uHFmBtxk) | Daniela Suarez | 10 | 2026-11-03 | 2028-11-03 |
@@ -425,7 +424,7 @@ Revision 92, published 2026-12-08, valid until 2026-12-15. These are the only vi
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (379)
+## Beginner strength (378)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -623,7 +622,6 @@ Revision 92, published 2026-12-08, valid until 2026-12-15. These are the only vi
 | [20-minute 20 minute Full Body Dumbbell Strength & Tone Workout you can do DAILY!](https://www.youtube.com/watch?v=krs_R5biAOg) | MrandMrsMuscle | 23 | 2026-02-23 | 2028-02-23 |
 | [20-minute 20 minute Abs & Core Bodyweight Workout (Strength & Tone)](https://www.youtube.com/watch?v=kXiugRsdW8w) | MrandMrsMuscle | 24 | 2026-08-17 | 2028-08-17 |
 | [20-minute 20 minute Full Body Strength & Tone Dumbbell Workout you can use Daily!](https://www.youtube.com/watch?v=Ls8V7Qyzp88) | MrandMrsMuscle | 24 | 2026-05-04 | 2028-05-04 |
-| [20-minute 20 minute Full Body DUMBBELL Strength Training for building muscle & shaping 🔥](https://www.youtube.com/watch?v=lZQ4hWw_l0s) | MrandMrsMuscle | 23 | 2024-12-09 | 2026-12-09 |
 | [20-minute 20 minute Full Body Dumbbell Strength Workout | KNEE FRIENDLY & STANDING](https://www.youtube.com/watch?v=MWkB-_aF6mA) | MrandMrsMuscle | 23 | 2025-05-19 | 2027-05-19 |
 | [20-minute 20 minute Full Body Dumbbell Strength Workout | TONE & SHAPE](https://www.youtube.com/watch?v=n7ztyVN1GuQ) | MrandMrsMuscle | 24 | 2026-03-30 | 2028-03-30 |
 | [20-minute 20 Minute Full Body Dumbbell Workout at Home](https://www.youtube.com/watch?v=nsWREwrXi6s) | MrandMrsMuscle | 24 | 2026-02-02 | 2028-02-02 |

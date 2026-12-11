@@ -2,21 +2,21 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1788**
-- Videos with specific unresolved facts or routing conflicts: **111**
+- Ready for automatic daily recommendations, subject to publication checks: **1786**
+- Videos with specific unresolved facts or routing conflicts: **113**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 352 | 15 |
+| BEGINNER_STRENGTH | 405 | 351 | 16 |
 | STRENGTH_TRAINING | 696 | 636 | 30 |
 | PILATES | 204 | 195 | 6 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
-| RUNNER_FLEXIBILITY | 226 | 211 | 18 |
+| RUNNER_FLEXIBILITY | 226 | 210 | 19 |
 | RUNNING_WARMUP | 4 | 3 | 1 |
 | YOGA | 138 | 136 | 3 |
 | INJURY_CARE | 0 | 6 | 0 |
@@ -53,6 +53,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=jxFxShShOjI) · BEGINNER_STRENGTH · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-01, older than 2 years (exercise); technical recheck required, no content reapproval.
+
+### 95. 20 minute Full Body DUMBBELL Strength Training for building muscle & shaping 🔥
+
+[Open this exact video](https://www.youtube.com/watch?v=lZQ4hWw_l0s) · BEGINNER_STRENGTH · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-09, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 102. 20 minute Arms, Back, Chest & Shoulders DUMBBELL routine for Strength and Toning 💪🏽
 
@@ -272,6 +278,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
 
+### 647. Perfect Stretch for Busy Desk Workers Under Blooming Cherry Blossoms
+
+[Open this exact video](https://www.youtube.com/watch?v=U9kV8t29oew) · RUNNER_FLEXIBILITY · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-08, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 681. 4 Simple Mobility Fixes for Stiffness, Weakness & Joint Pain
 
 [Open this exact video](https://www.youtube.com/watch?v=a-FdTQnjvdo) · RUNNER_FLEXIBILITY · Already approved
@@ -314,18 +326,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=2WldQ-ULwHs) · RUNNER_FLEXIBILITY · Already approved
 
 - **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 800. Sciatica Stretching Is WRONG | Here’s What Actually Works!
-
-[Open this exact video](https://www.youtube.com/watch?v=EHcZf0alLhc) · RUNNER_FLEXIBILITY · Already approved
-
-- **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 802. How To Fix A Tight Psoas Muscle [Instant Hip Flexor Pain Relief!]
-
-[Open this exact video](https://www.youtube.com/watch?v=JEfYw9ch3sw) · RUNNER_FLEXIBILITY · Already approved
-
-- **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-- **FOLLOW_ALONG**: Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note.
 
 The CSV and JSON contain every exception; this page previews the first 50.
