@@ -1,6 +1,6 @@
 # POM video catalogue classification
 
-Generated 2026-12-07T23:53:57.524Z from `resources/owner-bulk-video-approval-2026-10-30.json` (1737 owner-approved videos).
+Generated 2026-12-15T07:46:38.611Z from `resources/owner-bulk-video-approval-2026-10-30.json` (1737 owner-approved videos).
 YouTube descriptions fetched: **yes**.
 
 This public list tags each video with duration, instructor, equipment and a workout schedule
