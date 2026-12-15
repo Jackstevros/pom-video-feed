@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 93, published 2026-12-11, valid until 2026-12-18. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 94, published 2026-12-15, valid until 2026-12-22. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (278)
 
@@ -356,7 +356,7 @@ Revision 93, published 2026-12-11, valid until 2026-12-18. These are the only vi
 |---|---|---|---|---|
 | [20-minute intermediate kettlebell mobility + strength](https://www.youtube.com/watch?v=7wNrGs3EO70) | mobility by julia reppel | 24 | 2026-04-13 | 2028-04-13 |
 
-## Guided recovery (63)
+## Guided recovery (62)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -368,7 +368,6 @@ Revision 93, published 2026-12-11, valid until 2026-12-18. These are the only vi
 | [15-minute NEW - 15 Minute Yoga Nidra for Deep Rest | Voice Only, No Music](https://www.youtube.com/watch?v=pbkCSkUC77k) | Ally Boothroyd | Sarovara Yoga | 17 | 2026-10-26 | 2029-10-26 |
 | [8-minute NEW 8 Minute NSDR Yoga Nidra | Non Sleep Deep Rest](https://www.youtube.com/watch?v=U0Exv24Zzhg) | Ally Boothroyd | Sarovara Yoga | 10 | 2026-09-16 | 2029-09-16 |
 | [15-minute NEW - 15 Minute Yoga Nidra | Deep Relaxation Through Opposites](https://www.youtube.com/watch?v=up9Uaqj39Xc) | Ally Boothroyd | Sarovara Yoga | 20 | 2026-07-06 | 2029-07-06 |
-| [15-minute 15 Minute Yoga Nidra Deep Rest](https://www.youtube.com/watch?v=vqMkmefTEeg) | Ally Boothroyd | Sarovara Yoga | 20 | 2024-12-11 | 2027-12-11 |
 | [Relaxing bedtime stretch in bed](https://www.youtube.com/watch?v=oQXtZS58uzI) | amy dot | 15 | 2026-10-16 | 2029-10-16 |
 | [8-minute Give Me 8 Minutes and I Make You Feel Loose, Calm, and Better in Your Body](https://www.youtube.com/watch?v=VB-9GH5mhkM) | Breathe and Flow | 10 | 2026-07-27 | 2029-07-27 |
 | [Yoga Therapy: Focus and Mindfulness](https://www.youtube.com/watch?v=TadD91LdT6w) | Cleveland Clinic | 4 | 2026-11-23 | 2029-11-23 |
@@ -2002,7 +2001,7 @@ Revision 93, published 2026-12-11, valid until 2026-12-18. These are the only vi
 | [10-minute lower back mobility](https://www.youtube.com/watch?v=5cRbDPWavhI) | Tone and Tighten | 11 | 2026-01-22 | 2028-01-22 |
 | [7-minute morning back stretches](https://www.youtube.com/watch?v=jbwg8Ya5q1o) | Tone and Tighten | 8 | 2025-10-30 | 2027-10-30 |
 
-## Approved but not shown (62)
+## Approved but not shown (61)
 
 - tom-merrick-runners-flexibility-19: Human review older than 14 days: tom-merrick-runners-flexibility-19
 - yoga-with-adriene-runners-7: Human review older than 14 days: yoga-with-adriene-runners-7
@@ -2050,7 +2049,6 @@ Revision 93, published 2026-12-11, valid until 2026-12-18. These are the only vi
 - owner-bulk-56397a67717944466d5230: Human review older than 14 days: owner-bulk-56397a67717944466d5230
 - owner-bulk-77396869506a5149366838: Human review older than 14 days: owner-bulk-77396869506a5149366838
 - owner-bulk-79453633344b556c794c45: Human review older than 14 days: owner-bulk-79453633344b556c794c45
-- owner-bulk-62656f61332d416c383730: Human review older than 14 days: owner-bulk-62656f61332d416c383730
 - owner-bulk-56556f4d77456b6d4d4d6b: Human review older than 14 days: owner-bulk-56556f4d77456b6d4d4d6b
 - owner-bulk-79524955792d7374395663: Human review older than 14 days: owner-bulk-79524955792d7374395663
 - owner-bulk-7a6d78584e585143707a63: Human review older than 14 days: owner-bulk-7a6d78584e585143707a63

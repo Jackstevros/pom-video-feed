@@ -2,8 +2,8 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1786**
-- Videos with specific unresolved facts or routing conflicts: **113**
+- Ready for automatic daily recommendations, subject to publication checks: **1784**
+- Videos with specific unresolved facts or routing conflicts: **115**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
@@ -12,7 +12,7 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 |---|---:|---:|---:|
 | BEGINNER_STRENGTH | 405 | 351 | 16 |
 | STRENGTH_TRAINING | 696 | 636 | 30 |
-| PILATES | 204 | 195 | 6 |
+| PILATES | 204 | 194 | 7 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
@@ -260,6 +260,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **CATEGORY_CONFLICT**: This describes HIIT/cardio. Confirm the actual category; it cannot serve as gentle mobility, yoga, Pilates or recovery.
 
+### 526. 30 MIN PILATES WORKOUT || Mat Pilates With Weights (Intermediate)
+
+[Open this exact video](https://www.youtube.com/watch?v=beoa3-Al870) · PILATES · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-12, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 612. 10 Minute Good Morning Core Workout | Pilates Core Workout
 
 [Open this exact video](https://www.youtube.com/watch?v=uQYycYW2Wkg) · PILATES · Already approved
@@ -320,11 +326,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **FOLLOW_ALONG**: Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note.
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-26, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 795. Fix Your Ankle Pain! [Ankle Pain Relief Exercises At Home]
-
-[Open this exact video](https://www.youtube.com/watch?v=2WldQ-ULwHs) · RUNNER_FLEXIBILITY · Already approved
-
-- **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
 
 The CSV and JSON contain every exception; this page previews the first 50.
