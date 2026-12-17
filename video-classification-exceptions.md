@@ -2,8 +2,8 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1784**
-- Videos with specific unresolved facts or routing conflicts: **115**
+- Ready for automatic daily recommendations, subject to publication checks: **1782**
+- Videos with specific unresolved facts or routing conflicts: **117**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
@@ -11,7 +11,7 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
 | BEGINNER_STRENGTH | 405 | 351 | 16 |
-| STRENGTH_TRAINING | 696 | 636 | 30 |
+| STRENGTH_TRAINING | 696 | 635 | 31 |
 | PILATES | 204 | 194 | 7 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
@@ -83,6 +83,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=tn2vBcwjdm0) · STRENGTH_TRAINING · Already approved
 
 - **EQUIPMENT_CONFLICT**: The listed equipment conflicts with the creator description, or several items are required. Record all required equipment; do not choose a single item if several are necessary.
+
+### 189. 20 minute Abs, Arms, Back & Chest Dumbbell Workout for Upper Body 💪🏽
+
+[Open this exact video](https://www.youtube.com/watch?v=I3bZ-3vQwfo) · STRENGTH_TRAINING · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-16, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 236. 20 Min Sculpted Arms & Abs | Dumbbell Workout
 
@@ -319,12 +325,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=ttZ7G40Pe9M) · RUNNER_FLEXIBILITY · Already approved
 
 - **FOLLOW_ALONG**: Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note.
-
-### 780. How to Instantly Improve Your Flexibility!
-
-[Open this exact video](https://www.youtube.com/watch?v=BlE9pJqMbMk) · RUNNER_FLEXIBILITY · Already approved
-
-- **FOLLOW_ALONG**: Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note.
-- **TECHNICAL_AVAILABILITY**: Published 2024-11-26, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 The CSV and JSON contain every exception; this page previews the first 50.

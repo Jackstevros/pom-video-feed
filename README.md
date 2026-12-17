@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 94, published 2026-12-15, valid until 2026-12-22. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (278)
 
@@ -806,7 +806,7 @@ Revision 94, published 2026-12-15, valid until 2026-12-22. These are the only vi
 | [30-minute 30 Min Full Body Deep Stretch | Release Stress & Tension](https://www.youtube.com/watch?v=rXymddIGGew) | Travis Eliot | 33 | 2026-09-12 | 2028-09-12 |
 | [Yoga Pilates full-body strength](https://www.youtube.com/watch?v=2_Z8usjTflU) | Yoga with Kassandra | 32 | 2026-05-11 | 2028-05-11 |
 
-## Strength plan sessions (755)
+## Strength plan sessions (754)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1199,7 +1199,6 @@ Revision 94, published 2026-12-15, valid until 2026-12-22. These are the only vi
 | [20-minute 20 minute LEGS and GLUTES Lower Body Dumbbell Workout for Toning & Shaping](https://www.youtube.com/watch?v=6QIvofzn_CA) | MrandMrsMuscle | 23 | 2025-01-27 | 2027-01-27 |
 | [20-minute 20 minute HIPS, LEGS & GLUTES Dumbbell Workout | Toning & Shaping 🔥](https://www.youtube.com/watch?v=C1jD2_qqaNQ) | MrandMrsMuscle | 23 | 2025-09-22 | 2027-09-22 |
 | [20-minute 20 minute Legs & Glutes Chair Workout | Dumbbell & Knee-Friendly](https://www.youtube.com/watch?v=EzOc4-a4MVo) | MrandMrsMuscle | 24 | 2026-08-03 | 2028-08-03 |
-| [20-minute 20 minute Abs, Arms, Back & Chest Dumbbell Workout for Upper Body 💪🏽](https://www.youtube.com/watch?v=I3bZ-3vQwfo) | MrandMrsMuscle | 23 | 2024-12-16 | 2026-12-16 |
 | [20-minute 20 minute Arms, Back & Chest Dumbbell Workout for Upper Body 💪🏽](https://www.youtube.com/watch?v=RiSxJ4K4N2o) | MrandMrsMuscle | 24 | 2026-06-15 | 2028-06-15 |
 | [20-minute 20 minute Legs, Hips & Glutes Dumbbell Workout Routine | Sculpt, Tone & Build!](https://www.youtube.com/watch?v=RxRnfnQe0_s) | MrandMrsMuscle | 23 | 2025-05-05 | 2027-05-05 |
 | [20-minute 20 minute Legs, Hips & Glutes Dumbbell Workout Routine | Sculpt, Tone & Build💪🏽](https://www.youtube.com/watch?v=TFtkEiOLYvM) | MrandMrsMuscle | 24 | 2026-05-11 | 2028-05-11 |
@@ -1566,7 +1565,7 @@ Revision 94, published 2026-12-15, valid until 2026-12-22. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (204)
+## Yoga (203)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1589,7 +1588,6 @@ Revision 94, published 2026-12-15, valid until 2026-12-22. These are the only vi
 | [20-minute Yoga Nidra 20 Minutes | Morning Practice](https://www.youtube.com/watch?v=JqIY-UZT-nQ) | Ally Boothroyd | Sarovara Yoga | 21 | 2025-04-23 | 2027-04-23 |
 | [30-minute 30 Minute Yoga Nidra | Peaceful Sacred Forest](https://www.youtube.com/watch?v=K0kdtx3WLBM) | Ally Boothroyd | Sarovara Yoga | 36 | 2025-03-12 | 2027-03-12 |
 | [45-minute 45 Minute Yoga Nidra with Ally Boothroyd](https://www.youtube.com/watch?v=KUVZDuYfKMg) | Ally Boothroyd | Sarovara Yoga | 47 | 2025-05-26 | 2027-05-26 |
-| [Unboxing of Sweet Flowering Wellness Products & More](https://www.youtube.com/watch?v=LVTsqpUSu2M) | Ally Boothroyd | Sarovara Yoga | 11 | 2024-12-15 | 2026-12-15 |
 | [Restorative Yoga for the Full Moon (Ocean Sounds + Positive Affirmations)](https://www.youtube.com/watch?v=MNKusWuRGz4) | Ally Boothroyd | Sarovara Yoga | 34 | 2025-11-30 | 2027-11-30 |
 | [45-minute NEW 45 Minute Yoga Nidra for Deep Rest | Move at the Speed of Nature](https://www.youtube.com/watch?v=mumKtpL8YMQ) | Ally Boothroyd | Sarovara Yoga | 51 | 2026-06-23 | 2028-06-23 |
 | [Waxing Gibbous Moon Restorative Yoga | Day 1 Sacred Rest Immersion](https://www.youtube.com/watch?v=Nl6S17h9KoA) | Ally Boothroyd | Sarovara Yoga | 40 | 2026-05-26 | 2028-05-26 |

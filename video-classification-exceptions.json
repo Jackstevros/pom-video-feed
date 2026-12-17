@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:07:17.367Z",
+  "generatedAt": "2026-12-17T16:06:52.021Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1784,
-  "exceptionCount": 115,
+  "readyCount": 1782,
+  "exceptionCount": 117,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
@@ -15,8 +15,8 @@
     },
     "STRENGTH_TRAINING": {
       "approved": 696,
-      "ready": 636,
-      "exceptions": 30
+      "ready": 635,
+      "exceptions": 31
     },
     "PILATES": {
       "approved": 204,
@@ -359,6 +359,32 @@
           "conflict": true
         }
       ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 189,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "I3bZ-3vQwfo",
+      "url": "https://www.youtube.com/watch?v=I3bZ-3vQwfo",
+      "title": "20 minute Abs, Arms, Back & Chest Dumbbell Workout for Upper Body 💪🏽",
+      "category": "STRENGTH_TRAINING",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "DUMBBELLS",
+      "resolvedEquipment": "DUMBBELLS",
+      "level": "INTERMEDIATE",
+      "minutes": 23,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-16, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
       "answerEquipment": "",
       "answerCategory": "",
       "answerLevel": "",
@@ -3384,6 +3410,33 @@
       "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
     },
     {
+      "reviewNumber": 115,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "LVTsqpUSu2M",
+      "url": "https://www.youtube.com/watch?v=LVTsqpUSu2M",
+      "title": "Unboxing of Sweet Flowering Wellness Products & More",
+      "category": "YOGA",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 11,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-15, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
       "reviewNumber": 134,
       "priority": "TECHNICAL_CHECK",
       "videoId": "waC2GIaDKCc",
@@ -3421,8 +3474,8 @@
     {
       "ref": "owner-bulk-video-approval-2026-11-30",
       "approved": 158,
-      "ready": 137,
-      "held": 21
+      "ready": 136,
+      "held": 22
     }
   ],
   "strengthFollowup": {
