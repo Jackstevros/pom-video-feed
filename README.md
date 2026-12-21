@@ -1,8 +1,8 @@
 # POM approved videos
 
-Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
-## Runner flexibility (278)
+## Runner flexibility (277)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -173,7 +173,6 @@ Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only vi
 | [8-minute 8 MIN PAM’S MORNING ROUTINE - QiGong, deep breathing, lymphatic activation, body tapping, stretching](https://www.youtube.com/watch?v=AaQ2cWPelEY) | Pamela Reif | 9 | 2025-03-18 | 2027-03-18 |
 | [10-minute 10 MIN BEAUTIFUL YOGA - Active & Flowy - full body strength & deep stretching I Pamela Reif](https://www.youtube.com/watch?v=grbHIVYHbOc) | Pamela Reif | 12 | 2025-04-09 | 2027-04-09 |
 | [10-minute 10 MIN SEXY DANCE WORKOUT - shake your hips for happiness, self-confidence & fat burn](https://www.youtube.com/watch?v=KsxdWABRBFM) | Pamela Reif | 11 | 2026-01-08 | 2028-01-08 |
-| [6-minute 6 MIN UPPER BODY Mobility + Stretch I Back, Shoulder + Spine / fix your posture + pain](https://www.youtube.com/watch?v=uaQyf7dbAMM) | Pamela Reif | 8 | 2024-12-18 | 2026-12-18 |
 | [5-minute 5 MIN HIP, LEG + BUTT MOBILITY - Stretching & Emotional Stress Relief I Bonus: Lower Back](https://www.youtube.com/watch?v=zpRoJ_V0r7w) | Pamela Reif | 7 | 2025-01-04 | 2027-01-04 |
 | [15-minute Reformer Stretch and Balance | 15 Mins | Recovery Workout ](https://www.youtube.com/watch?v=HUPWMma-b0I) | Pilates by Zola | 16 | 2026-10-01 | 2028-10-01 |
 | [Hip-Hop Abs with Kaleila Jordan | 10-Minute Dance Workout | No Experience Needed](https://www.youtube.com/watch?v=sJB4TtWCEfE) | PS Fit | 11 | 2025-11-24 | 2027-11-24 |
@@ -423,7 +422,7 @@ Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only vi
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (378)
+## Beginner strength (377)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -592,7 +591,6 @@ Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only vi
 | [30-minute 30 Min. Full Body Strength Workout to Build Muscle and Get Stronger with Progressive Overload](https://www.youtube.com/watch?v=vXQdZLSffs8) | Marie Steffen | 35 | 2026-08-03 | 2028-08-03 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 29](https://www.youtube.com/watch?v=D0mEEyGV3wg) | Midas Movement | 31 | 2024-12-31 | 2026-12-31 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 30](https://www.youtube.com/watch?v=KeoeSilbWO8) | Midas Movement | 30 | 2025-01-01 | 2027-01-01 |
-| [30-minute 30 MIN Dumbbell Full Body & Abs [No Bench]](https://www.youtube.com/watch?v=y4tI-5ZyI9A) | Midas Movement | 30 | 2024-12-17 | 2026-12-17 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 27](https://www.youtube.com/watch?v=yzzlOKCmUZc) | Midas Movement | 30 | 2024-12-21 | 2026-12-21 |
 | [25-minute 25 MIN Full Body Dumbbell Workout | Strength & Conditioning](https://www.youtube.com/watch?v=zElsuueqf7w) | Midas Movement | 26 | 2026-06-01 | 2028-06-01 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 28](https://www.youtube.com/watch?v=ZUUt2Xdjg4A) | Midas Movement | 31 | 2024-12-26 | 2026-12-26 |
@@ -1565,7 +1563,7 @@ Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (203)
+## Yoga (202)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1578,7 +1576,6 @@ Revision 95, published 2026-12-17, valid until 2026-12-24. These are the only vi
 | [48-minute 48 Minute Yoga Nidra with Rainforest Sounds | Deep Rest & Nervous System Reset](https://www.youtube.com/watch?v=bR7gXYUTSCk) | Ally Boothroyd | Sarovara Yoga | 57 | 2026-04-16 | 2028-04-16 |
 | [30-minute 30 Minute Yoga Nidra for Gratitude | Deep Rest & Relaxation](https://www.youtube.com/watch?v=dhrGJ_qOj74) | Ally Boothroyd | Sarovara Yoga | 33 | 2026-11-17 | 2028-11-17 |
 | [25-minute 25 Minute Yoga Nidra for Deep Rest](https://www.youtube.com/watch?v=fe6JB38xNgs) | Ally Boothroyd | Sarovara Yoga | 28 | 2025-10-15 | 2027-10-15 |
-| [Winter Solstice Yoga Nidra](https://www.youtube.com/watch?v=FMORELwkwCg) | Ally Boothroyd | Sarovara Yoga | 35 | 2024-12-18 | 2026-12-18 |
 | [30-minute 30 Minute Sacral Chakra Yoga Nidra | Flow, Feel & Deep Rest](https://www.youtube.com/watch?v=GznPGYzuOUI) | Ally Boothroyd | Sarovara Yoga | 33 | 2026-07-03 | 2028-07-03 |
 | [30-minute 30 Minute Full Moon Yoga Nidra | Deep Rest & Stillness](https://www.youtube.com/watch?v=HG0ZjY_1RX8) | Ally Boothroyd | Sarovara Yoga | 35 | 2026-11-23 | 2028-11-23 |
 | [30-minute 30 Minute Yoga Nidra Guided Meditation](https://www.youtube.com/watch?v=ht5PppA_-a0) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-08-25 | 2027-08-25 |

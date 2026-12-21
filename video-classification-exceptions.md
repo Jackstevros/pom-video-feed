@@ -2,21 +2,21 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1782**
-- Videos with specific unresolved facts or routing conflicts: **117**
+- Ready for automatic daily recommendations, subject to publication checks: **1779**
+- Videos with specific unresolved facts or routing conflicts: **120**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 351 | 16 |
+| BEGINNER_STRENGTH | 405 | 350 | 17 |
 | STRENGTH_TRAINING | 696 | 635 | 31 |
 | PILATES | 204 | 194 | 7 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
-| RUNNER_FLEXIBILITY | 226 | 210 | 19 |
+| RUNNER_FLEXIBILITY | 226 | 209 | 20 |
 | RUNNING_WARMUP | 4 | 3 | 1 |
 | YOGA | 138 | 136 | 3 |
 | INJURY_CARE | 0 | 6 | 0 |
@@ -35,6 +35,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=pZ1Xzrh_els) · BEGINNER_STRENGTH · Already approved
 
 - **EQUIPMENT_CONFLICT**: The listed equipment conflicts with the creator description, or several items are required. Record all required equipment; do not choose a single item if several are necessary.
+
+### 71. 30 MIN Dumbbell Full Body & Abs [No Bench]
+
+[Open this exact video](https://www.youtube.com/watch?v=y4tI-5ZyI9A) · BEGINNER_STRENGTH · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-17, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 80. 20 Minute Full Body No Equipment Workout to help you Lose Weight & Build Muscle 🔥
 
@@ -308,22 +314,16 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-18, older than 2 years (exercise); technical recheck required, no content reapproval.
 
+### 756. 6 MIN UPPER BODY Mobility + Stretch I Back, Shoulder + Spine / fix your posture + pain
+
+[Open this exact video](https://www.youtube.com/watch?v=uaQyf7dbAMM) · RUNNER_FLEXIBILITY · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-18, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 762. Costochondritis Rehab Exercises: Physical Therapy Stretches & Mobility for Chest Pain Relief
 
 [Open this exact video](https://www.youtube.com/watch?v=cUI53tysUeA) · RUNNER_FLEXIBILITY · Already approved
 
 - **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 764. Best Exercises for Hip Arthritis (Backed by Research)
-
-[Open this exact video](https://www.youtube.com/watch?v=JEOwn6a1QFE) · RUNNER_FLEXIBILITY · Already approved
-
-- **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 770. Why Your Glute Exercises Aren’t Improving Your Walking or Running
-
-[Open this exact video](https://www.youtube.com/watch?v=ttZ7G40Pe9M) · RUNNER_FLEXIBILITY · Already approved
-
-- **FOLLOW_ALONG**: Confirm whether this is a general follow-along session or an educational reference. If follow-along, set generalFollowAlong=true with a short note.
 
 The CSV and JSON contain every exception; this page previews the first 50.

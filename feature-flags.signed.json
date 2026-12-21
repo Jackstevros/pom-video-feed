@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "algorithm": "Ed25519",
-  "payload": "{\"schemaVersion\":1,\"kind\":\"kord-feature-flags\",\"revision\":2,\"issuedAt\":\"2026-12-17T16:09:58.980Z\",\"expiresAt\":\"2027-01-07T16:09:58.980Z\",\"flags\":{\"dinnerPlan\":true}}",
-  "signature": "fl/B15DtCm9KGUNOx7jQpk6+lx4NIFD4/ey361hnsJZUz9T4e44XWif0NQ37+hqqb4WADVf83939hQ8fKsYyBQ=="
+  "payload": "{\"schemaVersion\":1,\"kind\":\"kord-feature-flags\",\"revision\":2,\"issuedAt\":\"2026-12-21T19:33:50.922Z\",\"expiresAt\":\"2027-01-11T19:33:50.922Z\",\"flags\":{\"dinnerPlan\":true}}",
+  "signature": "lY42FU9ivDTQvFCDQqSRrrk1Jw1b/cp6DMLtaOtz8ZiY6EJgxPcg887lel8b1aowGpcUmY3LuvzQ8giYLGJZAw=="
 }
