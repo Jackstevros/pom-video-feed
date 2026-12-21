@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T07:46:38.611Z",
+ "generatedAt": "2026-12-21T19:51:40.772Z",
  "source": "resources/owner-bulk-video-approval-2026-10-30.json",
  "youtubeDetailsFetched": true,
  "note": "Public classification list. Not signed; not loaded by the app.",
@@ -21097,7 +21097,7 @@
   {
    "videoId": "nxJycGQgglE",
    "url": "https://www.youtube.com/watch?v=nxJycGQgglE",
-   "title": "Wall Pilates Workout for Beginners and Seniors | 20 minute Standing Workout for Full Body Strength",
+   "title": "Wall Pilates Workout for Seniors and Beginners | 20 Min Standing Workout for Full Body Strength",
    "channel": "The Girl With The Pilates Mat",
    "channelId": "UCIfUrFyAWGeB6kMaEVRqR5Q",
    "category": "PILATES",
@@ -38928,12 +38928,36 @@
     "NONE"
    ],
    "publishedAt": "2026-07-28T10:00:22Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Warm Up",
+     "start": "0:22",
+     "seconds": 192
+    },
+    {
+     "name": "Round 1",
+     "start": "3:34",
+     "seconds": 900
+    },
+    {
+     "name": "Break",
+     "start": "18:34",
+     "seconds": 30
+    },
+    {
+     "name": "Round 2",
+     "start": "19:04",
+     "seconds": 900
+    },
+    {
+     "name": "Workout Complete",
+     "start": "34:04",
+     "seconds": 50
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "O2ntwvo6Oic",
@@ -43002,7 +43026,7 @@
   {
    "videoId": "3VqZXKuTLRw",
    "url": "https://www.youtube.com/watch?v=3VqZXKuTLRw",
-   "title": "45 MIN CARDIO HIIT WORKOUT - ALL STANDING - Full Body, No Equipment",
+   "title": "BURN 1000 CALORIES With This 45 Min Standing Cardio HIIT Workout for Fat Loss at Home",
    "channel": "Nobadaddiction",
    "channelId": "UCcaWyZrrxMaTKtVDkexK9Ow",
    "category": "STRENGTH_TRAINING",
@@ -43020,17 +43044,51 @@
     "NONE"
    ],
    "publishedAt": "2026-06-02T10:00:00Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Circuit 1 · High Knees, Jumping Jacks, Side to Side Run",
+     "start": "0:28",
+     "seconds": 534
+    },
+    {
+     "name": "Circuit 2 · Scissor Jumps, Jump + Cross Chop, Side to Side Ball Slams",
+     "start": "9:22",
+     "seconds": 492
+    },
+    {
+     "name": "Break",
+     "start": "17:34",
+     "seconds": 106
+    },
+    {
+     "name": "Circuit 3 · Low Pendulum + Punches, Knee to Elbow, Sumo Hold & Punch",
+     "start": "19:20",
+     "seconds": 542
+    },
+    {
+     "name": "Circuit 4 · Squat + Hip Opener, Squat + Cross Knee to Elbow, Squat Walk to Heel Lift",
+     "start": "28:22",
+     "seconds": 540
+    },
+    {
+     "name": "Circuit 5 · Reverse Lunges, Step Back + Front Kick, Squat Side Step to Takeoff",
+     "start": "37:22",
+     "seconds": 542
+    },
+    {
+     "name": "Workout Complete",
+     "start": "46:24",
+     "seconds": 30
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "a2hs2DlwORM",
    "url": "https://www.youtube.com/watch?v=a2hs2DlwORM",
-   "title": "15 MIN CARDIO HIIT WORKOUT - ALL STANDING - Full Body, No Equipment",
+   "title": "15 Min INTENSE Cardio HIIT to Burn Fat - All Standing Workout at Home (No Equipment)",
    "channel": "Nobadaddiction",
    "channelId": "UCcaWyZrrxMaTKtVDkexK9Ow",
    "category": "STRENGTH_TRAINING",
@@ -43048,12 +43106,26 @@
     "NONE"
    ],
    "publishedAt": "2026-06-16T12:00:20Z",
-   "workoutSchedule": null,
-   "scheduleSource": "MISSING",
-   "status": "NEEDS_OWNER_REVIEW",
-   "exceptions": [
-    "SCHEDULE_MISSING: creator gives no chapters or exercise list; needs a watched breakdown"
-   ]
+   "workoutSchedule": [
+    {
+     "name": "Circuit 1",
+     "start": "0:14",
+     "seconds": 360
+    },
+    {
+     "name": "Circuit 2",
+     "start": "6:14",
+     "seconds": 360
+    },
+    {
+     "name": "Finisher",
+     "start": "12:14",
+     "seconds": 214
+    }
+   ],
+   "scheduleSource": "YOUTUBE_CHAPTERS",
+   "status": "CLASSIFIED",
+   "exceptions": []
   },
   {
    "videoId": "B6B2G8lQDCU",
