@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 97, published 2026-12-24, valid until 2026-12-31. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (277)
 
@@ -422,7 +422,7 @@ Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only vi
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (377)
+## Beginner strength (375)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -591,7 +591,6 @@ Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only vi
 | [30-minute 30 Min. Full Body Strength Workout to Build Muscle and Get Stronger with Progressive Overload](https://www.youtube.com/watch?v=vXQdZLSffs8) | Marie Steffen | 35 | 2026-08-03 | 2028-08-03 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 29](https://www.youtube.com/watch?v=D0mEEyGV3wg) | Midas Movement | 31 | 2024-12-31 | 2026-12-31 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 30](https://www.youtube.com/watch?v=KeoeSilbWO8) | Midas Movement | 30 | 2025-01-01 | 2027-01-01 |
-| [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 27](https://www.youtube.com/watch?v=yzzlOKCmUZc) | Midas Movement | 30 | 2024-12-21 | 2026-12-21 |
 | [25-minute 25 MIN Full Body Dumbbell Workout | Strength & Conditioning](https://www.youtube.com/watch?v=zElsuueqf7w) | Midas Movement | 26 | 2026-06-01 | 2028-06-01 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 28](https://www.youtube.com/watch?v=ZUUt2Xdjg4A) | Midas Movement | 31 | 2024-12-26 | 2026-12-26 |
 | [30-minute 30 MIN Full Body Dumbbell Workout 🔥 Fat Burning & Sculpting (No Jumping)](https://www.youtube.com/watch?v=HlMjGJBLYY0) | MIZI | 31 | 2026-02-18 | 2028-02-18 |
@@ -650,7 +649,6 @@ Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only vi
 | [20-minute 20 minute Cardio and Abs Bodyweight Workout | NO JUMPING!! - FAT BURN 🔥](https://www.youtube.com/watch?v=Rt49v67XHRI) | MrandMrsMuscle | 23 | 2025-01-20 | 2027-01-20 |
 | [20-minute 20 minute Full Body Sweaty No Equipment Workout for Fat Burn & Weight Loss 🔥](https://www.youtube.com/watch?v=tQWJJZF8lu0) | MrandMrsMuscle | 23 | 2025-05-27 | 2027-05-27 |
 | [20-minute 20min Full Body BODYWEIGHT Muscle, Strength and Fat Burn Workout](https://www.youtube.com/watch?v=ukWs68N-aQQ) | MrandMrsMuscle | 23 | 2026-09-14 | 2028-09-14 |
-| [20-minute 20 Minute Full Body No Equipment/ BODYWEIGHT Routine for Weight Loss & Fat Burn 🔥](https://www.youtube.com/watch?v=xbE-VWi8AE0) | MrandMrsMuscle | 23 | 2024-12-23 | 2026-12-23 |
 | [20-minute 20 minute Standing Full Body Dumbbell Workout | Fat Burn + Build Muscle](https://www.youtube.com/watch?v=zZtoOhJNi74) | MrandMrsMuscle | 24 | 2026-06-22 | 2028-06-22 |
 | [20-minute 20 minute LEGS, GLUTES & HIP Strength & Mobility Dumbbell Workout | Tone & Shape 🔥](https://www.youtube.com/watch?v=2BPXqJV4go8) | MrandMrsMuscle | 23 | 2026-09-21 | 2028-09-21 |
 | [20-minute 20 minute BODYWEIGHT Strength, Muscle, Mobility and Fat Burn Workout](https://www.youtube.com/watch?v=mzbqUTJhoMc) | MrandMrsMuscle | 23 | 2026-05-18 | 2028-05-18 |
@@ -1563,7 +1561,7 @@ Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (202)
+## Yoga (201)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1685,7 +1683,6 @@ Revision 96, published 2026-12-21, valid until 2026-12-28. These are the only vi
 | [Yoga for tight hamstrings and lower back](https://www.youtube.com/watch?v=7ZQr_Um3Wlk) | Yoga With Adriene | 11 | 2026-08-11 | 2028-08-11 |
 | [Yoga Release | 25-Minute Yoga Practice](https://www.youtube.com/watch?v=1G5q66RExDU) | Yoga With Adriene | 26 | 2025-09-09 | 2027-09-09 |
 | [15-minute Flow On The Go - 15 Minute Yoga Practice](https://www.youtube.com/watch?v=8e-xsVYFCVA) | Yoga With Adriene | 16 | 2025-03-04 | 2027-03-04 |
-| [Yoga for Digestion - Bija Practice](https://www.youtube.com/watch?v=9OMd9HxpwZM) | Yoga With Adriene | 17 | 2024-12-21 | 2026-12-21 |
 | [Find Your Flexibility | Full Body Yoga](https://www.youtube.com/watch?v=aA9EI3NKUS4) | Yoga With Adriene | 26 | 2026-10-13 | 2028-10-13 |
 | [Yoga For Tennis Players](https://www.youtube.com/watch?v=bfFXJq9MMYs) | Yoga With Adriene | 22 | 2025-03-18 | 2027-03-18 |
 | [20-minute Yoga For Anxiety and Overthinking | 20 Minute Practice](https://www.youtube.com/watch?v=Cl3-Ebtefss) | Yoga With Adriene | 20 | 2026-08-25 | 2028-08-25 |

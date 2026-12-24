@@ -2,15 +2,15 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1779**
-- Videos with specific unresolved facts or routing conflicts: **120**
+- Ready for automatic daily recommendations, subject to publication checks: **1776**
+- Videos with specific unresolved facts or routing conflicts: **123**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 350 | 17 |
+| BEGINNER_STRENGTH | 405 | 348 | 19 |
 | STRENGTH_TRAINING | 696 | 635 | 31 |
 | PILATES | 204 | 194 | 7 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
@@ -18,7 +18,7 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 | GUIDED_RECOVERY | 28 | 20 | 0 |
 | RUNNER_FLEXIBILITY | 226 | 209 | 20 |
 | RUNNING_WARMUP | 4 | 3 | 1 |
-| YOGA | 138 | 136 | 3 |
+| YOGA | 138 | 135 | 4 |
 | INJURY_CARE | 0 | 6 | 0 |
 | PREGNANCY_EXERCISE | 0 | 24 | 1 |
 
@@ -41,6 +41,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=y4tI-5ZyI9A) · BEGINNER_STRENGTH · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-12-17, older than 2 years (exercise); technical recheck required, no content reapproval.
+
+### 72. 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 27
+
+[Open this exact video](https://www.youtube.com/watch?v=yzzlOKCmUZc) · BEGINNER_STRENGTH · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-21, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 80. 20 Minute Full Body No Equipment Workout to help you Lose Weight & Build Muscle 🔥
 
@@ -319,11 +325,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=uaQyf7dbAMM) · RUNNER_FLEXIBILITY · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-12-18, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 762. Costochondritis Rehab Exercises: Physical Therapy Stretches & Mobility for Chest Pain Relief
-
-[Open this exact video](https://www.youtube.com/watch?v=cUI53tysUeA) · RUNNER_FLEXIBILITY · Already approved
-
-- **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
 
 The CSV and JSON contain every exception; this page previews the first 50.
