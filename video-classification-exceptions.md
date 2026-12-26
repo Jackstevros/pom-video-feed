@@ -2,8 +2,8 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1776**
-- Videos with specific unresolved facts or routing conflicts: **123**
+- Ready for automatic daily recommendations, subject to publication checks: **1774**
+- Videos with specific unresolved facts or routing conflicts: **125**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
@@ -11,12 +11,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
 | BEGINNER_STRENGTH | 405 | 348 | 19 |
-| STRENGTH_TRAINING | 696 | 635 | 31 |
+| STRENGTH_TRAINING | 696 | 634 | 32 |
 | PILATES | 204 | 194 | 7 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
-| RUNNER_FLEXIBILITY | 226 | 209 | 20 |
+| RUNNER_FLEXIBILITY | 226 | 208 | 21 |
 | RUNNING_WARMUP | 4 | 3 | 1 |
 | YOGA | 138 | 135 | 4 |
 | INJURY_CARE | 0 | 6 | 0 |
@@ -296,6 +296,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-08, older than 2 years (exercise); technical recheck required, no content reapproval.
 
+### 639. Easy Family Stretching Routine That Will Make You Feel Amazing!
+
+[Open this exact video](https://www.youtube.com/watch?v=BRYnlq5VFPA) · RUNNER_FLEXIBILITY · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-25, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 646. PERIOD AND PMS Pain Relief Stretches to Stop Cramps Fast! 2 WEEKS
 
 [Open this exact video](https://www.youtube.com/watch?v=S6SNgM30X2E) · RUNNER_FLEXIBILITY · Already approved
@@ -319,11 +325,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=XQzqWAhiCJc) · RUNNER_FLEXIBILITY · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-18, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 756. 6 MIN UPPER BODY Mobility + Stretch I Back, Shoulder + Spine / fix your posture + pain
-
-[Open this exact video](https://www.youtube.com/watch?v=uaQyf7dbAMM) · RUNNER_FLEXIBILITY · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-12-18, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 The CSV and JSON contain every exception; this page previews the first 50.

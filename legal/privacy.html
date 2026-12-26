@@ -20,18 +20,26 @@ a { color: var(--link); }
 <body>
 <main>
 <h1>Privacy policy</h1>
-<p class="meta">KORD (Personal Operating Model) for iPhone · Last updated November 18, 2026</p>
+<p class="meta">KORD for iPhone and Apple Watch · Last updated December 26, 2026</p>
 
 <div class="summary">
-<p><strong>In short:</strong> KORD works on your iPhone. Your health data stays on your device. There is no KORD account and no KORD server that receives your data, and KORD has no ads, no tracking and no data selling.</p>
+<p><strong>In short:</strong> KORD works on your iPhone. Your health data stays on your device. There is no KORD account and no KORD server that receives your data, and KORD has no ads, no tracking and no data selling. The only information stored for us is a random installation ID, IP address and startup errors, used to deliver app updates.</p>
 </div>
 
 <h2>What KORD reads</h2>
 <ul>
-<li><strong>Apple Health data you allow</strong>, such as sleep, heart rate, heart rate variability, resting heart rate, steps, distance, workouts, energy and VO₂ max. This includes data that apps like Apple Watch, Garmin Connect, Oura or WHOOP write to Apple Health. KORD only reads; it does not write to Apple Health.</li>
+<li><strong>Apple Health data you allow</strong>, such as sleep, heart rate, heart rate variability, resting heart rate, steps, distance, workouts, energy and VO₂ max. This includes data that apps like Apple Watch, Garmin Connect, Oura or WHOOP write to Apple Health. The iPhone app only reads this data.</li>
 <li><strong>Lab results</strong> you explicitly choose to share from Apple Health’s health records, to show your blood-test history.</li>
 <li><strong>Motion activity</strong> from your iPhone, only if you turn it on, to spot possible runs and rides recorded without GPS.</li>
+<li><strong>Your calendar</strong>, only if you connect it: event times, titles and calendar names, to plan training and sleep around your commitments. This is read on your iPhone and is not sent to KORD or anyone else.</li>
+<li><strong>Your approximate location</strong>, only if you allow it for weather. If you record an outdoor workout on Apple Watch, the Watch also uses its precise location to record your route.</li>
 <li><strong>What you enter</strong>: your name, birth month and year, the sex used for health benchmarks, goals, training preferences, safety information, check-ins and notes.</li>
+</ul>
+
+<h2>What KORD saves outside the app</h2>
+<ul>
+<li><strong>Workouts you record with KORD on Apple Watch</strong> are saved to Apple Health, with heart rate, distance and energy where measured and, outdoors, your route. KORD does not change your other Health records.</li>
+<li><strong>Training sessions</strong>, only if you turn on calendar sync, are added to a separate KORD Training calendar. Your other calendars are not changed. If that calendar syncs with an account such as iCloud, that provider handles the synced copy.</li>
 </ul>
 
 <h2>How it is used</h2>
@@ -47,22 +55,40 @@ a { color: var(--link); }
 <li>You can turn on App Lock so Face ID is needed to open KORD.</li>
 </ul>
 
-<h2>What leaves your iPhone</h2>
-<p>KORD does not transmit your Apple Health data or personal training information to YouTube. Some third-party services receive technical request information (such as your IP address) when KORD loads content or when you open a link.</p>
+<h2>When information leaves your iPhone</h2>
+<p>These are the only times KORD sends anything over the internet. Each service listed also receives your IP address, as with any internet request.</p>
 <ul>
-<li><strong>Content downloads.</strong> KORD downloads signed lists of reviewed exercise videos and feature settings from GitHub Pages. These requests contain no personal information, though, like any web request, they reveal your IP address to GitHub.</li>
-<li><strong>Race search.</strong> If you search for a race, the name you type is sent to RunSignup to find matching events.</li>
-<li><strong>YouTube API Services.</strong> KORD uses YouTube API Services in its content-publishing workflow to discover and verify public video details, including creator, title, length and availability. KORD does not sign you in to YouTube, access your YouTube account, or send your Apple Health data to the YouTube API. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</li>
-<li><strong>YouTube thumbnails.</strong> KORD loads video preview pictures from Google's YouTube image servers (i.ytimg.com) when video cards are shown, including before you tap a video. These requests disclose technical information such as your IP address and request/device information to Google, subject to Google's privacy practices.</li>
-<li><strong>Links you open.</strong> If you choose to watch a video, YouTube handles the playback and may collect usage information, use cookies or similar technologies, and show its own advertising according to its policies. KORD does not control YouTube's advertisements. Other websites you open likewise apply their own privacy practices.</li>
-<li><strong>Purchases.</strong> KORD Premium is bought through Apple. Apple handles payment and your Apple Account; KORD never sees your card or contact details. The app checks your subscription with Apple on your iPhone and keeps only whether Premium is active and when it renews. There is no KORD account.</li>
-<li><strong>Sharing.</strong> Exports, such as a doctor-visit summary or a tester decision log, leave your phone only when you tap Share and choose where to send them.</li>
+<li><strong>When KORD starts, or you tap Check for updates:</strong> it asks Expo, our app update service, whether there is a new version. It sends a random ID for this installation, your app version, iOS as the platform, and which update you have. If an update failed or KORD crashed while starting, it also sends the failed update’s ID and a short error message. Expo stores the random ID with your IP address to count installations and deliver updates. This is the only information stored for us, and it is not linked to your name or an account. See the <a href="https://expo.dev/privacy">Expo privacy policy</a>.</li>
+<li><strong>When you open or return to KORD, or use videos or dinners:</strong> it downloads our lists of reviewed videos, recipes and feature settings from GitHub Pages. Nothing about you is added to the request.</li>
+<li><strong>When a video card appears on screen, including before you tap it:</strong> its preview picture loads from Google’s YouTube image servers (i.ytimg.com). Google can see which picture was requested, your IP address and basic device information.</li>
+<li><strong>When you tap a video or another link:</strong> that website or app opens and its own privacy policy applies. YouTube may record what you watch, use cookies and show adverts.</li>
+<li><strong>When you search for a race:</strong> the race name you type is sent to RunSignup as you type, to find matching events.</li>
+<li><strong>When you have allowed location for weather, and KORD shows tips for an upcoming session or opens a recent outdoor workout:</strong> your approximate location is sent to Apple’s weather service (WeatherKit). Workout times and health data are not sent.</li>
+<li><strong>When you tap Share or Export:</strong> what you chose goes only to the person or app you pick.</li>
 </ul>
+<p>Apple may also give us TestFlight, App Store and crash reports, depending on your iPhone’s analytics settings and whether you use TestFlight. Apple collects these under its own privacy policy.</p>
+<p><strong>YouTube API Services.</strong> We use YouTube API Services outside the app to check public video details such as title, creator, length and availability. KORD does not sign you in to YouTube, access your YouTube account or send anything about you to the YouTube API. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<h2>What we do not collect</h2>
+<p>None of the following is sent to us, to Expo or to any other company by KORD, unless you share it yourself:</p>
+<ul>
+<li>Apple Health data: sleep, heart rate, heart rate variability, steps, workouts, weight, blood pressure, cycle data or anything else</li>
+<li>Blood results, or your heart, blood and fitness ages</li>
+<li>Your Capacity, training plan, goals, check-ins, notes, injuries or illness answers</li>
+<li>Your name, birth month and year, or sex</li>
+<li>Your calendar events. If you turn on calendar sync, your calendar provider handles the KORD Training calendar</li>
+<li>Your workout routes or precise location</li>
+<li>Questions you type into Ask, or its answers. These stay on your iPhone</li>
+<li>Your email address, phone number, contacts, photos or payment details. KORD never asks for them</li>
+<li>Which screens you open or what you tap. KORD has no usage analytics</li>
+<li>An advertising ID. KORD has no ads and does not track you across other apps or websites</li>
+</ul>
+<p>There is no KORD account, and we never sell data.</p>
 
 <h2>Your choices</h2>
 <ul>
 <li>Change what KORD can read at any time in iPhone Settings › Health › Data Access &amp; Devices.</li>
-<li>Delete everything KORD has stored with Settings › Erase all data in the app, or by deleting the app.</li>
+<li>Delete everything KORD has stored with Settings › Privacy › Delete all KORD data, or by deleting the app.</li>
 </ul>
 
 <h2>Children</h2>

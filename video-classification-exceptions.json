@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:53:15.291Z",
+  "generatedAt": "2026-12-26T10:26:00.148Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1776,
-  "exceptionCount": 123,
+  "readyCount": 1774,
+  "exceptionCount": 125,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
@@ -15,8 +15,8 @@
     },
     "STRENGTH_TRAINING": {
       "approved": 696,
-      "ready": 635,
-      "exceptions": 31
+      "ready": 634,
+      "exceptions": 32
     },
     "PILATES": {
       "approved": 204,
@@ -40,8 +40,8 @@
     },
     "RUNNER_FLEXIBILITY": {
       "approved": 226,
-      "ready": 209,
-      "exceptions": 20
+      "ready": 208,
+      "exceptions": 21
     },
     "RUNNING_WARMUP": {
       "approved": 4,
@@ -1311,6 +1311,32 @@
       "recipeDetailsJson": ""
     },
     {
+      "reviewNumber": 639,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "BRYnlq5VFPA",
+      "url": "https://www.youtube.com/watch?v=BRYnlq5VFPA",
+      "title": "Easy Family Stretching Routine That Will Make You Feel Amazing!",
+      "category": "RUNNER_FLEXIBILITY",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "BEGINNER",
+      "minutes": 17,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-25, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
       "reviewNumber": 646,
       "priority": "ROUTING_REVIEW",
       "videoId": "S6SNgM30X2E",
@@ -2179,6 +2205,32 @@
         {
           "code": "DURATION",
           "question": "The full runtime does not fit this action (5–45 minutes). Confirm the category or keep held; the planned workout must not silently shorten."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 1350,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "rCjKTy9NXM0",
+      "url": "https://www.youtube.com/watch?v=rCjKTy9NXM0",
+      "title": "50 Minute Full Body Flexibility Routine! (FOLLOW ALONG)",
+      "category": "STRENGTH_TRAINING",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 53,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-25, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [],

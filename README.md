@@ -1,8 +1,8 @@
 # POM approved videos
 
-Revision 97, published 2026-12-24, valid until 2026-12-31. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 98, published 2026-12-26, valid until 2027-01-02. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
-## Runner flexibility (277)
+## Runner flexibility (276)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -35,7 +35,6 @@ Revision 97, published 2026-12-24, valid until 2026-12-31. These are the only vi
 | [FULL BODY COZY STRETCH AT HOME | Everyday Relaxing Stretching Routine](https://www.youtube.com/watch?v=A5jERtgDGP0) | Daniela Suarez | 16 | 2025-12-05 | 2027-12-05 |
 | [10-minute 10 MIN FULL BODY STRETCH | STRESS RELIEF MEDITATION STRETCH | Reset Your Nervous System](https://www.youtube.com/watch?v=BBLfPlm7XBw) | Daniela Suarez | 11 | 2026-07-13 | 2028-07-13 |
 | [SPLIT STRETCH ROUTINE TO GET FLEXIBLE LEGS | Do This Everyday to Get Your SPLITS!](https://www.youtube.com/watch?v=bFxgYjeH-PU) | Daniela Suarez | 16 | 2025-08-17 | 2027-08-17 |
-| [Easy Family Stretching Routine That Will Make You Feel Amazing!](https://www.youtube.com/watch?v=BRYnlq5VFPA) | Daniela Suarez | 17 | 2024-12-25 | 2026-12-25 |
 | [10-minute 10 MIN GENTLE MORNING STRETCH MEDITATION | RELAXING STRETCHES with Blocks & Band | Beginner Friendly](https://www.youtube.com/watch?v=carj76kk-so) | Daniela Suarez | 13 | 2026-05-05 | 2028-05-05 |
 | [QUICK FULL BODY WORKOUT AT HOME | Mobility, Toning and Strength with Bands & Blocks](https://www.youtube.com/watch?v=eDA7WPa4QiA) | Daniela Suarez | 15 | 2026-05-18 | 2028-05-18 |
 | [6-minute STRETCH AWAY Sore Muscles FAST with This 6 Min Everyday Stretching Routine](https://www.youtube.com/watch?v=ejTW0pZGjEY) | Daniela Suarez | 7 | 2025-02-14 | 2027-02-14 |
@@ -802,7 +801,7 @@ Revision 97, published 2026-12-24, valid until 2026-12-31. These are the only vi
 | [30-minute 30 Min Full Body Deep Stretch | Release Stress & Tension](https://www.youtube.com/watch?v=rXymddIGGew) | Travis Eliot | 33 | 2026-09-12 | 2028-09-12 |
 | [Yoga Pilates full-body strength](https://www.youtube.com/watch?v=2_Z8usjTflU) | Yoga with Kassandra | 32 | 2026-05-11 | 2028-05-11 |
 
-## Strength plan sessions (754)
+## Strength plan sessions (753)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1481,7 +1480,6 @@ Revision 97, published 2026-12-24, valid until 2026-12-31. These are the only vi
 | [30-minute 30 Min Dumbbell Strength – Sculpted Abs + Dynamic Power | 4x5 Method](https://www.youtube.com/watch?v=wQ-533XpCp0) | TIFF x DAN | 37 | 2025-09-25 | 2027-09-25 |
 | [30-minute 30 Min Dumbbell Workout - Leg Strength & Abs Combo | 4x5 Method](https://www.youtube.com/watch?v=WyQ9MBMokqU) | TIFF x DAN | 38 | 2025-09-18 | 2027-09-18 |
 | [40-minute 40 Min Arms & Shoulders Dumbbell Workout 🔥 Build Muscle & Definition at Home](https://www.youtube.com/watch?v=X1Ldv9_269c) | TIFF x DAN | 40 | 2025-12-17 | 2027-12-17 |
-| [50-minute 50 Minute Full Body Flexibility Routine! (FOLLOW ALONG)](https://www.youtube.com/watch?v=rCjKTy9NXM0) | Tom Merrick | 53 | 2024-12-25 | 2026-12-25 |
 | [20 Minute Beginner Calisthenics Workout + Stretch | Full Body Follow Along](https://www.youtube.com/watch?v=u6mQWV1Tp9o) | Tom Peto | 22 | 2025-09-29 | 2027-09-29 |
 | [20 Min FULL BODY KETTLEBELL HIIT WORKOUT | Follow Along](https://www.youtube.com/watch?v=dpByDvm1Aik) | Tom Peto | 23 | 2025-03-06 | 2027-03-06 |
 | [20 Min FULL BODY KETTLEBELL STRENGTH WORKOUT | Follow Along](https://www.youtube.com/watch?v=Elj9lZ1vu3A) | Tom Peto | 23 | 2025-03-03 | 2027-03-03 |
