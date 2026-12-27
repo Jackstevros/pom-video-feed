@@ -245,3 +245,33 @@ American College of Sports Medicine · consumer information
 - **How KORD uses it:** Before you go uses these for hot, humid and cold forecasts.
 - **Source:** [https://acsm.org/wp-content/uploads/2025/02/Exercising-in-hot-and-cold-environments.pdf](https://acsm.org/wp-content/uploads/2025/02/Exercising-in-hot-and-cold-environments.pdf)
 - **Last checked:** 2026-12-03
+
+## A comparison of methods for estimating the lactate threshold
+
+McGehee et al. · Journal of Strength and Conditioning Research · 2005
+
+- **What they studied:** 27 competitive distance runners and triathletes did a lab blood test and four field tests, including a 30-minute time trial.
+- **What they found:** Heart rate from the 30-minute time trial did not differ on average from the lab threshold, with a typical error of 8 beats a minute.
+- **How KORD uses it:** The threshold test is 30 minutes hard and even; your average heart rate over the last 20 sets your zones. The study tested runners, so rides are less certain.
+- **Source:** [https://pubmed.ncbi.nlm.nih.gov/16095403/](https://pubmed.ncbi.nlm.nih.gov/16095403/)
+- **Last checked:** 2026-12-27
+
+## A quick guide to setting zones
+
+Joe Friel · TrainingPeaks · coaching guide
+
+- **What they studied:** A coaching guide, not a study.
+- **What they found:** Sets run and bike heart-rate zones as percentages of threshold heart rate, taken from the last 20 minutes of a 30-minute solo effort.
+- **How KORD uses it:** Where each zone begins after a threshold test. Run and bike use different percentages.
+- **Source:** [https://www.trainingpeaks.com/learn/articles/joe-friel-s-quick-guide-to-setting-zones/](https://www.trainingpeaks.com/learn/articles/joe-friel-s-quick-guide-to-setting-zones/)
+- **Last checked:** 2026-12-27
+
+## A simple method for determining critical speed as swimming fatigue threshold in competitive swimming
+
+Wakayoshi et al. · International Journal of Sports Medicine · 1992
+
+- **What they studied:** Eight highly trained swimmers swam several distances flat out in a flume and a pool.
+- **What they found:** Distance and time formed an almost straight line, and its slope tracked the swimmers’ measured lactate threshold speed.
+- **How KORD uses it:** Your threshold pace comes from the difference between a fast 400 m and a fast 200 m.
+- **Source:** [https://pubmed.ncbi.nlm.nih.gov/1521952/](https://pubmed.ncbi.nlm.nih.gov/1521952/)
+- **Last checked:** 2026-12-27
