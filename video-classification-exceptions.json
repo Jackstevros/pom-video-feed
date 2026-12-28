@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T10:26:00.148Z",
+  "generatedAt": "2026-12-28T20:23:32.944Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1774,
-  "exceptionCount": 125,
+  "readyCount": 1772,
+  "exceptionCount": 127,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
-      "ready": 348,
-      "exceptions": 19
+      "ready": 347,
+      "exceptions": 20
     },
     "STRENGTH_TRAINING": {
       "approved": 696,
@@ -20,8 +20,8 @@
     },
     "PILATES": {
       "approved": 204,
-      "ready": 194,
-      "exceptions": 7
+      "ready": 193,
+      "exceptions": 8
     },
     "COOK_ALONG_RECIPE": {
       "approved": 20,
@@ -179,6 +179,38 @@
         {
           "code": "TECHNICAL_AVAILABILITY",
           "question": "Published 2024-12-21, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [
+        {
+          "equipment": "DUMBBELLS",
+          "source": "CREATOR_DESCRIPTION",
+          "quote": "Equipment Needed: Pair of lightweight dumbbells"
+        }
+      ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 74,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "ZUUt2Xdjg4A",
+      "url": "https://www.youtube.com/watch?v=ZUUt2Xdjg4A",
+      "title": "30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 28",
+      "category": "BEGINNER_STRENGTH",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "DUMBBELLS",
+      "resolvedEquipment": "DUMBBELLS",
+      "level": "INTERMEDIATE",
+      "minutes": 31,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-26, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [
@@ -1274,6 +1306,32 @@
         {
           "code": "TECHNICAL_AVAILABILITY",
           "question": "Published 2024-11-29, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 616,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "w022Ij28fcs",
+      "url": "https://www.youtube.com/watch?v=w022Ij28fcs",
+      "title": "30 Min Deep Stretch & Strengthen Pilates Workout | Intermediate Pilates",
+      "category": "PILATES",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": null,
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 34,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-27, older than 2 years (exercise); technical recheck required, no content reapproval."
         }
       ],
       "equipmentEvidence": [],

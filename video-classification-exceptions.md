@@ -2,17 +2,17 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1774**
-- Videos with specific unresolved facts or routing conflicts: **125**
+- Ready for automatic daily recommendations, subject to publication checks: **1772**
+- Videos with specific unresolved facts or routing conflicts: **127**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 348 | 19 |
+| BEGINNER_STRENGTH | 405 | 347 | 20 |
 | STRENGTH_TRAINING | 696 | 634 | 32 |
-| PILATES | 204 | 194 | 7 |
+| PILATES | 204 | 193 | 8 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |
 | GUIDED_RECOVERY | 28 | 20 | 0 |
@@ -47,6 +47,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=yzzlOKCmUZc) · BEGINNER_STRENGTH · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-12-21, older than 2 years (exercise); technical recheck required, no content reapproval.
+
+### 74. 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 28
+
+[Open this exact video](https://www.youtube.com/watch?v=ZUUt2Xdjg4A) · BEGINNER_STRENGTH · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-26, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 80. 20 Minute Full Body No Equipment Workout to help you Lose Weight & Build Muscle 🔥
 
@@ -290,6 +296,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-11-29, older than 2 years (exercise); technical recheck required, no content reapproval.
 
+### 616. 30 Min Deep Stretch & Strengthen Pilates Workout | Intermediate Pilates
+
+[Open this exact video](https://www.youtube.com/watch?v=w022Ij28fcs) · PILATES · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-27, older than 2 years (exercise); technical recheck required, no content reapproval.
+
 ### 634. HAMSTRING STRETCHES to Loose Your Tight Hamstrings | Stretches for The Inflexible | Resistance Band
 
 [Open this exact video](https://www.youtube.com/watch?v=8aiGnpe1HbI) · RUNNER_FLEXIBILITY · Already approved
@@ -313,17 +325,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=U9kV8t29oew) · RUNNER_FLEXIBILITY · Already approved
 
 - **TECHNICAL_AVAILABILITY**: Published 2024-12-08, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 681. 4 Simple Mobility Fixes for Stiffness, Weakness & Joint Pain
-
-[Open this exact video](https://www.youtube.com/watch?v=a-FdTQnjvdo) · RUNNER_FLEXIBILITY · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-12-07, older than 2 years (exercise); technical recheck required, no content reapproval.
-
-### 749. 7 Minute Daily Stretching - FULL BODY Mobility, Stress Relief & Active Recovery!
-
-[Open this exact video](https://www.youtube.com/watch?v=XQzqWAhiCJc) · RUNNER_FLEXIBILITY · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-11-18, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 The CSV and JSON contain every exception; this page previews the first 50.

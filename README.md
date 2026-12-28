@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 98, published 2026-12-26, valid until 2027-01-02. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (276)
 
@@ -421,7 +421,7 @@ Revision 98, published 2026-12-26, valid until 2027-01-02. These are the only vi
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (375)
+## Beginner strength (374)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -591,7 +591,6 @@ Revision 98, published 2026-12-26, valid until 2027-01-02. These are the only vi
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 29](https://www.youtube.com/watch?v=D0mEEyGV3wg) | Midas Movement | 31 | 2024-12-31 | 2026-12-31 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 30](https://www.youtube.com/watch?v=KeoeSilbWO8) | Midas Movement | 30 | 2025-01-01 | 2027-01-01 |
 | [25-minute 25 MIN Full Body Dumbbell Workout | Strength & Conditioning](https://www.youtube.com/watch?v=zElsuueqf7w) | Midas Movement | 26 | 2026-06-01 | 2028-06-01 |
-| [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 28](https://www.youtube.com/watch?v=ZUUt2Xdjg4A) | Midas Movement | 31 | 2024-12-26 | 2026-12-26 |
 | [30-minute 30 MIN Full Body Dumbbell Workout 🔥 Fat Burning & Sculpting (No Jumping)](https://www.youtube.com/watch?v=HlMjGJBLYY0) | MIZI | 31 | 2026-02-18 | 2028-02-18 |
 | [20-minute 20 Min Standing Full Body Slimming Workout (No Jumping)](https://www.youtube.com/watch?v=7icUFaN8dmg) | MIZI | 21 | 2026-09-30 | 2028-09-30 |
 | [Get Full Body Toned Up in 2 Weeks🔥ㅣArms, Back, Abs, Legs](https://www.youtube.com/watch?v=EcdwkEwDP3I) | MIZI | 31 | 2026-07-08 | 2028-07-08 |
@@ -1765,7 +1764,7 @@ Revision 98, published 2026-12-26, valid until 2027-01-02. These are the only vi
 | [40-minute 40 Min Full Body Yoga Flow | Build Strength & Improve Flexibility](https://www.youtube.com/watch?v=IoGD8wBke_M) | Yoga With Tim | 41 | 2026-11-15 | 2028-11-15 |
 | [30-minute 30 Min Morning Yoga Flow | Full Body Mobility, Stretch and Strength](https://www.youtube.com/watch?v=kt-392iqxJs) | Yoga With Tim | 28 | 2026-11-01 | 2028-11-01 |
 
-## Pilates (178)
+## Pilates (177)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1935,7 +1934,6 @@ Revision 98, published 2026-12-26, valid until 2027-01-02. These are the only vi
 | [15-minute 15 Minute Deep Core & Abdominal Workout | Intermediate Pilates for Real Strength](https://www.youtube.com/watch?v=UtG1OY7R-lQ) | The Girl With The Pilates Mat | 50 | 2026-07-03 | 2028-07-03 |
 | [20-minute Strong Core, Calm Mind | Gentle Mat Pilates for Women | 20 Min Neck Friendly Pilates](https://www.youtube.com/watch?v=uX9p32rTRtA) | The Girl With The Pilates Mat | 48 | 2026-03-20 | 2028-03-20 |
 | [40-minute 40 MIN FULL BODY PILATES WORKOUT | Intermediate Pilates Class](https://www.youtube.com/watch?v=V12jScvVaHM) | The Girl With The Pilates Mat | 44 | 2026-06-19 | 2028-06-19 |
-| [30-minute 30 Min Deep Stretch & Strengthen Pilates Workout | Intermediate Pilates](https://www.youtube.com/watch?v=w022Ij28fcs) | The Girl With The Pilates Mat | 34 | 2024-12-27 | 2026-12-27 |
 | [20-minute Pilates Flow for Beginners with Resistance Band | 20 min Resistance Band Pilates](https://www.youtube.com/watch?v=wuVQDwUL9fs) | The Girl With The Pilates Mat | 24 | 2026-02-23 | 2028-02-23 |
 | [15-minute HEATWAVE PILATES | 15 Min Slow Flow Pilates](https://www.youtube.com/watch?v=XaVpGkokSOE) | The Girl With The Pilates Mat | 29 | 2026-07-10 | 2028-07-10 |
 | [25-minute Pilates Flow 25 Min Full Body Alignment, Strength and Posture Workout | Day 5 Live Check In](https://www.youtube.com/watch?v=XTwy_orgbYw) | The Girl With The Pilates Mat | 49 | 2026-05-08 | 2028-05-08 |
