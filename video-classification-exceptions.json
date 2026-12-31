@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:23:32.944Z",
+  "generatedAt": "2026-12-31T17:32:48.438Z",
   "sourceCommit": "6e6f17e4ed094454cf1f2355cd2f873b8c225704",
   "ownerApprovalComplete": true,
   "allApprovedCount": 1737,
   "metadataMode": "LIVE_OFFICIAL_API",
-  "readyCount": 1772,
-  "exceptionCount": 127,
+  "readyCount": 1769,
+  "exceptionCount": 130,
   "byCategory": {
     "BEGINNER_STRENGTH": {
       "approved": 405,
-      "ready": 347,
-      "exceptions": 20
+      "ready": 346,
+      "exceptions": 21
     },
     "STRENGTH_TRAINING": {
       "approved": 696,
-      "ready": 634,
-      "exceptions": 32
+      "ready": 633,
+      "exceptions": 33
     },
     "PILATES": {
       "approved": 204,
@@ -1949,6 +1949,32 @@
       "recipeDetailsJson": ""
     },
     {
+      "reviewNumber": 1056,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "fImefqAWo5I",
+      "url": "https://www.youtube.com/watch?v=fImefqAWo5I",
+      "title": "20 Minute Full Body Bodyweight Session for Building Muscle, Weight Loss & Fat Burn 🔥",
+      "category": "BEGINNER_STRENGTH",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "DUMBBELLS",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 23,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-30, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
       "reviewNumber": 1065,
       "priority": "TECHNICAL_CHECK",
       "videoId": "xbE-VWi8AE0",
@@ -2388,6 +2414,32 @@
           "quote": "* No equipment home ab exercises"
         }
       ],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": ""
+    },
+    {
+      "reviewNumber": 1388,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "OiZoiiomRLI",
+      "url": "https://www.youtube.com/watch?v=OiZoiiomRLI",
+      "title": "15 min STANDING DUMBBELL WORKOUT | Full Body | Plus Special Announcement!",
+      "category": "STRENGTH_TRAINING",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "DUMBBELLS",
+      "resolvedEquipment": "DUMBBELLS",
+      "level": "INTERMEDIATE",
+      "minutes": 20,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-30, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
       "answerEquipment": "",
       "answerCategory": "",
       "answerLevel": "",
@@ -3722,6 +3774,33 @@
       "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
     },
     {
+      "reviewNumber": 127,
+      "priority": "TECHNICAL_CHECK",
+      "videoId": "tPxTbLjyl_s",
+      "url": "https://www.youtube.com/watch?v=tPxTbLjyl_s",
+      "title": "Yoga Nidra for the New Year 2025",
+      "category": "YOGA",
+      "ownerApproval": "ALREADY_APPROVED",
+      "listedEquipment": "NONE",
+      "resolvedEquipment": "NONE",
+      "level": "INTERMEDIATE",
+      "minutes": 41,
+      "blockers": [
+        {
+          "code": "TECHNICAL_AVAILABILITY",
+          "question": "Published 2024-12-30, older than 2 years (exercise); technical recheck required, no content reapproval."
+        }
+      ],
+      "equipmentEvidence": [],
+      "answerEquipment": "",
+      "answerCategory": "",
+      "answerLevel": "",
+      "answerGeneralFollowAlong": "",
+      "answerNotes": "",
+      "recipeDetailsJson": "",
+      "ownerApprovalRef": "owner-bulk-video-approval-2026-11-30"
+    },
+    {
       "reviewNumber": 134,
       "priority": "TECHNICAL_CHECK",
       "videoId": "waC2GIaDKCc",
@@ -3759,8 +3838,8 @@
     {
       "ref": "owner-bulk-video-approval-2026-11-30",
       "approved": 158,
-      "ready": 135,
-      "held": 23
+      "ready": 134,
+      "held": 24
     }
   ],
   "strengthFollowup": {

@@ -2,16 +2,16 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1772**
-- Videos with specific unresolved facts or routing conflicts: **127**
+- Ready for automatic daily recommendations, subject to publication checks: **1769**
+- Videos with specific unresolved facts or routing conflicts: **130**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 347 | 20 |
-| STRENGTH_TRAINING | 696 | 634 | 32 |
+| BEGINNER_STRENGTH | 405 | 346 | 21 |
+| STRENGTH_TRAINING | 696 | 633 | 33 |
 | PILATES | 204 | 193 | 8 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
 | EXTENDED_MOBILITY | 16 | 60 | 0 |

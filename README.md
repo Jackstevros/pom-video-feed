@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 100, published 2026-12-31, valid until 2027-01-07. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (276)
 
@@ -421,7 +421,7 @@ Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only vi
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (374)
+## Beginner strength (373)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -638,7 +638,6 @@ Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only vi
 | [20-minute 20 minute Cardio and Core Bodyweight Workout | NO JUMPING!! - FAT BURNER 🔥](https://www.youtube.com/watch?v=7zo4GTxLTMY) | MrandMrsMuscle | 23 | 2026-10-12 | 2028-10-12 |
 | [20-minute 20 minute Full Body BODYWEIGHT Muscle, Strength and Fat Burn Workout](https://www.youtube.com/watch?v=bM2ueLV0A4I) | MrandMrsMuscle | 23 | 2026-01-15 | 2028-01-15 |
 | [20-minute 20 Minute Full Body Strength Workout | BODYWEIGHT Fat Burn & Weight Loss 🔥](https://www.youtube.com/watch?v=cMSu5Q2lA08) | MrandMrsMuscle | 23 | 2025-02-03 | 2027-02-03 |
-| [20-minute 20 Minute Full Body Bodyweight Session for Building Muscle, Weight Loss & Fat Burn 🔥](https://www.youtube.com/watch?v=fImefqAWo5I) | MrandMrsMuscle | 23 | 2024-12-30 | 2026-12-30 |
 | [20-minute 20min Full Body BODYWEIGHT Muscle, Strength and Fat Burn Workout](https://www.youtube.com/watch?v=GVdkzpi_sI8) | MrandMrsMuscle | 24 | 2026-07-06 | 2028-07-06 |
 | [20-minute 20 minute Full Body BODYWEIGHT Muscle, Strength and Fat Burn Workout](https://www.youtube.com/watch?v=LKivIWsyogc) | MrandMrsMuscle | 24 | 2026-04-13 | 2028-04-13 |
 | [20-minute 20 minute Upper Body & Cardio Dumbbell Workout | Muscle, Strength & Toning 💪🏽](https://www.youtube.com/watch?v=MaM6mkZSU8E) | MrandMrsMuscle | 23 | 2025-06-02 | 2027-06-02 |
@@ -800,7 +799,7 @@ Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only vi
 | [30-minute 30 Min Full Body Deep Stretch | Release Stress & Tension](https://www.youtube.com/watch?v=rXymddIGGew) | Travis Eliot | 33 | 2026-09-12 | 2028-09-12 |
 | [Yoga Pilates full-body strength](https://www.youtube.com/watch?v=2_Z8usjTflU) | Yoga with Kassandra | 32 | 2026-05-11 | 2028-05-11 |
 
-## Strength plan sessions (753)
+## Strength plan sessions (752)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -932,7 +931,6 @@ Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only vi
 | [30-minute 30 min FULL BODY FUNCTIONAL FITNESS TRAINING WORKOUT | With Dumbbells | Modifications Provided](https://www.youtube.com/watch?v=Gq5K2bZd2DE) | fitbymik | 37 | 2025-12-08 | 2027-12-08 |
 | [15-minute 15 min ABS AND DEEP CORE WORKOUT | Slow and Controlled True Core Burn | Modifications Included](https://www.youtube.com/watch?v=hkqfPDHWf9A) | fitbymik | 16 | 2026-09-29 | 2028-09-29 |
 | [30-minute 30 min UPPER BODY WORKOUT | Begin All Standing + End with Floorwork | Medium Set of Dumbbells](https://www.youtube.com/watch?v=LF7o0JxUyyo) | fitbymik | 36 | 2026-10-12 | 2028-10-12 |
-| [15-minute 15 min STANDING DUMBBELL WORKOUT | Full Body | Plus Special Announcement!](https://www.youtube.com/watch?v=OiZoiiomRLI) | fitbymik | 20 | 2024-12-30 | 2026-12-30 |
 | [30-minute 30 min GLUTE FOCUSED LOWER BODY WORKOUT | Dumbbells and Loop Booty Band](https://www.youtube.com/watch?v=rv801BvSRu8) | fitbymik | 36 | 2026-09-15 | 2028-09-15 |
 | [12-minute 12 min CORE BURN WORKOUT | Strong Abs | Both Advanced + Modified Variations](https://www.youtube.com/watch?v=TNbFYX7AOOM) | fitbymik | 14 | 2026-01-06 | 2028-01-06 |
 | [10-minute 10 min STANDING ARM WORKOUT | To The Beat ♫ | Medium Dumbbells | No Repeats](https://www.youtube.com/watch?v=xySVKPt29G8) | fitbymik | 11 | 2026-07-21 | 2028-07-21 |
@@ -1558,7 +1556,7 @@ Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only vi
 | [20-Minute Kettlebell Workout | 30 sec Work/Rest | No Repeat](https://www.youtube.com/watch?v=yFhZiZvkits) | Vadim Kettlebell | 22 | 2025-08-22 | 2027-08-22 |
 | [Squat Workout For Bigger Butt and Stronger Legs!!!](https://www.youtube.com/watch?v=FOjEVQpnqH0) | Women's Workout Channel | 16 | 2025-01-29 | 2027-01-29 |
 
-## Yoga (201)
+## Yoga (200)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -1591,7 +1589,6 @@ Revision 99, published 2026-12-28, valid until 2027-01-04. These are the only vi
 | [20-minute 20 Minute Yoga Nidra for Abundance & Wealth](https://www.youtube.com/watch?v=sbxqQgsTmLU) | Ally Boothroyd | Sarovara Yoga | 25 | 2025-07-21 | 2027-07-21 |
 | [30-minute Deserving of Deep Rest | 30 Minute Yoga Nidra with Ally Boothroyd](https://www.youtube.com/watch?v=SVmyHt0viNY) | Ally Boothroyd | Sarovara Yoga | 39 | 2026-02-19 | 2028-02-19 |
 | [30-minute Yoga for the Root Chakra | Slow & Grounding Hatha Yoga 30 Minutes](https://www.youtube.com/watch?v=T-6jM6pTXX4) | Ally Boothroyd | Sarovara Yoga | 36 | 2026-08-16 | 2028-08-16 |
-| [Yoga Nidra for the New Year 2025](https://www.youtube.com/watch?v=tPxTbLjyl_s) | Ally Boothroyd | Sarovara Yoga | 41 | 2024-12-30 | 2026-12-30 |
 | [Yoga Nidra Practice](https://www.youtube.com/watch?v=UBH3IUc0i9o) | Ally Boothroyd | Sarovara Yoga | 37 | 2025-05-06 | 2027-05-06 |
 | [30-minute 30 Minute Yoga Nidra for Deep Rest](https://www.youtube.com/watch?v=UdizJ33QTvQ) | Ally Boothroyd | Sarovara Yoga | 31 | 2025-10-29 | 2027-10-29 |
 | [26-minute 26 Minute Guided Yoga Nidra | Relax, Reset & Restore](https://www.youtube.com/watch?v=UHUoT10nvFw) | Ally Boothroyd | Sarovara Yoga | 34 | 2026-03-31 | 2028-03-31 |
