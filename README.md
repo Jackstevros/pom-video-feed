@@ -1,11 +1,12 @@
 # POM approved videos
 
-Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 103, published 2027-01-01, valid until 2027-01-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
-## Runner flexibility (276)
+## Runner flexibility (277)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
+| [Standing hip mobility follow-along](https://www.youtube.com/watch?v=6OXPuUBXOFU) | amy dot | 16 | 2026-12-04 | 2028-12-04 |
 | [10-minute 10 Minute Core & Mobility Workout | Build Functional Core Strength (No Equipment)](https://www.youtube.com/watch?v=-k83QAt9oYE) | amy dot | 13 | 2026-10-23 | 2028-10-23 |
 | [10-minute Fix Your Stiff Feet & Ankles: 10 Min Chair Exercises (Follow Along)](https://www.youtube.com/watch?v=C6XsxmnU5hw) | amy dot | 11 | 2026-09-21 | 2028-09-21 |
 | [10-minute 10 Min Morning Bed Stretch to Wake Up Your Body & Ease Into Your Day](https://www.youtube.com/watch?v=CHccd4XwVJI) | amy dot | 13 | 2026-09-18 | 2028-09-18 |
@@ -354,7 +355,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 |---|---|---|---|---|
 | [20-minute intermediate kettlebell mobility + strength](https://www.youtube.com/watch?v=7wNrGs3EO70) | mobility by julia reppel | 24 | 2026-04-13 | 2028-04-13 |
 
-## Guided recovery (62)
+## Guided recovery (65)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -412,6 +413,9 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [10-Minute Mindfulness Yoga Flow | De-Stress & Energize](https://www.youtube.com/watch?v=UqhxqFBNNb8) | PS Fit | 12 | 2026-05-04 | 2029-05-04 |
 | [Shoulder Pain When Sleeping on Your Side (Rotator Cuff Pain)](https://www.youtube.com/watch?v=LeWJmvz-nxU) | Rehab Science | 9 | 2025-10-28 | 2028-10-28 |
 | [10-minute NSDR yoga nidra for deep rest](https://www.youtube.com/watch?v=_fb7fMqE3qQ) | Sarovara Yoga (Ally Boothroyd) | 12 | 2026-09-09 | 2029-09-09 |
+| [Quick calming yoga reset](https://www.youtube.com/watch?v=fuoUL19cqrE) | Yoga Flow with Maria  | 3 | 2026-07-18 | 2029-07-18 |
+| [Short restorative yoga](https://www.youtube.com/watch?v=Wwb3ZeIz5NM) | Yoga Flow with Maria  | 3 | 2026-08-18 | 2029-08-18 |
+| [Gentle yoga for stress relief](https://www.youtube.com/watch?v=0KuNI-kxlUw) | Yoga Flow with Maria  | 10 | 2026-03-04 | 2029-03-04 |
 | [Mindful Yoga Flow to Reset Your Nervous System 🪐 Home Practice](https://www.youtube.com/watch?v=qLGjM9lT9LQ) | Yoga Flow with Maria  | 4 | 2026-09-02 | 2029-09-02 |
 | [Grounding body scan meditation](https://www.youtube.com/watch?v=3X-_qx9Txto) | Yoga With Adriene | 14 | 2025-12-09 | 2028-12-09 |
 | [Gentle bedtime yoga flow](https://www.youtube.com/watch?v=3OsBElyha7Y) | Yoga With Adriene | 11 | 2026-06-23 | 2029-06-23 |
@@ -421,7 +425,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (372)
+## Beginner strength (376)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -475,6 +479,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [30-minute 30 min UPPER BODY WORKOUT | Dumbbells + Bench | True Strength | Arms, Chest, Back and Core](https://www.youtube.com/watch?v=YeNyL8_mf0I) | fitbymik | 35 | 2026-09-21 | 2028-09-21 |
 | [20-minute 20 min STANDING FULL BODY WORKOUT | Strength + Cardio to the Beat ♫ | Low Impact Options Provided](https://www.youtube.com/watch?v=jxBKri5g9VI) | fitbymik | 26 | 2025-11-19 | 2027-11-19 |
 | [30-minute 30 min LOW IMPACT CARDIO HIIT WORKOUT | To The Beat | All Standing | No Repeats](https://www.youtube.com/watch?v=ozwoXZcX__I) | fitbymik | 35 | 2026-02-11 | 2028-02-11 |
+| [Full-body power Tabata, no equipment](https://www.youtube.com/watch?v=_9scGmRrU1o) | fitness__kaykay | 34 | 2026-11-22 | 2028-11-22 |
 | [20-minute 20 MIN INTENSE TABATA WORKOUT | FEEL STRONG, ENERGIZED & ACCOMPLISHED | MAXIMUM BURN | No Equipment](https://www.youtube.com/watch?v=rL0qIDSrDi8) | fitness__kaykay | 30 | 2026-06-26 | 2028-06-26 |
 | [Full-body strength with core](https://www.youtube.com/watch?v=OKDi2L-3sNQ) | FitnessBlender | 21 | 2026-05-22 | 2028-05-22 |
 | [No-equipment HIIT for cardio and core strength](https://www.youtube.com/watch?v=vgTsHr5O8jI) | FitnessBlender | 25 | 2026-04-15 | 2028-04-15 |
@@ -547,6 +552,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [20-minute 20 Min Beginner HIIT Workout for Women & Men for Fat Loss - Dumbbell Standing No Jumping No Repeat](https://www.youtube.com/watch?v=QCAdiVue4qA) | HASfit | 27 | 2025-08-04 | 2027-08-04 |
 | [25-minute 25 Min Full Body Kettlebell Workout - No Repeat HIIT Kettlebell Workout for Women & Men Fat Loss](https://www.youtube.com/watch?v=uK-O-pVIYW8) | HASfit | 30 | 2026-07-13 | 2028-07-13 |
 | [30-minute 30 Min Tabata HIIT Workout for Fat Loss with Weights - Full Body Workout with Dumbbells at Home](https://www.youtube.com/watch?v=V8xsifFmEqs) | HASfit | 32 | 2025-06-09 | 2027-06-09 |
+| [Full-body HIIT with low-impact options](https://www.youtube.com/watch?v=mHJq2Izisb8) | Heather Robertson | 35 | 2026-11-25 | 2028-11-25 |
 | [30-minute 30MIN No Repeats FULL BODY Workout with Dumbbells](https://www.youtube.com/watch?v=ef2dgRoTKzI) | Heather Robertson | 29 | 2025-07-14 | 2027-07-14 |
 | [25-minute 25MIN Full Body Calisthenic / Body-Weight Workout](https://www.youtube.com/watch?v=t1uZG3OhH4c) | Heather Robertson | 31 | 2025-06-15 | 2027-06-15 |
 | [30-minute 30 MIN Upper Body Sculpt (Strength & Arm Definition) 💪🏻](https://www.youtube.com/watch?v=_J9YQOsBgww) | Heather Robertson | 31 | 2026-05-25 | 2028-05-25 |
@@ -687,6 +693,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [20-minute 20 Min Standing Cardio HIIT Workout | Calorie Killer (No Repeat, No Equipment)](https://www.youtube.com/watch?v=XbYo5dOca7o) | Nobadaddiction | 21 | 2026-06-25 | 2028-06-25 |
 | [30-minute 30 MIN FULL BODY HIIT WORKOUT For Fat Burn & Cardio (No Equipment, No Repeats)](https://www.youtube.com/watch?v=yuX3SqeEfkc) | Nobadaddiction | 33 | 2026-03-09 | 2028-03-09 |
 | [30-minute 30 Min Full Body HIIT Workout | Burn 400 Calories (No Repeat, No Equipment)](https://www.youtube.com/watch?v=zv8h5kJQSFY) | Nobadaddiction | 33 | 2026-07-07 | 2028-07-07 |
+| [All-standing dumbbell strength with walking](https://www.youtube.com/watch?v=OYmPEeIRNro) | nourishmovelove | 32 | 2026-11-02 | 2028-11-02 |
 | [20-Minute Full Body Strength Workout | All Standing, No Repeats, Dumbbells](https://www.youtube.com/watch?v=5NgiwJxmBs4) | nourishmovelove | 25 | 2026-09-23 | 2028-09-23 |
 | [30-Minute Muscle + Bone Building Workout | All Standing Strength + HIIT](https://www.youtube.com/watch?v=3dZ8HrLmKhY) | nourishmovelove | 33 | 2026-08-24 | 2028-08-24 |
 | [30-Min Full Body Strength (No Floor Work + HIIT Finisher)](https://www.youtube.com/watch?v=7EqZApKhCAE) | nourishmovelove | 33 | 2026-07-27 | 2028-07-27 |
@@ -770,6 +777,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [20-minute 20 Minute Strength & Cardio | Joe Wicks Workouts](https://www.youtube.com/watch?v=hWGKj8jbzmg) | The Body Coach TV by Joe Wicks | 22 | 2026-07-26 | 2028-07-26 |
 | [20-minute 20 Minute FAT BURNING HIIT | Joe Wicks Workouts](https://www.youtube.com/watch?v=jG1EpMLceao) | The Body Coach TV by Joe Wicks | 22 | 2026-07-05 | 2028-07-05 |
 | [20-minute 20 minutes Strength Training for Runners (No Equipment)](https://www.youtube.com/watch?v=AQafli6lQTk) | The Running Dutchman | 23 | 2025-12-13 | 2027-12-13 |
+| [Full-body cardio HIIT, no equipment](https://www.youtube.com/watch?v=aB85Y6GA5NA) | TIFF x DAN | 23 | 2026-10-20 | 2028-10-20 |
 | [20-minute 20 Minute Full Body Dumbbell Workout (Supersets)](https://www.youtube.com/watch?v=cV-G5nB9j_s) | TIFF x DAN | 24 | 2026-07-06 | 2028-07-06 |
 | [30-minute 30 Min Full Body Strength Training at Home with Dumbbells](https://www.youtube.com/watch?v=gsPbQYLP9_4) | TIFF x DAN | 34 | 2025-12-26 | 2027-12-26 |
 | [30-minute 30 Min Full Body Strength & Abs – Dumbbell Workout at Home | 4x5 Method](https://www.youtube.com/watch?v=tTY5QlwqtQc) | TIFF x DAN | 35 | 2025-10-06 | 2027-10-06 |
@@ -798,7 +806,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [30-minute 30 Min Full Body Deep Stretch | Release Stress & Tension](https://www.youtube.com/watch?v=rXymddIGGew) | Travis Eliot | 33 | 2026-09-12 | 2028-09-12 |
 | [Yoga Pilates full-body strength](https://www.youtube.com/watch?v=2_Z8usjTflU) | Yoga with Kassandra | 32 | 2026-05-11 | 2028-05-11 |
 
-## Strength plan sessions (752)
+## Strength plan sessions (754)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -911,6 +919,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [30 Minute Bodyweight Strength Training Workout | Any Level | No Equipment, No Talking](https://www.youtube.com/watch?v=Taq9ePp5GXw) | EDR Fitness | 30 | 2025-11-20 | 2027-11-20 |
 | [30 Minute Core and Upper Body Workout | Bodyweight Training, Intermediate+ | No Talking](https://www.youtube.com/watch?v=q1mfdbtgvUA) | EDR Fitness | 30 | 2025-10-02 | 2027-10-02 |
 | [30 Minute Dumbbell Strength Workout | Full Body | Circuits | No Talking](https://www.youtube.com/watch?v=Hlw_ysz9Occ) | EDR Fitness | 35 | 2025-08-14 | 2027-08-14 |
+| [No-jumping full-body HIIT strength with dumbbells](https://www.youtube.com/watch?v=81bRjRtTOuk) | Eleni Fit | 33 | 2026-12-14 | 2028-12-14 |
 | [30-minute 30 Min BOOTY BUILDING WORKOUT + Weights |  Grow your Glutes | No Jumping, Warm Up + Cool Down](https://www.youtube.com/watch?v=avyhBrDwqGE) | Eleni Fit | 34 | 2025-12-29 | 2027-12-29 |
 | [Do This Every Day To Lose Weight & Tone Your Body🔥| 5000 Steps, optional: Small Weights, No Jumping](https://www.youtube.com/watch?v=eagtxYCXZMU) | Eleni Fit | 34 | 2026-04-06 | 2028-04-06 |
 | [20-minute 2 in 1 ABS & BOOTY Workout at Home | 20 Min Small Waist + Round Butt | No Equipment](https://www.youtube.com/watch?v=SQMa5MRymw0) | Eleni Fit | 23 | 2026-05-25 | 2028-05-25 |
@@ -1089,6 +1098,7 @@ Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only v
 | [30-minute dumbbell legs and abs](https://www.youtube.com/watch?v=epwH9RSQV6M) | Juice & Toya | 32 | 2026-03-16 | 2028-03-16 |
 | [30-minute arms and abs strength](https://www.youtube.com/watch?v=ErEB-lGb1X8) | Juice & Toya | 33 | 2026-03-04 | 2028-03-04 |
 | [30-minute heavy full-body dumbbell strength](https://www.youtube.com/watch?v=ls4Vqk1t_lc) | Juice & Toya | 35 | 2026-05-06 | 2028-05-06 |
+| [Full-body dumbbell strength with abs](https://www.youtube.com/watch?v=IHAktbhpSrY) | Juice & Toya | 35 | 2026-12-03 | 2028-12-03 |
 | [30-minute 30 Minute Bodyweight Strength Workout  [Bodyweight/No Equipment]](https://www.youtube.com/watch?v=A2WUdTsxMoA) | Juice & Toya | 37 | 2025-02-02 | 2027-02-02 |
 | [30-minute 30 minute Full Body Cardio HIIT Workout [With Modifications]](https://www.youtube.com/watch?v=_qpSqEjV55Q) | Juice & Toya | 36 | 2026-04-22 | 2028-04-22 |
 | [40-minute 40 Minute Full Body Cardio X Dumbbell HIIT (ADVANCED Hyrox Style)](https://www.youtube.com/watch?v=2Otc7mVYxS0) | Juice & Toya | 48 | 2026-07-07 | 2028-07-07 |
