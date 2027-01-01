@@ -2,15 +2,15 @@
 
 **All 1737 videos are already owner-approved. No video reapproval is requested.**
 
-- Ready for automatic daily recommendations, subject to publication checks: **1769**
-- Videos with specific unresolved facts or routing conflicts: **130**
+- Ready for automatic daily recommendations, subject to publication checks: **1768**
+- Videos with specific unresolved facts or routing conflicts: **131**
 - Metadata mode: LIVE_OFFICIAL_API
 
 Download [the editable exception CSV](video-classification-exceptions.csv). Start with QUICK_FACT_FIX rows: each needs just one equipment or level answer. Fill the answer columns and a short factual note. Leave unknown facts blank. You can also reply with the review numbers and answers. TECHNICAL_CHECK rows need automated availability/identity work rather than another owner approval. Equipment choices: NONE, MAT, BODYWEIGHT, DUMBBELLS, KETTLEBELLS, BANDS. Record multiple required items in notes; current single-equipment routing cannot safely collapse them into one.
 
 | Category | Approved | Ready | Exceptions |
 |---|---:|---:|---:|
-| BEGINNER_STRENGTH | 405 | 346 | 21 |
+| BEGINNER_STRENGTH | 405 | 345 | 22 |
 | STRENGTH_TRAINING | 696 | 633 | 33 |
 | PILATES | 204 | 193 | 8 |
 | COOK_ALONG_RECIPE | 20 | 4 | 16 |
@@ -23,6 +23,12 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 | PREGNANCY_EXERCISE | 0 | 24 | 1 |
 
 ## Questions to resolve
+
+### 67. 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 29
+
+[Open this exact video](https://www.youtube.com/watch?v=D0mEEyGV3wg) · BEGINNER_STRENGTH · Already approved
+
+- **TECHNICAL_AVAILABILITY**: Published 2024-12-31, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 ### 68. 25 MIN Full Body Dumbbell Workout | Dumbbells & Bench
 
@@ -319,11 +325,5 @@ Download [the editable exception CSV](video-classification-exceptions.csv). Star
 [Open this exact video](https://www.youtube.com/watch?v=S6SNgM30X2E) · RUNNER_FLEXIBILITY · Already approved
 
 - **SPECIAL_AUDIENCE**: Is this intended for a specific condition or population? It needs matching audience support before automatic general recommendations.
-
-### 647. Perfect Stretch for Busy Desk Workers Under Blooming Cherry Blossoms
-
-[Open this exact video](https://www.youtube.com/watch?v=U9kV8t29oew) · RUNNER_FLEXIBILITY · Already approved
-
-- **TECHNICAL_AVAILABILITY**: Published 2024-12-08, older than 2 years (exercise); technical recheck required, no content reapproval.
 
 The CSV and JSON contain every exception; this page previews the first 50.

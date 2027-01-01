@@ -1,6 +1,6 @@
 # POM approved videos
 
-Revision 101, published 2026-12-31, valid until 2027-01-07. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
+Revision 102, published 2027-01-01, valid until 2027-01-08. These are the only videos the app can link to. The signed file the app reads is `approved-action-feed.signed.json`.
 
 ## Runner flexibility (276)
 
@@ -421,7 +421,7 @@ Revision 101, published 2026-12-31, valid until 2027-01-07. These are the only v
 | [Relaxing yin yoga, no props](https://www.youtube.com/watch?v=QO8j6H6DrMA) | Yoga with Kassandra | 19 | 2025-12-22 | 2028-12-22 |
 | [Relaxing morning stretch](https://www.youtube.com/watch?v=hJ0Ol0mYLDI) | Yoga with Kassandra | 16 | 2025-12-15 | 2028-12-15 |
 
-## Beginner strength (373)
+## Beginner strength (372)
 
 | Video | Creator | Minutes | Published | Ages out |
 |---|---|---|---|---|
@@ -588,7 +588,6 @@ Revision 101, published 2026-12-31, valid until 2027-01-07. These are the only v
 | [30-minute 30 Min Full Body Strength Workout for Women | Build Muscle at Home with Dumbbells](https://www.youtube.com/watch?v=c-hID1vskKw) | Marie Steffen | 35 | 2026-08-10 | 2028-08-10 |
 | [30-minute 30 Min Full Body Strength Workout | Strength & Sweaty | Build Muscle with Dumbbells at Home](https://www.youtube.com/watch?v=prk2ogFKuV4) | Marie Steffen | 32 | 2026-08-31 | 2028-08-31 |
 | [30-minute 30 Min. Full Body Strength Workout to Build Muscle and Get Stronger with Progressive Overload](https://www.youtube.com/watch?v=vXQdZLSffs8) | Marie Steffen | 35 | 2026-08-03 | 2028-08-03 |
-| [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 29](https://www.youtube.com/watch?v=D0mEEyGV3wg) | Midas Movement | 31 | 2024-12-31 | 2026-12-31 |
 | [30-minute 30 Mins Dumbbell FULL BODY & ABS [no bench] | Build & Burn 30](https://www.youtube.com/watch?v=KeoeSilbWO8) | Midas Movement | 30 | 2025-01-01 | 2027-01-01 |
 | [25-minute 25 MIN Full Body Dumbbell Workout | Strength & Conditioning](https://www.youtube.com/watch?v=zElsuueqf7w) | Midas Movement | 26 | 2026-06-01 | 2028-06-01 |
 | [30-minute 30 MIN Full Body Dumbbell Workout 🔥 Fat Burning & Sculpting (No Jumping)](https://www.youtube.com/watch?v=HlMjGJBLYY0) | MIZI | 31 | 2026-02-18 | 2028-02-18 |
