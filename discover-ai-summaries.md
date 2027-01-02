@@ -2,7 +2,7 @@
 
 Written by an AI model from public abstracts, then checked automatically. Not medical advice.
 
-Updated 2027-01-01 · 30 summaries
+Updated 2027-01-02 · 30 summaries
 
 ## Can sounds during deep sleep help memory?
 
